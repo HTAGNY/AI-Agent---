@@ -1,4 +1,3 @@
-=======
 # AI Agent — Building an Intelligent Assistant - Project 1
 
 ## Project Overview
