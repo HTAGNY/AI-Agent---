@@ -1,0 +1,7 @@
+{
+  "test_scenarios": 12,
+  "intent_accuracy": 1.0,
+  "skill_accuracy": 1.0,
+  "source_presence_rate": 0.8333333333333334,
+  "note": "Mesures de routage sur scénarios synthétiques ; ne mesurent pas la vérité juridique ni l'impact réel sur l'insertion."
+}

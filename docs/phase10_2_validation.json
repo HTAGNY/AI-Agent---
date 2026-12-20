@@ -1,0 +1,13 @@
+{
+  "release": "0.10.2",
+  "scope": "RAG prompt consistency and generated-answer cleanup",
+  "automated_tests": {"passed": 46, "failed": 0},
+  "system_prompt_conflict": "corrected",
+  "qwen_live_generation": "not_verified_in_build_environment",
+  "decision": "CONDITIONAL",
+  "manual_validation_required": [
+    "Run the three functional questions with local Ollama/Qwen",
+    "Review factual accuracy and whether every instruction is supported by retrieved passages",
+    "Check that source references appear only in the final source section"
+  ]
+}

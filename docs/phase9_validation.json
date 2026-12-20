@@ -1,0 +1,26 @@
+{
+  "release": "0.9.0",
+  "phase": "rag_source_presentation_and_answer_cleanup",
+  "automated_tests": {
+    "passed": 42,
+    "failed": 0
+  },
+  "implemented": [
+    "prompt instructs Qwen to omit inline source markers and URLs",
+    "CLI and Streamlit keep the source list in a separate final section",
+    "defensive removal of model-generated inline source markers and duplicate bibliographies",
+    "regression tests for source formatting"
+  ],
+  "requires_user_local_validation": [
+    "run the CLI with local Ollama/Qwen and verify that sources appear only at the end",
+    "run the Streamlit interface and verify the same presentation",
+    "review whether every displayed source is relevant to the question"
+  ],
+  "live_qwen_generation": "NOT_VERIFIED_IN_BUILD_ENVIRONMENT",
+  "release_decision": "CONDITIONAL",
+  "notes": [
+    "Automated tests use deterministic fake embeddings and generation; they do not prove live answer quality.",
+    "The source list represents unique documents that supplied retrieved passages; it is not a claim that the model explicitly quoted every source.",
+    "Re-ingestion is not required for this formatting-only change."
+  ]
+}

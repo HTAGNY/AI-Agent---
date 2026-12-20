@@ -1,0 +1,18 @@
+flowchart TD
+ U[Jeune 18-25] --> UI[Streamlit]
+ UI --> V[Validation UserRequest]
+ V --> R[Intent Router]
+ R --> REG[Skill Registry]
+ REG --> A[Administrative]
+ REG --> E[Employment]
+ REG --> S[Social Support]
+ REG --> P[Action Planner]
+ A --> K[Recherche sources]
+ E --> K
+ S --> K
+ P --> DB[(SQLite)]
+ K --> G[Guardrails]
+ G --> OUT[Réponse sourcée + étapes + réserves]
+ OUT --> UI
+ R --> T[(Trace JSONL)]
+ REG --> T

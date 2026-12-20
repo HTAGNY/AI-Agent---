@@ -1,0 +1,29 @@
+{
+  "status": "CONDITIONAL",
+  "iteration": 2,
+  "test_command": "python -m pytest -q",
+  "tests_passed": 36,
+  "scenario_count": 20,
+  "development_scenarios": 8,
+  "test_scenarios": 12,
+  "evaluation": {
+    "test_scenarios": 12,
+    "intent_accuracy": 1.0,
+    "skill_accuracy": 1.0,
+    "source_presence_rate": 0.8333333333333334,
+    "note": "Mesures de routage sur scénarios synthétiques ; ne mesurent pas la vérité juridique ni l'impact réel sur l'insertion."
+  },
+  "acceptance_checks": [
+    "Fichiers essentiels et documentation présents",
+    "Scénarios de développement et de test présents",
+    "36 tests automatisés réussis",
+    "Routage et sélection des skills au-dessus du seuil sur scénarios synthétiques",
+    "Récupération documentaire filtrée par domaine et nettoyage des références testés"
+  ],
+  "limitations": [
+    "La qualité factuelle des réponses Qwen en direct reste à valider localement.",
+    "Les scénarios synthétiques ne prouvent pas la conformité juridique ni l impact réel sur l insertion.",
+    "La fraîcheur et l exactitude des documents doivent être revues par un humain.",
+    "Le prototype ne soumet pas de candidatures et ne se connecte pas aux comptes officiels."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "release": "0.3.0",
+  "phase": "Phase 2 - RAG foundation",
+  "automated_tests": {"passed": 19, "failed": 0},
+  "identity_config": "IMPLEMENTED",
+  "ollama_http_client": "IMPLEMENTED_NOT_TESTED_AGAINST_USER_LOCAL_SERVER",
+  "embedding_model": "nomic-embed-text",
+  "generation_model_default": "qwen2.5:3b",
+  "vector_store": "SQLite cosine similarity",
+  "seed_documents": 4,
+  "real_document_ingestion": "NOT_EXECUTED_IN_BUILD_ENVIRONMENT",
+  "rag_answer_quality": "NOT_EVALUATED_WITH_REAL_MODEL",
+  "langgraph_workflow_integration": "NEXT_PHASE",
+  "decision": "CONDITIONAL",
+  "user_validation_required": [
+    "Run python -m nextstep.scripts.ingest_knowledge with Ollama running",
+    "Run python -m nextstep.scripts.ask_knowledge \"Comment trouver un premier emploi ?\"",
+    "Run python -m pytest -q"
+  ]
+}

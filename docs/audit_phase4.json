@@ -1,0 +1,10 @@
+{
+  "status": "ACCEPTED",
+  "iteration": 1,
+  "reasons": [
+    "Artefacts et documentation présents.",
+    "20 scénarios minimum répartis dev/test.",
+    "Tests automatisés réussis.",
+    "Routage et skills au-dessus du seuil : 100% / 100%."
+  ]
+}

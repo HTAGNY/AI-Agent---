@@ -1,0 +1,20 @@
+{
+  "release": "0.2.0",
+  "phase": "1 - LangGraph orchestration foundation",
+  "automated_tests": {
+    "passed": 14,
+    "failed": 0,
+    "command": "python -m pytest -q"
+  },
+  "langgraph_runtime": "NOT_VERIFIED",
+  "reason": "The build environment had no network access, so LangGraph could not be installed. The deterministic fallback was exercised instead.",
+  "ollama_generation": "NOT_IMPLEMENTED_IN_PHASE_1",
+  "ollama_connectivity": "Implemented but not tested against the user's local Ollama instance.",
+  "decision": "CONDITIONAL",
+  "required_local_validation": [
+    "Install requirements.txt in a clean Python 3.11+ virtual environment.",
+    "Confirm LangGraph is installed and NextStepGraph.engine returns 'langgraph'.",
+    "Start Ollama and verify the configured Qwen model is listed.",
+    "Run pytest -q again."
+  ]
+}

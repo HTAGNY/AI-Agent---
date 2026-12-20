@@ -1,0 +1,24 @@
+{
+  "release": "0.10.0",
+  "focus": "retrieval relevance and abstention",
+  "automated_tests": {
+    "passed": 44,
+    "failed": 0,
+    "environment": "local development runtime"
+  },
+  "regressions": [
+    "unrelated semantic candidate rejected when no meaningful topic term is shared",
+    "relevant moving-document passage retained",
+    "source markers remain outside generated answer body",
+    "generated source bibliography is stripped"
+  ],
+  "ollama_generation": "NOT_VERIFIED_IN_THIS_BUILD_ENVIRONMENT",
+  "local_validation_required": [
+    "re-run knowledge ingestion",
+    "test employment query with Qwen",
+    "test moving query with Qwen",
+    "test unsupported scholarship-amount query and confirm abstention",
+    "check that sources appear only in the final CLI section"
+  ],
+  "decision": "CONDITIONAL"
+}

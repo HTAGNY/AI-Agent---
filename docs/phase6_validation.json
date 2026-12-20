@@ -1,0 +1,25 @@
+{
+  "release": "0.8.0",
+  "phase": "rag_domain_detection_and_moving_knowledge_coverage",
+  "automated_tests": {
+    "passed": 41,
+    "failed": 0
+  },
+  "implemented": [
+    "automatic intent/domain detection for direct RAG calls",
+    "CLI passes detected domain",
+    "official Service-Public moving document added",
+    "prompt guard against unsupported obligations and invented procedures"
+  ],
+  "requires_user_local_validation": [
+    "re-ingest documents with Ollama embeddings",
+    "run both employment and moving questions with local Qwen",
+    "manually verify factual accuracy and source support"
+  ],
+  "release_decision": "CONDITIONAL",
+  "notes": [
+    "Unit tests use deterministic test doubles.",
+    "Live Qwen answer quality has not been tested in this build environment.",
+    "The new moving document is not present in the existing SQLite index until ingestion is rerun."
+  ]
+}

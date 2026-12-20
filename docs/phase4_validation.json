@@ -1,0 +1,22 @@
+{
+  "release": "0.5.0",
+  "phase": "domain_guidance_and_contextual_rag",
+  "automated_tests": {"passed": 28, "failed": 0},
+  "evaluation": {
+    "test_scenarios": 12,
+    "intent_accuracy": 1.0,
+    "skill_accuracy": 1.0,
+    "source_presence_rate": 0.8333333333333334,
+    "scope": "synthetic routing scenarios only"
+  },
+  "domain_rag_integration": "IMPLEMENTED_WITH_SAFE_FALLBACK",
+  "administrative_moving_journey": "IMPLEMENTED_AND_UNIT_TESTED",
+  "ollama_live_generation": "NOT_VERIFIED_IN_BUILD_ENVIRONMENT",
+  "retrieval_factuality": "REQUIRES_LOCAL_AND_HUMAN_VALIDATION",
+  "release_decision": "CONDITIONAL",
+  "notes": [
+    "Ollama availability is checked locally before attempting RAG; tests do not prove live Qwen generation.",
+    "The 100% intent and skill scores concern 12 synthetic test scenarios, not real-world factual correctness.",
+    "When RAG is unavailable, the deterministic guidance and catalogue sources are used."
+  ]
+}
