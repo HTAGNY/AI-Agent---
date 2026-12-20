@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # NEXT STEP — Assistant d'autonomie des 18–25 ans
 Projet 1 — Domain Specific Agent Harness | Version 0.10.2 | France | 20/12/2026
 
