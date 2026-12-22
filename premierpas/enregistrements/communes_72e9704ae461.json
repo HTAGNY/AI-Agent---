@@ -1,0 +1,21 @@
+{
+ "service": "communes",
+ "params": {
+  "nom": "Grenoble",
+  "fields": "nom,code,departement,population",
+  "boost": "population",
+  "limit": 10
+ },
+ "reponse": [
+  {
+   "nom": "Grenoble",
+   "code": "38185",
+   "population": 156140,
+   "_score": 2.5614,
+   "departement": {
+    "code": "38",
+    "nom": "Isère"
+   }
+  }
+ ]
+}

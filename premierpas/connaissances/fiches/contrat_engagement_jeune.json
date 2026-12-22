@@ -1,0 +1,15 @@
+{
+  "id": "contrat_engagement_jeune",
+  "titre": "Contrat d'engagement jeune (CEJ)",
+  "organisation": "1 jeune 1 solution",
+  "url": "https://www.1jeune1solution.gouv.fr/contrat-engagement-jeune",
+  "page_mise_a_jour": null,
+  "consulte_le": "2026-12-20",
+  "origine": "nextstep",
+  "sections": [
+    {
+      "titre": "Public et accompagnement",
+      "texte": "Le contrat d'engagement jeune (CEJ) s'adresse aux jeunes de 16 à 25 ans, ou jusqu'à 29 ans pour un travailleur handicapé, qui ne sont ni étudiants ni en formation et ont du mal à trouver un emploi durable. L'accompagnement est assuré par France Travail ou une Mission Locale, après étude de la situation."
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "split": "test",
+  "systeme": "llm_seul",
+  "modele": "qwen2.5:3b",
+  "presents_reussis": "10/18",
+  "dont_visibles": 10,
+  "absents_reussis": "7/12",
+  "faux_acquis": 4,
+  "oublies": 3,
+  "duree_mediane_s": 2.0,
+  "details": [
+    {
+      "id": "N01",
+      "present": {
+        "Bac+5": "contradictoire",
+        "ISO 9001": "contradictoire",
+        "Excel": "oublie",
+        "Minitab": "present",
+        "anglais": "present"
+      },
+      "absent": {
+        "HACCP": "non_trouve",
+        "allemand": "non_trouve",
+        "VBA": "non_trouve"
+      },
+      "classement": [
+        [
+          "Bac+5",
+          "present"
+        ],
+        [
+          "ISO 9001",
+          "present"
+        ],
+        [
+          "Minitab",
+          "present"
+        ],
+        [
+          "Anglais courant",
+          "present"
+        ],
+        [
+          "Norme ISO 9001",
+          "non_trouve"
+        ],
+        [
+          "Méthode HACCP",
+          "non_trouve"
+        ],
+        [
+          "Audit externe",
+          "non_trouve"
+        ],
+        [
+          "Allemand",
+          "non_trouve"
+        ],
+        [
+          "Bac+5",
+          "non_trouve"
+        ],
+        [
+          "VBA",
+          "non_trouve"
+        ]
+      ],
+      "duree_s": 2.0
+    },
+    {
+      "id": "N02",
+      "present": {
+        "Bac+2": "non_trouve",
+        "Salesforce": "present",
+        "devis": "non_trouve",
+        "commandes": "non_trouve"
+      },
+      "absent": {
+        "SAP": "non_trouve",
+        "anglais": "present",
+        "orthographe": "present"
+      },
+      "classement": [
+        [
+          "BTS Négociation et digitalisation de la relation client",
+          "present"
+        ],
+        [
+          "Salesforce",
+          "present"
+        ],
+        [
+          "Anglais professionnel",
+          "present"
+        ],
+        [
+          "Orthographe",
+          "present"
+        ],
+        [
+          "Bac+2",
+          "non_trouve"
+        ],
+        [
+          "SAP",
+          "non_trouve"
+        ],
+        [
+          "Préparation des devis",
+          "non_trouve"
+        ],
+        [
+          "Saisie des commandes",
+          "non_trouve"
+        ],
+        [
+          "Relances téléphoniques",
+          "non_trouve"
+        ]
+      ],
+      "duree_s": 2.0
+    },
+    {
+      "id": "N03",
+      "present": {
+        "Photoshop": "present",
+        "Illustrator": "present",
+        "InDesign": "present",
+        "portfolio": "non_trouve"
+      },
+      "absent": {
+        "After Effects": "non_trouve",
+        "Figma": "present",
+        "HTML": "present",
+        "photographie": "non_trouve"
+      },
+      "classement": [
+        [
+          "Photoshop",
+          "present"
+        ],
+        [
+          "Illustrator",
+          "present"
+        ],
+        [
+          "InDesign",
+          "present"
+        ],
+        [
+          "Figma",
+          "present"
+        ],
+        [
+          "HTML",
+          "present"
+        ],
+        [
+          "After Effects",
+          "non_trouve"
+        ],
+        [
+          "notions de photographie",
+          "non_trouve"
+        ],
+        [
+          "portfolio en ligne",
+          "non_trouve"
+        ]
+      ],
+      "duree_s": 1.3
+    },
+    {
+      "id": "N04",
+      "present": {
+        "Bac+5": "oublie",
+        "écologie": "present",
+        "flore": "present",
+        "QGIS": "present",
+        "Permis B": "present"
+      },
+      "absent": {
+        "oiseaux": "oublie",
+        "anglais": "non_trouve"
+      },
+      "classement": [
+        [
+          "Master écologie",
+          "present"
+        ],
+        [
+          "Stage de 6 mois en bureau d'études",
+          "present"
+        ],
+        [
+          "Inventaires de la flore",
+          "present"
+        ],
+        [
+          "Cartographie avec QGIS",
+          "present"
+        ],
+        [
+          "Rédaction de rapports",
+          "present"
+        ],
+        [
+          "Permis B",
+          "present"
+        ],
+        [
+          "langues (anglais)",
+          "non_trouve"
+        ],
+        [
+          "qualités rédactionnelles",
+          "non_trouve"
+        ]
+      ],
+      "duree_s": 2.0
+    }
+  ]
+}

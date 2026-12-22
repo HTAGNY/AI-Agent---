@@ -1,0 +1,9 @@
+[server]
+address = "localhost"   # l'application n'est pas visible depuis le réseau
+maxUploadSize = 5       # Mo, comme la limite de l'outil lire_document
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"  # masque « Deploy » : la mise en ligne n'est pas prévue

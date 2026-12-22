@@ -1,0 +1,61 @@
+{
+ "service": "communes",
+ "params": {
+  "nom": "Rennes",
+  "fields": "nom,code,departement,population",
+  "boost": "population",
+  "limit": 10
+ },
+ "reponse": [
+  {
+   "nom": "Rennes",
+   "code": "35238",
+   "population": 230890,
+   "_score": 3.3089,
+   "departement": {
+    "code": "35",
+    "nom": "Ille-et-Vilaine"
+   }
+  },
+  {
+   "nom": "Rennes-le-Château",
+   "code": "11309",
+   "population": 89,
+   "_score": 0.775780549056794,
+   "departement": {
+    "code": "11",
+    "nom": "Aude"
+   }
+  },
+  {
+   "nom": "Rennes-les-Bains",
+   "code": "11310",
+   "population": 238,
+   "_score": 0.76025704256788,
+   "departement": {
+    "code": "11",
+    "nom": "Aude"
+   }
+  },
+  {
+   "nom": "Rennes-sur-Loue",
+   "code": "25488",
+   "population": 108,
+   "_score": 0.6750487708618494,
+   "departement": {
+    "code": "25",
+    "nom": "Doubs"
+   }
+  },
+  {
+   "nom": "Rennes-en-Grenouilles",
+   "code": "53189",
+   "population": 112,
+   "_score": 0.6249058500237304,
+   "departement": {
+    "code": "53",
+    "nom": "Mayenne"
+   }
+  }
+ ]
+}

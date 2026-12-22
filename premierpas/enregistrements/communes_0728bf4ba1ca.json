@@ -1,0 +1,81 @@
+{
+ "service": "communes",
+ "params": {
+  "nom": "Dijon",
+  "fields": "nom,code,departement,population",
+  "boost": "population",
+  "limit": 10
+ },
+ "reponse": [
+  {
+   "nom": "Dijon",
+   "code": "21231",
+   "population": 161830,
+   "_score": 2.6183,
+   "departement": {
+    "code": "21",
+    "nom": "Côte-d'Or"
+   }
+  },
+  {
+   "nom": "Fontaine-lès-Dijon",
+   "code": "21278",
+   "population": 9252,
+   "_score": 0.8221684971285717,
+   "departement": {
+    "code": "21",
+    "nom": "Côte-d'Or"
+   }
+  },
+  {
+   "nom": "Asnières-lès-Dijon",
+   "code": "21027",
+   "population": 1310,
+   "_score": 0.7034608551854757,
+   "departement": {
+    "code": "21",
+    "nom": "Côte-d'Or"
+   }
+  },
+  {
+   "nom": "Hauteville-lès-Dijon",
+   "code": "21315",
+   "population": 1195,
+   "_score": 0.6971168870672763,
+   "departement": {
+    "code": "21",
+    "nom": "Côte-d'Or"
+   }
+  },
+  {
+   "nom": "Perrigny-lès-Dijon",
+   "code": "21481",
+   "population": 2385,
+   "_score": 0.6852237421710059,
+   "departement": {
+    "code": "21",
+    "nom": "Côte-d'Or"
+   }
+  },
+  {
+   "nom": "Plombières-lès-Dijon",
+   "code": "21485",
+   "population": 2497,
+   "_score": 0.6507901283303731,
+   "departement": {
+    "code": "21",
+    "nom": "Côte-d'Or"
+   }
+  },
+  {
+   "nom": "Sennecey-lès-Dijon",
+   "code": "21605",
+   "population": 2151,
+   "_score": 0.6485932505251465,
+   "departement": {
+    "code": "21",
+    "nom": "Côte-d'Or"
+   }
+  }
+ ]
+}

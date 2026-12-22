@@ -1,0 +1,16 @@
+[
+  {"id": "D01", "split": "developpement", "messages": ["Je cherche un poste de data analyst à Lyon"], "metier": "data analyst", "commune": "69123"},
+  {"id": "D02", "split": "developpement", "messages": ["Je cherche un emploi", "comptable", "à Nantes"], "metier": "comptable", "commune": "44109"},
+  {"id": "D03", "split": "developpement", "messages": ["Tu as des offres d'infirmier à Saint-Denis ?", "93"], "metier": "infirmier", "commune": "93066"},
+  {"id": "D04", "split": "developpement", "messages": ["Y a-t-il du travail pour un juriste ?", "Bordeaux"], "metier": "juriste", "commune": "33063"},
+  {"id": "T01", "split": "test", "messages": ["Montre-moi des annonces de développeur web à Toulouse"], "metier": "développeur web", "commune": "31555"},
+  {"id": "T02", "split": "test", "messages": ["Je veux travailler dans la communication à Lille"], "metier": "communication", "commune": "59350"},
+  {"id": "T03", "split": "test", "messages": ["Des postes d'ingénieur mécanique", "Grenoble"], "metier": "ingénieur mécanique", "commune": "38185"},
+  {"id": "T04", "split": "test", "messages": ["Est-ce que ça embauche à Rennes ?", "chargé de recrutement"], "metier": "chargé de recrutement", "commune": "35238"},
+  {"id": "T05", "split": "test", "messages": ["Je suis à Marseille et je cherche un job de contrôleur de gestion"], "metier": "contrôleur de gestion", "commune": "13055"},
+  {"id": "T06", "split": "test", "messages": ["Trouve-moi un CDI de chef de projet à Paris"], "metier": "chef de projet", "commune": "75056"},
+  {"id": "T07", "split": "test", "messages": ["Qui recrute des pharmaciens près de Dijon ?"], "metier": "pharmacien", "commune": "21231"},
+  {"id": "T08", "split": "test", "messages": ["J'aimerais voir les offres disponibles", "graphiste", "Montpellier"], "metier": "graphiste", "commune": "34172"},
+  {"id": "T09", "split": "test", "messages": ["Offre d'emploi biologiste St-Étienne"], "metier": "biologiste", "commune": "42218"},
+  {"id": "T10", "split": "test", "messages": ["Je sors d'un BTS et je vise un poste d'assistant RH à Strasbourg"], "metier": "assistant rh", "commune": "67482"}
+]

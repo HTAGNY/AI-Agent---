@@ -1,0 +1,197 @@
+{
+  "split": "developpement",
+  "systeme": "llm_seul",
+  "modele": "qwen2.5:3b",
+  "presents_reussis": "7/12",
+  "dont_visibles": 7,
+  "absents_reussis": "4/6",
+  "faux_acquis": 0,
+  "oublies": 2,
+  "duree_mediane_s": 1.4,
+  "details": [
+    {
+      "id": "D01",
+      "present": {
+        "Bac+5": "non_trouve",
+        "Python": "present",
+        "Power BI": "present",
+        "anglais": "present"
+      },
+      "absent": {
+        "SQL": "non_trouve",
+        "Snowflake": "non_trouve"
+      },
+      "classement": [
+        [
+          "Python",
+          "present"
+        ],
+        [
+          "Power BI",
+          "present"
+        ],
+        [
+          "Anglais",
+          "present"
+        ],
+        [
+          "Statistiques",
+          "non_trouve"
+        ],
+        [
+          "Bac+5",
+          "non_trouve"
+        ],
+        [
+          "SQL",
+          "non_trouve"
+        ],
+        [
+          "Connaissance de Snowflake",
+          "non_trouve"
+        ],
+        [
+          "Excel",
+          "non_trouve"
+        ]
+      ],
+      "duree_s": 1.4
+    },
+    {
+      "id": "D02",
+      "present": {
+        "Bac+2": "non_trouve",
+        "ressources humaines": "contradictoire",
+        "Excel": "present",
+        "Silae": "present",
+        "organisation": "contradictoire"
+      },
+      "absent": {
+        "anglais": "oublie",
+        "paie": "non_trouve"
+      },
+      "classement": [
+        [
+          "Licence professionnelle gestion des ressources humaines",
+          "present"
+        ],
+        [
+          "Alternance dans un groupe de distribution",
+          "present"
+        ],
+        [
+          "Rédaction des contrats de travail",
+          "present"
+        ],
+        [
+          "Suivi des absences",
+          "present"
+        ],
+        [
+          "Accueil des nouveaux salariés",
+          "present"
+        ],
+        [
+          "Préparation de leur arrivée",
+          "present"
+        ],
+        [
+          "Tri des candidatures",
+          "present"
+        ],
+        [
+          "Organisation des entretiens",
+          "present"
+        ],
+        [
+          "Word",
+          "present"
+        ],
+        [
+          "Excel",
+          "present"
+        ],
+        [
+          "Silae",
+          "present"
+        ],
+        [
+          "B",
+          "present"
+        ],
+        [
+          "Bac+2",
+          "non_trouve"
+        ],
+        [
+          "Expérience en ressources humaines",
+          "non_trouve"
+        ],
+        [
+          "Sens de l'organisation indispensable",
+          "non_trouve"
+        ],
+        [
+          "Maîtrise de la paie",
+          "non_trouve"
+        ]
+      ],
+      "duree_s": 3.2
+    },
+    {
+      "id": "D03",
+      "present": {
+        "React": "present",
+        "Git": "present",
+        "travail en équipe": "oublie"
+      },
+      "absent": {
+        "TypeScript": "contradictoire",
+        "Docker": "non_trouve"
+      },
+      "classement": [
+        [
+          "React",
+          "present"
+        ],
+        [
+          "TypeScript",
+          "present"
+        ],
+        [
+          "HTML",
+          "present"
+        ],
+        [
+          "CSS",
+          "present"
+        ],
+        [
+          "Git",
+          "present"
+        ],
+        [
+          "Java",
+          "present"
+        ],
+        [
+          "MySQL",
+          "present"
+        ],
+        [
+          "autonome",
+          "present"
+        ],
+        [
+          "TypeScript",
+          "non_trouve"
+        ],
+        [
+          "Docker",
+          "non_trouve"
+        ]
+      ],
+      "duree_s": 1.2
+    }
+  ]
+}

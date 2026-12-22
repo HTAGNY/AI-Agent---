@@ -1,0 +1,15 @@
+{
+  "id": "mobili_jeune",
+  "titre": "Aide au logement Mobili-Jeune",
+  "organisation": "Service-Public.fr (DILA)",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33173",
+  "page_mise_a_jour": null,
+  "consulte_le": "2026-12-20",
+  "origine": "nextstep",
+  "sections": [
+    {
+      "titre": "Qui est concerné",
+      "texte": "Mobili-Jeune est une aide d'Action Logement qui prend en charge une partie du loyer d'un alternant de moins de 30 ans, en apprentissage ou en contrat de professionnalisation dans une entreprise privée non agricole. La demande se fait auprès d'Action Logement."
+    }
+  ]
+}

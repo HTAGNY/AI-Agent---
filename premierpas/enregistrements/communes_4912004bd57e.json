@@ -1,0 +1,41 @@
+{
+ "service": "communes",
+ "params": {
+  "nom": "Toulouse",
+  "fields": "nom,code,departement,population",
+  "boost": "population",
+  "limit": 10
+ },
+ "reponse": [
+  {
+   "nom": "Toulouse",
+   "code": "31555",
+   "population": 514819,
+   "_score": 6.14819,
+   "departement": {
+    "code": "31",
+    "nom": "Haute-Garonne"
+   }
+  },
+  {
+   "nom": "Toulouse-le-Château",
+   "code": "39533",
+   "population": 204,
+   "_score": 0.7920203632596451,
+   "departement": {
+    "code": "39",
+    "nom": "Jura"
+   }
+  },
+  {
+   "nom": "Vieille-Toulouse",
+   "code": "31575",
+   "population": 1230,
+   "_score": 0.7756974891110195,
+   "departement": {
+    "code": "31",
+    "nom": "Haute-Garonne"
+   }
+  }
+ ]
+}

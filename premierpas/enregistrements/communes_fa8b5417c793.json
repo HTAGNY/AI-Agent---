@@ -1,0 +1,111 @@
+{
+ "service": "communes",
+ "params": {
+  "nom": "Saint-Denis",
+  "fields": "nom,code,departement,population",
+  "boost": "population",
+  "limit": 10
+ },
+ "reponse": [
+  {
+   "nom": "Saint-Denis",
+   "code": "97411",
+   "population": 155634,
+   "_score": 0.7623894536214287,
+   "departement": {
+    "code": "974",
+    "nom": "La Réunion"
+   }
+  },
+  {
+   "nom": "Saint-Denis",
+   "code": "93066",
+   "population": 149077,
+   "_score": 0.7428342002224454,
+   "departement": {
+    "code": "93",
+    "nom": "Seine-Saint-Denis"
+   }
+  },
+  {
+   "nom": "Saint-Denis",
+   "code": "11339",
+   "population": 523,
+   "_score": 0.2997945306429774,
+   "departement": {
+    "code": "11",
+    "nom": "Aude"
+   }
+  },
+  {
+   "nom": "Saint-Denis",
+   "code": "30247",
+   "population": 296,
+   "_score": 0.2991175377313457,
+   "departement": {
+    "code": "30",
+    "nom": "Gard"
+   }
+  },
+  {
+   "nom": "Saint-Deniscourt",
+   "code": "60571",
+   "population": 80,
+   "_score": 0.28795554796141404,
+   "departement": {
+    "code": "60",
+    "nom": "Oise"
+   }
+  },
+  {
+   "nom": "Saint-Denis-en-Val",
+   "code": "45274",
+   "population": 7766,
+   "_score": 0.22704045408433127,
+   "departement": {
+    "code": "45",
+    "nom": "Loiret"
+   }
+  },
+  {
+   "nom": "Villeneuve-Saint-Denis",
+   "code": "77510",
+   "population": 1369,
+   "_score": 0.22703609006353145,
+   "departement": {
+    "code": "77",
+    "nom": "Seine-et-Marne"
+   }
+  },
+  {
+   "nom": "Neuville Saint Denis",
+   "code": "28319",
+   "population": 647,
+   "_score": 0.22329572814039744,
+   "departement": {
+    "code": "28",
+    "nom": "Eure-et-Loir"
+   }
+  },
+  {
+   "nom": "L'Île-Saint-Denis",
+   "code": "93039",
+   "population": 8696,
+   "_score": 0.2223985395919809,
+   "departement": {
+    "code": "93",
+    "nom": "Seine-Saint-Denis"
+   }
+  },
+  {
+   "nom": "Le Mesnil-Saint-Denis",
+   "code": "78397",
+   "population": 7276,
+   "_score": 0.22235515135260617,
+   "departement": {
+    "code": "78",
+    "nom": "Yvelines"
+   }
+  }
+ ]
+}

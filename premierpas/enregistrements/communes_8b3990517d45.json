@@ -1,0 +1,41 @@
+{
+ "service": "communes",
+ "params": {
+  "nom": "Montpellier",
+  "fields": "nom,code,departement,population",
+  "boost": "population",
+  "limit": 10
+ },
+ "reponse": [
+  {
+   "nom": "Montpellier",
+   "code": "34172",
+   "population": 310240,
+   "_score": 4.102399999999999,
+   "departement": {
+    "code": "34",
+    "nom": "Hérault"
+   }
+  },
+  {
+   "nom": "Murviel-lès-Montpellier",
+   "code": "34179",
+   "population": 2075,
+   "_score": 0.6807501813494977,
+   "departement": {
+    "code": "34",
+    "nom": "Hérault"
+   }
+  },
+  {
+   "nom": "Montpellier-de-Médillan",
+   "code": "17244",
+   "population": 700,
+   "_score": 0.6496783473321477,
+   "departement": {
+    "code": "17",
+    "nom": "Charente-Maritime"
+   }
+  }
+ ]
+}

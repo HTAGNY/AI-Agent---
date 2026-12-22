@@ -1,0 +1,23 @@
+{
+  "id": "prime_activite",
+  "titre": "Prime d'activité des étudiants, stagiaires et apprentis",
+  "organisation": "Service-Public.fr (DILA)",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33375",
+  "page_mise_a_jour": "2026-12-01",
+  "consulte_le": "2026-12-22",
+  "origine": "premierpas",
+  "sections": [
+    {
+      "titre": "À quoi elle sert et qui peut l'avoir",
+      "texte": "La prime d'activité est une aide versée par la Caf ou la MSA aux personnes qui travaillent avec des revenus modestes. Un étudiant salarié ou un apprenti de plus de 18 ans, français, doit gagner plus de 1 162,80 € par mois et résider en France. La condition de revenu ne s'applique pas à un parent qui élève seul son enfant."
+    },
+    {
+      "titre": "Cas des stagiaires",
+      "texte": "La gratification de stage ne compte pas comme un revenu d'activité. Un stagiaire doit donc avoir en plus un emploi suffisamment rémunéré pour demander la prime d'activité."
+    },
+    {
+      "titre": "Comment la demander",
+      "texte": "La demande de prime d'activité se fait en ligne, sur le site de la Caf ou de la MSA pour le régime agricole. Un simulateur officiel permet d'estimer ses droits. La prime est attribuée pour 3 mois, selon les revenus du trimestre précédent."
+    }
+  ]
+}

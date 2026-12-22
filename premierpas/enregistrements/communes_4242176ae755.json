@@ -1,0 +1,91 @@
+{
+ "service": "communes",
+ "params": {
+  "nom": "Paris",
+  "fields": "nom,code,departement,population",
+  "boost": "population",
+  "limit": 10
+ },
+ "reponse": [
+  {
+   "nom": "Paris",
+   "code": "75056",
+   "population": 2103778,
+   "_score": 9.535435286815508,
+   "departement": {
+    "code": "75",
+    "nom": "Paris"
+   }
+  },
+  {
+   "nom": "Parisot",
+   "code": "81202",
+   "population": 1033,
+   "_score": 0.5146125221077134,
+   "departement": {
+    "code": "81",
+    "nom": "Tarn"
+   }
+  },
+  {
+   "nom": "Parisot",
+   "code": "82137",
+   "population": 557,
+   "_score": 0.5121880116950436,
+   "departement": {
+    "code": "82",
+    "nom": "Tarn-et-Garonne"
+   }
+  },
+  {
+   "nom": "Cormeilles-en-Parisis",
+   "code": "95176",
+   "population": 27292,
+   "_score": 0.46319342931816143,
+   "departement": {
+    "code": "95",
+    "nom": "Val-d'Oise"
+   }
+  },
+  {
+   "nom": "Seyssinet-Pariset",
+   "code": "38485",
+   "population": 11739,
+   "_score": 0.4283454721108535,
+   "departement": {
+    "code": "38",
+    "nom": "Isère"
+   }
+  },
+  {
+   "nom": "Fontenay-en-Parisis",
+   "code": "95241",
+   "population": 2219,
+   "_score": 0.3937535802852184,
+   "departement": {
+    "code": "95",
+    "nom": "Val-d'Oise"
+   }
+  },
+  {
+   "nom": "Paris-l'Hôpital",
+   "code": "71343",
+   "population": 285,
+   "_score": 0.29782197138961386,
+   "departement": {
+    "code": "71",
+    "nom": "Saône-et-Loire"
+   }
+  },
+  {
+   "nom": "Le Touquet-Paris-Plage",
+   "code": "62826",
+   "population": 4224,
+   "_score": 0.2174956431208872,
+   "departement": {
+    "code": "62",
+    "nom": "Pas-de-Calais"
+   }
+  }
+ ]
+}

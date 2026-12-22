@@ -1,0 +1,233 @@
+[
+ {
+  "id": "D01",
+  "split": "developpement",
+  "metier": "data analyst",
+  "cv": "Data analyst junior\nFormation\nMaster Statistique et science des données, 2026\nExpériences\nStage de 6 mois dans une mutuelle, 2026\nCréation de tableaux de bord Power BI pour le service client\nNettoyage de données avec Python et pandas\nCompétences\nPython, Excel, Power BI, Git\nLangues\nAnglais courant (TOEIC 890)",
+  "annonce": "Data analyst junior H/F\nVous rejoignez notre équipe data pour analyser les ventes et présenter vos résultats.\nProfil recherché : diplômé d'un Bac+5 en statistiques, vous maîtrisez Python, SQL et Power BI.\nVous avez un bon niveau d'anglais. Rigueur et esprit de synthèse sont nécessaires.\nLa connaissance de Snowflake serait un plus.",
+  "present": [
+   "Bac+5",
+   "Python",
+   "Power BI",
+   "anglais"
+  ],
+  "absent": [
+   "SQL",
+   "Snowflake"
+  ]
+ },
+ {
+  "id": "D02",
+  "split": "developpement",
+  "metier": "assistante ressources humaines",
+  "cv": "Assistante RH\nLicence professionnelle gestion des ressources humaines, 2026\nAlternance dans un groupe de distribution, 2025-2026\nRédaction des contrats de travail et suivi des absences\nAccueil des nouveaux salariés et préparation de leur arrivée\nTri des candidatures et organisation des entretiens\nOutils : Word, Excel, Silae\nPermis B",
+  "annonce": "Assistant RH F/H\nMissions : administration du personnel et recrutement.\nVous avez au minimum un Bac+2 et une première expérience en ressources humaines.\nVous savez utiliser Excel et le logiciel Silae. Vous parlez anglais.\nDiscrétion et sens de l'organisation indispensables. La maîtrise de la paie est un plus.",
+  "present": [
+   "Bac+2",
+   "ressources humaines",
+   "Excel",
+   "Silae",
+   "organisation"
+  ],
+  "absent": [
+   "anglais",
+   "paie"
+  ]
+ },
+ {
+  "id": "D03",
+  "split": "developpement",
+  "metier": "développeur web",
+  "cv": "Développeur web\nBUT informatique, 2026\nProjet de groupe à 4 : site de réservation avec React et Node.js\nStage : correction d'anomalies sur une application Java\nCompétences : JavaScript, React, Node.js, Java, MySQL, Git",
+  "annonce": "Développeur front-end\nCompétences attendues : React, TypeScript, HTML et CSS, Git.\nVous aimez le travail en équipe et vous êtes autonome.\nDes notions de Docker sont appréciées.",
+  "present": [
+   "React",
+   "Git",
+   "travail en équipe"
+  ],
+  "absent": [
+   "TypeScript",
+   "Docker"
+  ]
+ },
+ {
+  "id": "D04",
+  "split": "developpement",
+  "metier": "comptable",
+  "cv": "Comptable junior\nDCG obtenu en 2025, Master comptabilité contrôle audit en 2026\nApprentissage en cabinet, 2024-2026\nTenue de la comptabilité de 15 petites entreprises\nPréparation des déclarations de TVA et des bilans\nLogiciels : Sage, Excel, Cegid\nEspagnol : niveau B2",
+  "annonce": "Comptable général H/F\nDe formation Bac+3 à Bac+5 en comptabilité, vous avez déjà travaillé en cabinet.\nVous maîtrisez Sage et Excel et vous préparez seul les déclarations de TVA.\nL'anglais est indispensable. La connaissance de SAP est appréciée.",
+  "present": [
+   "Bac+3",
+   "Sage",
+   "Excel",
+   "TVA",
+   "cabinet"
+  ],
+  "absent": [
+   "anglais",
+   "SAP"
+  ]
+ },
+ {
+  "id": "D05",
+  "split": "developpement",
+  "metier": "chargée de communication",
+  "cv": "Chargée de communication\nMaster communication des organisations, 2026\nStage au sein d'une association culturelle\nRédaction de la lettre d'information mensuelle\nAnimation des comptes Instagram et LinkedIn, 3 publications par semaine\nCréation de visuels sur Canva\nAnglais C1, italien A2",
+  "annonce": "Chargé(e) de communication digitale\nVotre mission : faire vivre nos réseaux sociaux et notre site.\nProfil : Bac+5 en communication, excellentes qualités rédactionnelles, anglais courant.\nVous utilisez Canva et Photoshop. Des bases en WordPress seraient un plus.",
+  "present": [
+   "Bac+5",
+   "anglais",
+   "Canva",
+   "rédactionnelles"
+  ],
+  "absent": [
+   "Photoshop",
+   "WordPress"
+  ]
+ },
+ {
+  "id": "D06",
+  "split": "developpement",
+  "metier": "technicien de maintenance",
+  "cv": "Technicien de maintenance industrielle\nBTS Maintenance des systèmes, 2026\nApprentissage de deux ans dans une usine agroalimentaire\nDépannage de lignes de conditionnement\nEntretien préventif des moteurs et convoyeurs\nLecture de schémas électriques\nPermis B, travail en 3x8 accepté",
+  "annonce": "Technicien de maintenance F/H\nVous possédez un BTS et des compétences en électricité, en hydraulique et en soudure.\nVous savez lire des schémas électriques. Permis B exigé.\nHabilitation électrique obligatoire. L'utilisation d'une GMAO est souhaitée.",
+  "present": [
+   "BTS",
+   "schémas électriques",
+   "Permis B"
+  ],
+  "absent": [
+   "hydraulique",
+   "soudure",
+   "GMAO"
+  ]
+ },
+ {
+  "id": "D07",
+  "split": "developpement",
+  "metier": "chef de projet",
+  "cv": "Diplômé d'une école de commerce, programme Master, 2026\nAlternance chez un éditeur de logiciels\nCoordination de 4 prestataires pour le lancement d'une application\nSuivi du budget et du planning\nAnimation des réunions hebdomadaires avec les clients\nOutils : Jira, Notion, PowerPoint\nAnglais courant, allemand scolaire",
+  "annonce": "Chef de projet junior\nDiplômé d'un Bac+5, vous savez gérer un budget et un planning.\nVous connaissez Jira et la méthode Scrum. Vous êtes à l'aise avec les clients.\nUne certification PMP est un atout.",
+  "present": [
+   "Bac+5",
+   "budget",
+   "planning",
+   "Jira",
+   "clients"
+  ],
+  "absent": [
+   "Scrum",
+   "PMP"
+  ]
+ },
+ {
+  "id": "D08",
+  "split": "developpement",
+  "metier": "juriste",
+  "cv": "Juriste en droit social\nMaster droit du travail, 2026\nStage de 6 mois en cabinet d'avocats\nRecherches de jurisprudence et rédaction de notes\nRelecture de contrats de travail\nBénévole dans une permanence d'accès au droit\nLangues : anglais B2",
+  "annonce": "Juriste droit social H/F\nTitulaire d'un Bac+5 en droit social, vous rédigez des contrats de travail.\nVous maîtrisez la rédaction juridique et la veille. Anglais demandé.\nLa connaissance du RGPD et du droit des sociétés est un plus.",
+  "present": [
+   "Bac+5",
+   "droit social",
+   "contrats de travail",
+   "anglais"
+  ],
+  "absent": [
+   "RGPD",
+   "droit des sociétés"
+  ]
+ },
+ {
+  "id": "D09",
+  "split": "developpement",
+  "metier": "vendeur",
+  "cv": "Conseiller de vente\nBTS Management commercial opérationnel, 2026\nAlternance dans un magasin de sport\nAccueil et conseil des clients, encaissement\nMise en rayon et inventaire\nAnimation d'une équipe de 2 saisonniers\nExcel, logiciel de caisse",
+  "annonce": "Vendeur conseil F/H\nVous assurez l'accueil des clients, l'encaissement et l'inventaire.\nUn BTS est apprécié. Vous parlez anglais et espagnol.\nUne expérience dans la décoration est souhaitée. Vous êtes à l'aise avec Excel.",
+  "present": [
+   "BTS",
+   "accueil",
+   "encaissement",
+   "inventaire",
+   "Excel"
+  ],
+  "absent": [
+   "anglais",
+   "espagnol",
+   "décoration"
+  ]
+ },
+ {
+  "id": "N01",
+  "split": "test",
+  "metier": "ingénieure qualité",
+  "cv": "Ingénieure qualité\nDiplôme d'ingénieur en agroalimentaire, 2026\nApprentissage de 3 ans dans une laiterie\nAudits internes et suivi des réclamations clients\nMise à jour des procédures ISO 9001\nOutils : Excel, Minitab\nAnglais C1",
+  "annonce": "Ingénieur qualité H/F\nTitulaire d'un Bac+5, vous connaissez la norme ISO 9001 et la méthode HACCP.\nVous réalisez des audits internes. Vous maîtrisez Excel et Minitab.\nAnglais courant exigé, allemand apprécié. Des bases en VBA sont un plus.",
+  "present": [
+   "Bac+5",
+   "ISO 9001",
+   "Excel",
+   "Minitab",
+   "anglais"
+  ],
+  "absent": [
+   "HACCP",
+   "allemand",
+   "VBA"
+  ]
+ },
+ {
+  "id": "N02",
+  "split": "test",
+  "metier": "assistant commercial",
+  "cv": "Assistant commercial\nBTS Négociation et digitalisation de la relation client, 2026\nAlternance chez un grossiste en matériel électrique\nSaisie des commandes et relances téléphoniques\nPréparation des devis\nLogiciels : Excel, Salesforce",
+  "annonce": "Assistant commercial F/H\nDe niveau Bac+2, vous êtes à l'aise au téléphone et avec Salesforce.\nVous préparez les devis et suivez les commandes dans SAP.\nAnglais professionnel nécessaire. Une bonne orthographe est attendue.",
+  "present": [
+   "Bac+2",
+   "Salesforce",
+   "devis",
+   "commandes"
+  ],
+  "absent": [
+   "SAP",
+   "anglais",
+   "orthographe"
+  ]
+ },
+ {
+  "id": "N03",
+  "split": "test",
+  "metier": "graphiste",
+  "cv": "Graphiste\nDN MADE graphisme, 2026\nStage en agence : maquettes de brochures et d'affiches\nRefonte du logo d'une association\nLogiciels : Photoshop, Illustrator, InDesign\nPortfolio en ligne\nAnglais B1",
+  "annonce": "Graphiste junior\nVous maîtrisez Photoshop, Illustrator, InDesign et After Effects.\nVous présentez un portfolio. Vous avez des notions de Figma et de HTML.\nLa photographie est un atout.",
+  "present": [
+   "Photoshop",
+   "Illustrator",
+   "InDesign",
+   "portfolio"
+  ],
+  "absent": [
+   "After Effects",
+   "Figma",
+   "HTML",
+   "photographie"
+  ]
+ },
+ {
+  "id": "N04",
+  "split": "test",
+  "metier": "chargé d'études environnement",
+  "cv": "Chargé d'études environnement\nMaster écologie, 2026\nStage de 6 mois en bureau d'études\nInventaires de la flore sur 12 sites\nCartographie avec QGIS\nRédaction de rapports pour les collectivités\nPermis B, bénévole dans une réserve naturelle",
+  "annonce": "Chargé d'études faune-flore H/F\nDe formation Bac+5 en écologie, vous savez reconnaître la flore et les oiseaux.\nVous utilisez QGIS et le langage R. Permis B indispensable.\nVos qualités rédactionnelles sont reconnues. L'anglais est un plus.",
+  "present": [
+   "Bac+5",
+   "écologie",
+   "flore",
+   "QGIS",
+   "Permis B"
+  ],
+  "absent": [
+   "oiseaux",
+   "anglais"
+  ]
+ }
+]

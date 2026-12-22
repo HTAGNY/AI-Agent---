@@ -1,0 +1,15 @@
+{
+  "id": "france_services",
+  "titre": "Aide aux démarches avec France Services",
+  "organisation": "France Services",
+  "url": "https://www.france-services.gouv.fr/demarches-et-services",
+  "page_mise_a_jour": null,
+  "consulte_le": "2026-12-20",
+  "origine": "nextstep",
+  "sections": [
+    {
+      "titre": "Se faire aider gratuitement",
+      "texte": "Les espaces France Services aident gratuitement à faire ses démarches administratives, y compris en ligne, par exemple avec la Caf, l'Assurance Maladie, les impôts ou France Travail. On peut aller dans n'importe quel espace, même hors de sa commune."
+    }
+  ]
+}

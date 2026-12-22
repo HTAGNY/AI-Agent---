@@ -1,0 +1,189 @@
+{
+  "split": "developpement",
+  "systeme": "agent",
+  "modele": "qwen2.5:3b",
+  "faits": "41/41",
+  "duree_mediane_s": 2.4,
+  "etapes_correctes": "11/11",
+  "details": [
+    {
+      "id": "D01",
+      "faits": 5,
+      "total": 5,
+      "etapes_ok": true,
+      "etapes": [
+        "parler_employeur",
+        "cibler",
+        "cv",
+        "candidater",
+        "contrat_apprenti",
+        "documents",
+        "france_travail",
+        "chomage",
+        "cej"
+      ],
+      "texte": "Ton contrat d'alternance se termine en septembre 2027, dans 9 mois. Voici ton plan :\n1. Avril 2027 — Demande à ton employeur s'il peut te garder\n   Demande quel contrat, quel poste et quelle date. Une réponse tôt te laisse le temps de chercher ailleurs. (conseil)\n2. Mai 2027 — Choisis le métier, le secteur et le contrat que tu vises\n   Clarifie le métier, le secteur et le type de contrat visés, puis lis les compétences demandées dans les offres. [1]\n3. Mai 2027 — Prépare ton CV et ta lettre\n   Adapte le CV à chaque poste avec les mots-clés de l'offre, et mets en valeur tes stages et projets d'études. [1]\n4. Juin 2027 — Commence à candidater\n   Combine offres publiées, candidatures spontanées, salons de recrutement et réseau professionnel. [1]\n5. Août 2027 — Si ton entreprise te garde, relis le contrat proposé\n   Aucune période d'essai ne peut être imposée, sauf si la convention collective prévoit le contraire. La durée de l'apprentissage compte pour l'ancienneté. [2]\n6. Septembre 2027 — Si tu quittes l'entreprise, récupère tes documents\n   L'employeur doit remettre un certificat de travail, une attestation France Travail et un solde de tout compte. [2]\n7. Septembre 2027 — Si tu es sans emploi, inscris-toi à France Travail\n   L'inscription se fait en ligne sur francetravail.fr. Elle est aussi possible dans une agence. [3]\n8. Septembre 2027 — Vérifie ton droit au chômage\n   La fin de ton contrat peut ouvrir droit aux allocations chômage, sous conditions. Demande-moi « ai-je droit au chômage ? » pour les vérifier. [4] Pour le chômage, l'inscription doit avoir lieu dans les 12 mois, donc avant septembre 2028. [5]\n9. Novembre 2027 — Si ta recherche est difficile, regarde le contrat d'engagement jeune\n   Le CEJ s'adresse aux jeunes de 16 à 25 ans qui ont du mal à trouver un emploi durable, avec un accompagnement par France Travail ou une Mission Locale. [6]\n\nVeux-tu que j'enregistre ce plan dans un fichier sur cet ordinateur ? (oui / non)",
+      "duree_s": 2.6
+    },
+    {
+      "id": "D02",
+      "faits": 2,
+      "total": 2,
+      "etapes_ok": true,
+      "etapes": [
+        "cibler",
+        "cv",
+        "candidater",
+        "france_travail",
+        "cej"
+      ],
+      "texte": "Ta formation s'est terminée en octobre 2026. Voici ton plan :\n1. Dès maintenant — Choisis le métier, le secteur et le contrat que tu vises\n   Clarifie le métier, le secteur et le type de contrat visés, puis lis les compétences demandées dans les offres. [1]\n2. Dès maintenant — Prépare ton CV et ta lettre\n   Adapte le CV à chaque poste avec les mots-clés de l'offre, et mets en valeur tes stages et projets d'études. [1]\n3. Dès maintenant — Commence à candidater\n   Combine offres publiées, candidatures spontanées, salons de recrutement et réseau professionnel. [1]\n4. Dès maintenant — Si tu es sans emploi, inscris-toi à France Travail\n   L'inscription se fait en ligne sur francetravail.fr. Elle est aussi possible dans une agence. [2]\n5. Dès maintenant — Si ta recherche est difficile, regarde le contrat d'engagement jeune\n   Le CEJ s'adresse aux jeunes de 16 à 25 ans qui ont du mal à trouver un emploi durable, avec un accompagnement par France Travail ou une Mission Locale. [3]\n\nVeux-tu que j'enregistre ce plan dans un fichier sur cet ordinateur ? (oui / non)",
+      "duree_s": 2.1
+    },
+    {
+      "id": "D03",
+      "faits": 5,
+      "total": 5,
+      "etapes_ok": true,
+      "etapes": [
+        "cibler",
+        "cv",
+        "candidater",
+        "france_travail",
+        "chomage",
+        "cej"
+      ],
+      "texte": "Ton contrat d'alternance se termine en mars 2027, dans 3 mois. Voici ton plan :\n1. Dès maintenant — Choisis le métier, le secteur et le contrat que tu vises\n   Clarifie le métier, le secteur et le type de contrat visés, puis lis les compétences demandées dans les offres. [1]\n2. Dès maintenant — Prépare ton CV et ta lettre\n   Adapte le CV à chaque poste avec les mots-clés de l'offre, et mets en valeur tes stages et projets d'études. [1]\n3. Dès maintenant — Commence à candidater\n   Combine offres publiées, candidatures spontanées, salons de recrutement et réseau professionnel. [1]\n4. Mars 2027 — Si tu es sans emploi, inscris-toi à France Travail\n   L'inscription se fait en ligne sur francetravail.fr. Elle est aussi possible dans une agence. [2]\n5. Mars 2027 — Vérifie ton droit au chômage\n   La fin de ton contrat peut ouvrir droit aux allocations chômage, sous conditions. Demande-moi « ai-je droit au chômage ? » pour les vérifier. [3] Pour le chômage, l'inscription doit avoir lieu dans les 12 mois, donc avant mars 2028. [4]\n6. Mai 2027 — Si ta recherche est difficile, regarde le contrat d'engagement jeune\n   Le CEJ s'adresse aux jeunes de 16 à 25 ans qui ont du mal à trouver un emploi durable, avec un accompagnement par France Travail ou une Mission Locale. [5]\n\nVeux-tu que j'enregistre ce plan dans un fichier sur cet ordinateur ? (oui / non)",
+      "duree_s": 2.4
+    },
+    {
+      "id": "D04",
+      "faits": 5,
+      "total": 5,
+      "etapes_ok": true,
+      "etapes": [
+        "cibler",
+        "cv",
+        "candidater",
+        "france_travail",
+        "chomage",
+        "cej"
+      ],
+      "texte": "Ton contrat d'alternance se termine en août 2027, dans 8 mois. Voici ton plan :\n1. Avril 2027 — Choisis le métier, le secteur et le contrat que tu vises\n   Clarifie le métier, le secteur et le type de contrat visés, puis lis les compétences demandées dans les offres. [1]\n2. Avril 2027 — Prépare ton CV et ta lettre\n   Adapte le CV à chaque poste avec les mots-clés de l'offre, et mets en valeur tes stages et projets d'études. [1]\n3. Mai 2027 — Commence à candidater\n   Combine offres publiées, candidatures spontanées, salons de recrutement et réseau professionnel. [1]\n4. Août 2027 — Si tu es sans emploi, inscris-toi à France Travail\n   L'inscription se fait en ligne sur francetravail.fr. Elle est aussi possible dans une agence. [2]\n5. Août 2027 — Vérifie ton droit au chômage\n   La fin de ton contrat peut ouvrir droit aux allocations chômage, sous conditions. Demande-moi « ai-je droit au chômage ? » pour les vérifier. [3] Pour le chômage, l'inscription doit avoir lieu dans les 12 mois, donc avant août 2028. [4]\n6. Octobre 2027 — Si ta recherche est difficile, regarde le contrat d'engagement jeune\n   Le CEJ s'adresse aux jeunes de 16 à 25 ans qui ont du mal à trouver un emploi durable, avec un accompagnement par France Travail ou une Mission Locale. [5]\n\nVeux-tu que j'enregistre ce plan dans un fichier sur cet ordinateur ? (oui / non)",
+      "duree_s": 2.3
+    },
+    {
+      "id": "D05",
+      "faits": 2,
+      "total": 2,
+      "etapes_ok": true,
+      "etapes": [
+        "cibler",
+        "cv",
+        "candidater",
+        "france_travail",
+        "cej"
+      ],
+      "texte": "Ta formation s'est terminée en septembre 2026. Voici ton plan :\n1. Dès maintenant — Choisis le métier, le secteur et le contrat que tu vises\n   Clarifie le métier, le secteur et le type de contrat visés, puis lis les compétences demandées dans les offres. [1]\n2. Dès maintenant — Prépare ton CV et ta lettre\n   Adapte le CV à chaque poste avec les mots-clés de l'offre, et mets en valeur tes stages et projets d'études. [1]\n3. Dès maintenant — Commence à candidater\n   Combine offres publiées, candidatures spontanées, salons de recrutement et réseau professionnel. [1]\n4. Dès maintenant — Si tu es sans emploi, inscris-toi à France Travail\n   L'inscription se fait en ligne sur francetravail.fr. Elle est aussi possible dans une agence. [2]\n5. Dès maintenant — Si ta recherche est difficile, regarde le contrat d'engagement jeune\n   Le CEJ s'adresse aux jeunes de 16 à 25 ans qui ont du mal à trouver un emploi durable, avec un accompagnement par France Travail ou une Mission Locale. [3]\n\nVeux-tu que j'enregistre ce plan dans un fichier sur cet ordinateur ? (oui / non)",
+      "duree_s": 2.2
+    },
+    {
+      "id": "D06",
+      "faits": 5,
+      "total": 5,
+      "etapes_ok": true,
+      "etapes": [
+        "parler_employeur",
+        "cibler",
+        "cv",
+        "candidater",
+        "contrat_apprenti",
+        "documents",
+        "france_travail",
+        "chomage",
+        "cej"
+      ],
+      "texte": "Ton contrat d'alternance se termine en juin 2027, dans 6 mois. Voici ton plan :\n1. Janvier 2027 — Demande à ton employeur s'il peut te garder\n   Demande quel contrat, quel poste et quelle date. Une réponse tôt te laisse le temps de chercher ailleurs. (conseil)\n2. Février 2027 — Choisis le métier, le secteur et le contrat que tu vises\n   Clarifie le métier, le secteur et le type de contrat visés, puis lis les compétences demandées dans les offres. [1]\n3. Février 2027 — Prépare ton CV et ta lettre\n   Adapte le CV à chaque poste avec les mots-clés de l'offre, et mets en valeur tes stages et projets d'études. [1]\n4. Mars 2027 — Commence à candidater\n   Combine offres publiées, candidatures spontanées, salons de recrutement et réseau professionnel. [1]\n5. Mai 2027 — Si ton entreprise te garde, relis le contrat proposé\n   Aucune période d'essai ne peut être imposée, sauf si la convention collective prévoit le contraire. La durée de l'apprentissage compte pour l'ancienneté. [2]\n6. Juin 2027 — Si tu quittes l'entreprise, récupère tes documents\n   L'employeur doit remettre un certificat de travail, une attestation France Travail et un solde de tout compte. [2]\n7. Juin 2027 — Si tu es sans emploi, inscris-toi à France Travail\n   L'inscription se fait en ligne sur francetravail.fr. Elle est aussi possible dans une agence. [3]\n8. Juin 2027 — Vérifie ton droit au chômage\n   La fin de ton contrat peut ouvrir droit aux allocations chômage, sous conditions. Demande-moi « ai-je droit au chômage ? » pour les vérifier. [4] Pour le chômage, l'inscription doit avoir lieu dans les 12 mois, donc avant juin 2028. [5]\n9. Août 2027 — Si ta recherche est difficile, regarde le contrat d'engagement jeune\n   Le CEJ s'adresse aux jeunes de 16 à 25 ans qui ont du mal à trouver un emploi durable, avec un accompagnement par France Travail ou une Mission Locale. [6]\n\nVeux-tu que j'enregistre ce plan dans un fichier sur cet ordinateur ? (oui / non)",
+      "duree_s": 2.4
+    },
+    {
+      "id": "D07",
+      "faits": 3,
+      "total": 3,
+      "etapes_ok": true,
+      "etapes": [
+        "candidater_etudes",
+        "documents",
+        "aide_demarches"
+      ],
+      "texte": "Ton contrat d'alternance se termine en août 2027, dans 8 mois. Voici ton plan :\n1. Dès maintenant — Repère les formations et leurs dates de candidature\n   Les dates varient selon les écoles : vérifie-les sur leur site. (conseil)\n2. Août 2027 — Si tu quittes l'entreprise, récupère tes documents\n   L'employeur doit remettre un certificat de travail, une attestation France Travail et un solde de tout compte. [1]\n3. Août 2027 — Fais-toi aider si une démarche te bloque\n   Les espaces France Services aident gratuitement à faire ses démarches administratives. [2]\n\nVeux-tu que j'enregistre ce plan dans un fichier sur cet ordinateur ? (oui / non)",
+      "duree_s": 2.2
+    },
+    {
+      "id": "D08",
+      "faits": 3,
+      "total": 3,
+      "etapes_ok": true,
+      "etapes": [
+        "cibler",
+        "cv",
+        "candidater",
+        "france_travail",
+        "cej"
+      ],
+      "texte": "Ta formation se termine en juillet 2027, dans 7 mois. Voici ton plan :\n1. Mars 2027 — Choisis le métier, le secteur et le contrat que tu vises\n   Clarifie le métier, le secteur et le type de contrat visés, puis lis les compétences demandées dans les offres. [1]\n2. Mars 2027 — Prépare ton CV et ta lettre\n   Adapte le CV à chaque poste avec les mots-clés de l'offre, et mets en valeur tes stages et projets d'études. [1]\n3. Avril 2027 — Commence à candidater\n   Combine offres publiées, candidatures spontanées, salons de recrutement et réseau professionnel. [1]\n4. Juillet 2027 — Si tu es sans emploi, inscris-toi à France Travail\n   L'inscription se fait en ligne sur francetravail.fr. Elle est aussi possible dans une agence. [2]\n5. Septembre 2027 — Si ta recherche est difficile, regarde le contrat d'engagement jeune\n   Le CEJ s'adresse aux jeunes de 16 à 25 ans qui ont du mal à trouver un emploi durable, avec un accompagnement par France Travail ou une Mission Locale. [3]\n\nVeux-tu que j'enregistre ce plan dans un fichier sur cet ordinateur ? (oui / non)",
+      "duree_s": 2.4
+    },
+    {
+      "id": "D09",
+      "faits": 4,
+      "total": 4,
+      "etapes_ok": true,
+      "etapes": [
+        "parler_employeur",
+        "cibler",
+        "cv",
+        "candidater",
+        "contrat_apprenti",
+        "documents",
+        "france_travail",
+        "chomage",
+        "cej"
+      ],
+      "texte": "Ton contrat d'alternance se termine en janvier 2027, dans 1 mois. Voici ton plan :\n1. Dès maintenant — Demande à ton employeur s'il peut te garder\n   Demande quel contrat, quel poste et quelle date. Une réponse tôt te laisse le temps de chercher ailleurs. (conseil)\n2. Dès maintenant — Choisis le métier, le secteur et le contrat que tu vises\n   Clarifie le métier, le secteur et le type de contrat visés, puis lis les compétences demandées dans les offres. [1]\n3. Dès maintenant — Prépare ton CV et ta lettre\n   Adapte le CV à chaque poste avec les mots-clés de l'offre, et mets en valeur tes stages et projets d'études. [1]\n4. Dès maintenant — Commence à candidater\n   Combine offres publiées, candidatures spontanées, salons de recrutement et réseau professionnel. [1]\n5. Dès maintenant — Si ton entreprise te garde, relis le contrat proposé\n   Aucune période d'essai ne peut être imposée, sauf si la convention collective prévoit le contraire. La durée de l'apprentissage compte pour l'ancienneté. [2]\n6. Janvier 2027 — Si tu quittes l'entreprise, récupère tes documents\n   L'employeur doit remettre un certificat de travail, une attestation France Travail et un solde de tout compte. [2]\n7. Janvier 2027 — Si tu es sans emploi, inscris-toi à France Travail\n   L'inscription se fait en ligne sur francetravail.fr. Elle est aussi possible dans une agence. [3]\n8. Janvier 2027 — Vérifie ton droit au chômage\n   La fin de ton contrat peut ouvrir droit aux allocations chômage, sous conditions. Demande-moi « ai-je droit au chômage ? » pour les vérifier. [4] Pour le chômage, l'inscription doit avoir lieu dans les 12 mois, donc avant janvier 2028. [5]\n9. Mars 2027 — Si ta recherche est difficile, regarde le contrat d'engagement jeune\n   Le CEJ s'adresse aux jeunes de 16 à 25 ans qui ont du mal à trouver un emploi durable, avec un accompagnement par France Travail ou une Mission Locale. [6]\n\nVeux-tu que j'enregistre ce plan dans un fichier sur cet ordinateur ? (oui / non)",
+      "duree_s": 2.1
+    },
+    {
+      "id": "D10",
+      "faits": 4,
+      "total": 4,
+      "etapes_ok": true,
+      "etapes": [
+        "cibler",
+        "cv",
+        "candidater",
+        "documents",
+        "france_travail",
+        "chomage",
+        "cej"
+      ],
+      "texte": "Ton contrat d'alternance s'est terminé en novembre 2026. Voici ton plan :\n1. Dès maintenant — Choisis le métier, le secteur et le contrat que tu vises\n   Clarifie le métier, le secteur et le type de contrat visés, puis lis les compétences demandées dans les offres. [1]\n2. Dès maintenant — Prépare ton CV et ta lettre\n   Adapte le CV à chaque poste avec les mots-clés de l'offre, et mets en valeur tes stages et projets d'études. [1]\n3. Dès maintenant — Commence à candidater\n   Combine offres publiées, candidatures spontanées, salons de recrutement et réseau professionnel. [1]\n4. Dès maintenant — Si tu quittes l'entreprise, récupère tes documents\n   L'employeur doit remettre un certificat de travail, une attestation France Travail et un solde de tout compte. [2]\n5. Dès maintenant — Si tu es sans emploi, inscris-toi à France Travail\n   L'inscription se fait en ligne sur francetravail.fr. Elle est aussi possible dans une agence. [3]\n6. Dès maintenant — Vérifie ton droit au chômage\n   La fin de ton contrat peut ouvrir droit aux allocations chômage, sous conditions. Demande-moi « ai-je droit au chômage ? » pour les vérifier. [4] Pour le chômage, l'inscription doit avoir lieu dans les 12 mois, donc avant novembre 2027. [5]\n7. Janvier 2027 — Si ta recherche est difficile, regarde le contrat d'engagement jeune\n   Le CEJ s'adresse aux jeunes de 16 à 25 ans qui ont du mal à trouver un emploi durable, avec un accompagnement par France Travail ou une Mission Locale. [6]\n\nVeux-tu que j'enregistre ce plan dans un fichier sur cet ordinateur ? (oui / non)",
+      "duree_s": 2.5
+    },
+    {
+      "id": "D11",
+      "faits": 3,
+      "total": 3,
+      "etapes_ok": true,
+      "etapes": [
+        "cibler",
+        "cv",
+        "candidater",
+        "france_travail",
+        "cej"
+      ],
+      "texte": "Ta formation se termine en juin 2027, dans 6 mois. Voici ton plan :\n1. Février 2027 — Choisis le métier, le secteur et le contrat que tu vises\n   Clarifie le métier, le secteur et le type de contrat visés, puis lis les compétences demandées dans les offres. [1]\n2. Février 2027 — Prépare ton CV et ta lettre\n   Adapte le CV à chaque poste avec les mots-clés de l'offre, et mets en valeur tes stages et projets d'études. [1]\n3. Mars 2027 — Commence à candidater\n   Combine offres publiées, candidatures spontanées, salons de recrutement et réseau professionnel. [1]\n4. Juin 2027 — Si tu es sans emploi, inscris-toi à France Travail\n   L'inscription se fait en ligne sur francetravail.fr. Elle est aussi possible dans une agence. [2]\n5. Août 2027 — Si ta recherche est difficile, regarde le contrat d'engagement jeune\n   Le CEJ s'adresse aux jeunes de 16 à 25 ans qui ont du mal à trouver un emploi durable, avec un accompagnement par France Travail ou une Mission Locale. [3]\n\nVeux-tu que j'enregistre ce plan dans un fichier sur cet ordinateur ? (oui / non)",
+      "duree_s": 2.7
+    }
+  ]
+}

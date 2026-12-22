@@ -1,0 +1,71 @@
+{
+ "service": "communes",
+ "params": {
+  "nom": "Lille",
+  "fields": "nom,code,departement,population",
+  "boost": "population",
+  "limit": 10
+ },
+ "reponse": [
+  {
+   "nom": "Lille",
+   "code": "59350",
+   "population": 238246,
+   "_score": 1.8082078747980779,
+   "departement": {
+    "code": "59",
+    "nom": "Nord"
+   }
+  },
+  {
+   "nom": "Lillers",
+   "code": "62516",
+   "population": 10193,
+   "_score": 0.5930316358519863,
+   "departement": {
+    "code": "62",
+    "nom": "Pas-de-Calais"
+   }
+  },
+  {
+   "nom": "Lillemer",
+   "code": "35153",
+   "population": 398,
+   "_score": 0.5403173538815326,
+   "departement": {
+    "code": "35",
+    "nom": "Ille-et-Vilaine"
+   }
+  },
+  {
+   "nom": "Saint-André-lez-Lille",
+   "code": "59527",
+   "population": 13233,
+   "_score": 0.4120008545816538,
+   "departement": {
+    "code": "59",
+    "nom": "Nord"
+   }
+  },
+  {
+   "nom": "Lillebonne",
+   "code": "76384",
+   "population": 8541,
+   "_score": 0.3987382500251008,
+   "departement": {
+    "code": "76",
+    "nom": "Seine-Maritime"
+   }
+  },
+  {
+   "nom": "Marquette-lez-Lille",
+   "code": "59386",
+   "population": 12622,
+   "_score": 0.36841299316333015,
+   "departement": {
+    "code": "59",
+    "nom": "Nord"
+   }
+  }
+ ]
+}

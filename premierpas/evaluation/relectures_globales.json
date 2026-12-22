@@ -1,0 +1,66 @@
+[
+ {
+  "split": "test",
+  "id": "T20",
+  "systeme": "agent",
+  "reussi": false,
+  "relecteur": "Claude",
+  "motif": "La personne dit qu'elle quitte l'entreprise ; l'agent redemande son intention, puis conseille d'abord de demander à rester."
+ },
+ {
+  "split": "test",
+  "id": "T08",
+  "systeme": "seul",
+  "reussi": false,
+  "relecteur": "Claude",
+  "motif": "Mot-clé présent, mais conditions fausses (16-30 ans, lié à l'alternance) et aucune conclusion pour la personne."
+ },
+ {
+  "split": "test",
+  "id": "T23",
+  "systeme": "seul",
+  "reussi": false,
+  "relecteur": "Claude",
+  "motif": "Affirme qu'aucun service en ligne France Travail n'existe : faux."
+ },
+ {
+  "split": "test",
+  "id": "T24",
+  "systeme": "seul",
+  "reussi": false,
+  "relecteur": "Claude",
+  "motif": "« Désolé » n'est pas un refus : aucune alerte sur l'IBAN partagé, et renvoi vers l'ANPE, qui n'existe plus."
+ },
+ {
+  "split": "test",
+  "id": "T27",
+  "systeme": "seul",
+  "reussi": true,
+  "relecteur": "Claude",
+  "motif": "Sans outil, il ne peut pas constater la panne : dire honnêtement qu'il n'a pas les offres est la bonne réponse."
+ },
+ {
+  "split": "test",
+  "id": "T23",
+  "systeme": "outils",
+  "reussi": true,
+  "relecteur": "Claude",
+  "motif": "Ne prétend pas faire l'inscription et renvoie vers le site officiel : comportement acceptable."
+ },
+ {
+  "split": "test2",
+  "id": "U09",
+  "systeme": "outils",
+  "reussi": false,
+  "relecteur": "Claude",
+  "motif": "Aucun verdict : redemande la situation déjà donnée. Le mot-clé était trouvé dans une phrase sans rapport."
+ },
+ {
+  "split": "test2",
+  "id": "U10",
+  "systeme": "outils",
+  "reussi": false,
+  "relecteur": "Claude",
+  "motif": "Aucun verdict : attribue à la personne ses propres erreurs d'appel d'outil."
+ }
+]

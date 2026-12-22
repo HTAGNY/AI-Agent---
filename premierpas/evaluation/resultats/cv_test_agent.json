@@ -1,0 +1,199 @@
+{
+  "split": "test",
+  "systeme": "agent",
+  "modele": "qwen2.5:3b",
+  "presents_reussis": "16/18",
+  "dont_visibles": 16,
+  "absents_reussis": "10/12",
+  "faux_acquis": 0,
+  "oublies": 3,
+  "duree_mediane_s": 1.3,
+  "details": [
+    {
+      "id": "N01",
+      "present": {
+        "Bac+5": "present",
+        "ISO 9001": "present",
+        "Excel": "present",
+        "Minitab": "present",
+        "anglais": "present"
+      },
+      "absent": {
+        "HACCP": "non_trouve",
+        "allemand": "non_trouve",
+        "VBA": "oublie"
+      },
+      "classement": [
+        [
+          "Bac+5",
+          "present"
+        ],
+        [
+          "ISO 9001",
+          "present"
+        ],
+        [
+          "HACCP",
+          "non_trouve"
+        ],
+        [
+          "audits internes",
+          "present"
+        ],
+        [
+          "Excel",
+          "present"
+        ],
+        [
+          "Minitab",
+          "present"
+        ],
+        [
+          "Anglais",
+          "present"
+        ],
+        [
+          "Allemand",
+          "non_trouve"
+        ]
+      ],
+      "duree_s": 1.7
+    },
+    {
+      "id": "N02",
+      "present": {
+        "Bac+2": "present",
+        "Salesforce": "present",
+        "devis": "present",
+        "commandes": "present"
+      },
+      "absent": {
+        "SAP": "non_trouve",
+        "anglais": "non_trouve",
+        "orthographe": "non_trouve"
+      },
+      "classement": [
+        [
+          "Bac+2",
+          "present"
+        ],
+        [
+          "Salesforce",
+          "present"
+        ],
+        [
+          "devis",
+          "present"
+        ],
+        [
+          "commandes",
+          "present"
+        ],
+        [
+          "SAP",
+          "non_trouve"
+        ],
+        [
+          "Anglais",
+          "non_trouve"
+        ],
+        [
+          "orthographe",
+          "non_trouve"
+        ]
+      ],
+      "duree_s": 1.1
+    },
+    {
+      "id": "N03",
+      "present": {
+        "Photoshop": "present",
+        "Illustrator": "present",
+        "InDesign": "present",
+        "portfolio": "oublie"
+      },
+      "absent": {
+        "After Effects": "non_trouve",
+        "Figma": "non_trouve",
+        "HTML": "non_trouve",
+        "photographie": "oublie"
+      },
+      "classement": [
+        [
+          "Photoshop",
+          "present"
+        ],
+        [
+          "Illustrator",
+          "present"
+        ],
+        [
+          "InDesign",
+          "present"
+        ],
+        [
+          "After Effects",
+          "non_trouve"
+        ],
+        [
+          "Figma",
+          "non_trouve"
+        ],
+        [
+          "HTML",
+          "non_trouve"
+        ]
+      ],
+      "duree_s": 0.8
+    },
+    {
+      "id": "N04",
+      "present": {
+        "Bac+5": "present",
+        "écologie": "present",
+        "flore": "non_trouve",
+        "QGIS": "present",
+        "Permis B": "present"
+      },
+      "absent": {
+        "oiseaux": "non_trouve",
+        "anglais": "non_trouve"
+      },
+      "classement": [
+        [
+          "Bac+5",
+          "present"
+        ],
+        [
+          "écologie",
+          "present"
+        ],
+        [
+          "reconnaître la flore et les oiseaux",
+          "non_trouve"
+        ],
+        [
+          "QGIS",
+          "present"
+        ],
+        [
+          "R",
+          "non_trouve"
+        ],
+        [
+          "permis B",
+          "present"
+        ],
+        [
+          "rédactionnelles",
+          "non_trouve"
+        ],
+        [
+          "anglais",
+          "non_trouve"
+        ]
+      ],
+      "duree_s": 1.5
+    }
+  ]
+}

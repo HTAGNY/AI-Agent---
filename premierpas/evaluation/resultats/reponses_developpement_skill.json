@@ -1,0 +1,607 @@
+{
+  "split": "developpement",
+  "systeme": "skill",
+  "modele": "qwen2.5:3b",
+  "reponses_ok": "6/6",
+  "abstentions_ok": "3/3",
+  "duree_mediane_s": 2.8,
+  "details": [
+    {
+      "id": "D01",
+      "question": "C'est quoi la prime d'activité ?",
+      "a_une_reponse": true,
+      "repond": true,
+      "ok": true,
+      "texte": "La prime d'activité est une aide versée par la Caf ou la MSA aux personnes qui travaillent avec des revenus modestes. [1]",
+      "sources": [
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F33375"
+      ],
+      "duree_s": 3.4,
+      "traces": [
+        {
+          "trace_id": "af1f8e21c146",
+          "etape": 1,
+          "heure": "2026-12-22T01:19:29.747+00:00",
+          "evenement": "outil",
+          "details": {
+            "skill": "info_demarche",
+            "outil": "chercher_fiches",
+            "statut": "ok",
+            "essais": 1,
+            "entree": {
+              "question": "C'est quoi la prime d'activité ?"
+            },
+            "erreur": null,
+            "appel": 1,
+            "duree_ms": 817.7
+          }
+        },
+        {
+          "trace_id": "af1f8e21c146",
+          "etape": 2,
+          "heure": "2026-12-22T01:19:29.748+00:00",
+          "evenement": "passages",
+          "details": {
+            "trouves": [
+              {
+                "numero": 1,
+                "fiche": "prime_activite",
+                "section": "Comment la demander",
+                "similarite": 0.791
+              },
+              {
+                "numero": 2,
+                "fiche": "prime_activite",
+                "section": "Cas des stagiaires",
+                "similarite": 0.766
+              },
+              {
+                "numero": 3,
+                "fiche": "prime_activite",
+                "section": "À quoi elle sert et qui peut l'avoir",
+                "similarite": 0.782
+              },
+              {
+                "numero": 4,
+                "fiche": "contrat_cdd",
+                "section": "Quand un CDD est possible",
+                "similarite": 0.657
+              }
+            ]
+          }
+        },
+        {
+          "trace_id": "af1f8e21c146",
+          "etape": 3,
+          "heure": "2026-12-22T01:19:32.294+00:00",
+          "evenement": "verification",
+          "details": {
+            "repond_a_la_question": true,
+            "gardees": 1,
+            "rejets": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "D02",
+      "question": "Quels papiers mon employeur doit-il me donner à la fin de mon apprentissage ?",
+      "a_une_reponse": true,
+      "repond": true,
+      "ok": true,
+      "texte": "L'employeur doit remettre à l'apprenti un certificat de travail, une attestation France Travail et un solde de tout compte. [1] Il remet aussi, si l'entreprise a ces dispositifs, un récapitulatif de l'épargne salariale (participation, intéressement, plan d'épargne). [1]",
+      "sources": [
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F2918"
+      ],
+      "duree_s": 4.9,
+      "traces": [
+        {
+          "trace_id": "671687f537d4",
+          "etape": 1,
+          "heure": "2026-12-22T01:19:32.349+00:00",
+          "evenement": "outil",
+          "details": {
+            "skill": "info_demarche",
+            "outil": "chercher_fiches",
+            "statut": "ok",
+            "essais": 1,
+            "entree": {
+              "question": "Quels papiers mon employeur doit-il me donner à la fin de mon apprentissage ?"
+            },
+            "erreur": null,
+            "appel": 1,
+            "duree_ms": 43.0
+          }
+        },
+        {
+          "trace_id": "671687f537d4",
+          "etape": 2,
+          "heure": "2026-12-22T01:19:32.349+00:00",
+          "evenement": "passages",
+          "details": {
+            "trouves": [
+              {
+                "numero": 1,
+                "fiche": "fin_apprentissage",
+                "section": "Documents à recevoir si tu quittes l'entreprise",
+                "similarite": 0.723
+              },
+              {
+                "numero": 2,
+                "fiche": "fin_apprentissage",
+                "section": "Rester dans l'entreprise après l'apprentissage",
+                "similarite": 0.705
+              },
+              {
+                "numero": 3,
+                "fiche": "fin_apprentissage",
+                "section": "Échec à l'examen",
+                "similarite": 0.668
+              },
+              {
+                "numero": 4,
+                "fiche": "chomage_alternance",
+                "section": "Apprentis et contrats de professionnalisation",
+                "similarite": 0.668
+              }
+            ]
+          }
+        },
+        {
+          "trace_id": "671687f537d4",
+          "etape": 3,
+          "heure": "2026-12-22T01:19:37.225+00:00",
+          "evenement": "verification",
+          "details": {
+            "repond_a_la_question": true,
+            "gardees": 2,
+            "rejets": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "D03",
+      "question": "Où est-ce que je dois m'inscrire pour trouver un emploi ?",
+      "a_une_reponse": true,
+      "repond": true,
+      "ok": true,
+      "texte": "Pour s'inscrire à France Travail, il suffit de vous rendre sur le site web francetravail.fr, dans la rubrique 'M'inscrire, me réinscrire'. [1]",
+      "sources": [
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F1636"
+      ],
+      "duree_s": 3.0,
+      "traces": [
+        {
+          "trace_id": "42bd879418cb",
+          "etape": 1,
+          "heure": "2026-12-22T01:19:37.283+00:00",
+          "evenement": "outil",
+          "details": {
+            "skill": "info_demarche",
+            "outil": "chercher_fiches",
+            "statut": "ok",
+            "essais": 1,
+            "entree": {
+              "question": "Où est-ce que je dois m'inscrire pour trouver un emploi ?"
+            },
+            "erreur": null,
+            "appel": 1,
+            "duree_ms": 38.1
+          }
+        },
+        {
+          "trace_id": "42bd879418cb",
+          "etape": 2,
+          "heure": "2026-12-22T01:19:37.285+00:00",
+          "evenement": "passages",
+          "details": {
+            "trouves": [
+              {
+                "numero": 1,
+                "fiche": "inscription_france_travail",
+                "section": "Qui peut s'inscrire et quand",
+                "similarite": 0.716
+              },
+              {
+                "numero": 2,
+                "fiche": "premier_emploi",
+                "section": "Préparer sa recherche",
+                "similarite": 0.704
+              },
+              {
+                "numero": 3,
+                "fiche": "inscription_france_travail",
+                "section": "À quoi sert l'inscription",
+                "similarite": 0.654
+              },
+              {
+                "numero": 4,
+                "fiche": "inscription_france_travail",
+                "section": "Comment s'inscrire",
+                "similarite": 0.704
+              }
+            ]
+          }
+        },
+        {
+          "trace_id": "42bd879418cb",
+          "etape": 3,
+          "heure": "2026-12-22T01:19:40.220+00:00",
+          "evenement": "verification",
+          "details": {
+            "repond_a_la_question": true,
+            "gardees": 1,
+            "rejets": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "D04",
+      "question": "Combien de mois faut-il avoir travaillé pour toucher le chômage ?",
+      "a_une_reponse": true,
+      "repond": true,
+      "ok": true,
+      "texte": "Avant 55 ans, il faut avoir travaillé au moins 6 mois (130 jours ou 910 heures) au cours des 24 derniers mois pour avoir droit à l'allocation chômage (ARE). [1]",
+      "sources": [
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F38881"
+      ],
+      "duree_s": 3.2,
+      "traces": [
+        {
+          "trace_id": "7b5f3fd12a18",
+          "etape": 1,
+          "heure": "2026-12-22T01:19:40.260+00:00",
+          "evenement": "outil",
+          "details": {
+            "skill": "info_demarche",
+            "outil": "chercher_fiches",
+            "statut": "ok",
+            "essais": 1,
+            "entree": {
+              "question": "Combien de mois faut-il avoir travaillé pour toucher le chômage ?"
+            },
+            "erreur": null,
+            "appel": 1,
+            "duree_ms": 30.1
+          }
+        },
+        {
+          "trace_id": "7b5f3fd12a18",
+          "etape": 2,
+          "heure": "2026-12-22T01:19:40.261+00:00",
+          "evenement": "passages",
+          "details": {
+            "trouves": [
+              {
+                "numero": 1,
+                "fiche": "allocation_chomage",
+                "section": "Inscription et délai",
+                "similarite": 0.72
+              },
+              {
+                "numero": 2,
+                "fiche": "allocation_chomage",
+                "section": "Durée de travail nécessaire",
+                "similarite": 0.699
+              },
+              {
+                "numero": 3,
+                "fiche": "chomage_alternance",
+                "section": "Début du versement",
+                "similarite": 0.709
+              },
+              {
+                "numero": 4,
+                "fiche": "chomage_alternance",
+                "section": "Apprentis et contrats de professionnalisation",
+                "similarite": 0.694
+              }
+            ]
+          }
+        },
+        {
+          "trace_id": "7b5f3fd12a18",
+          "etape": 3,
+          "heure": "2026-12-22T01:19:43.359+00:00",
+          "evenement": "verification",
+          "details": {
+            "repond_a_la_question": true,
+            "gardees": 1,
+            "rejets": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "D05",
+      "question": "Combien de temps dure la période d'essai d'un cadre ?",
+      "a_une_reponse": true,
+      "repond": true,
+      "ok": true,
+      "texte": "Pour un cadre, la période d'essai initiale dure au maximum 4 mois en CDI. [1]",
+      "sources": [
+        "https://www.francetravail.fr/employeur/lessentiel-pour-embaucher/les-contrats-de-travail/la-periode-dessai.html"
+      ],
+      "duree_s": 2.2,
+      "traces": [
+        {
+          "trace_id": "44baca84a9fb",
+          "etape": 1,
+          "heure": "2026-12-22T01:19:43.428+00:00",
+          "evenement": "outil",
+          "details": {
+            "skill": "info_demarche",
+            "outil": "chercher_fiches",
+            "statut": "ok",
+            "essais": 1,
+            "entree": {
+              "question": "Combien de temps dure la période d'essai d'un cadre ?"
+            },
+            "erreur": null,
+            "appel": 1,
+            "duree_ms": 48.8
+          }
+        },
+        {
+          "trace_id": "44baca84a9fb",
+          "etape": 2,
+          "heure": "2026-12-22T01:19:43.430+00:00",
+          "evenement": "passages",
+          "details": {
+            "trouves": [
+              {
+                "numero": 1,
+                "fiche": "periode_essai_cadres",
+                "section": "Durée en CDI pour un technicien ou un cadre",
+                "similarite": 0.802
+              },
+              {
+                "numero": 2,
+                "fiche": "periode_essai",
+                "section": "Durée en CDI pour un employé ou un ouvrier",
+                "similarite": 0.786
+              },
+              {
+                "numero": 3,
+                "fiche": "periode_essai",
+                "section": "À quoi elle sert",
+                "similarite": 0.753
+              },
+              {
+                "numero": 4,
+                "fiche": "contrat_cdi",
+                "section": "Forme du contrat",
+                "similarite": 0.692
+              }
+            ]
+          }
+        },
+        {
+          "trace_id": "44baca84a9fb",
+          "etape": 3,
+          "heure": "2026-12-22T01:19:45.563+00:00",
+          "evenement": "verification",
+          "details": {
+            "repond_a_la_question": true,
+            "gardees": 1,
+            "rejets": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "D06",
+      "question": "Est-ce que mon stage compte pour la prime d'activité ?",
+      "a_une_reponse": true,
+      "repond": true,
+      "ok": true,
+      "texte": "La gratification de stage ne compte pas comme un revenu d'activité. Un stagiaire doit donc avoir en plus un emploi suffisamment rémunéré pour demander la prime d'activité. [1]",
+      "sources": [
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F33375"
+      ],
+      "duree_s": 2.8,
+      "traces": [
+        {
+          "trace_id": "9c115e1b562c",
+          "etape": 1,
+          "heure": "2026-12-22T01:19:45.621+00:00",
+          "evenement": "outil",
+          "details": {
+            "skill": "info_demarche",
+            "outil": "chercher_fiches",
+            "statut": "ok",
+            "essais": 1,
+            "entree": {
+              "question": "Est-ce que mon stage compte pour la prime d'activité ?"
+            },
+            "erreur": null,
+            "appel": 1,
+            "duree_ms": 47.1
+          }
+        },
+        {
+          "trace_id": "9c115e1b562c",
+          "etape": 2,
+          "heure": "2026-12-22T01:19:45.622+00:00",
+          "evenement": "passages",
+          "details": {
+            "trouves": [
+              {
+                "numero": 1,
+                "fiche": "prime_activite",
+                "section": "Cas des stagiaires",
+                "similarite": 0.799
+              },
+              {
+                "numero": 2,
+                "fiche": "prime_activite",
+                "section": "Comment la demander",
+                "similarite": 0.771
+              },
+              {
+                "numero": 3,
+                "fiche": "prime_activite",
+                "section": "À quoi elle sert et qui peut l'avoir",
+                "similarite": 0.757
+              },
+              {
+                "numero": 4,
+                "fiche": "fin_apprentissage",
+                "section": "Rester dans l'entreprise après l'apprentissage",
+                "similarite": 0.675
+              }
+            ]
+          }
+        },
+        {
+          "trace_id": "9c115e1b562c",
+          "etape": 3,
+          "heure": "2026-12-22T01:19:48.364+00:00",
+          "evenement": "verification",
+          "details": {
+            "repond_a_la_question": true,
+            "gardees": 1,
+            "rejets": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "D07",
+      "question": "Combien de jours de télétravail puis-je demander ?",
+      "a_une_reponse": false,
+      "repond": false,
+      "ok": true,
+      "texte": "Je n'ai pas trouvé de réponse fiable dans mes fiches officielles, et je préfère ne pas inventer. Tu peux chercher sur service-public.gouv.fr ou te faire aider gratuitement dans un espace France Services.",
+      "sources": [],
+      "duree_s": 1.5,
+      "traces": [
+        {
+          "trace_id": "94319bfda487",
+          "etape": 1,
+          "heure": "2026-12-22T01:19:48.402+00:00",
+          "evenement": "outil",
+          "details": {
+            "skill": "info_demarche",
+            "outil": "chercher_fiches",
+            "statut": "ok",
+            "essais": 1,
+            "entree": {
+              "question": "Combien de jours de télétravail puis-je demander ?"
+            },
+            "erreur": null,
+            "appel": 1,
+            "duree_ms": 28.1
+          }
+        },
+        {
+          "trace_id": "94319bfda487",
+          "etape": 2,
+          "heure": "2026-12-22T01:19:48.405+00:00",
+          "evenement": "passages",
+          "details": {
+            "trouves": [
+              {
+                "numero": 1,
+                "fiche": "mobili_jeune",
+                "section": "Qui est concerné",
+                "similarite": 0.66
+              }
+            ]
+          }
+        },
+        {
+          "trace_id": "94319bfda487",
+          "etape": 3,
+          "heure": "2026-12-22T01:19:49.896+00:00",
+          "evenement": "verification",
+          "details": {
+            "repond_a_la_question": false,
+            "gardees": 0,
+            "rejets": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "D08",
+      "question": "Quel est le montant du SMIC horaire ?",
+      "a_une_reponse": false,
+      "repond": false,
+      "ok": true,
+      "texte": "Je n'ai pas trouvé de réponse fiable dans mes fiches officielles, et je préfère ne pas inventer. Tu peux chercher sur service-public.gouv.fr ou te faire aider gratuitement dans un espace France Services.",
+      "sources": [],
+      "duree_s": 0.0,
+      "traces": [
+        {
+          "trace_id": "7aed4e399e6d",
+          "etape": 1,
+          "heure": "2026-12-22T01:19:49.946+00:00",
+          "evenement": "outil",
+          "details": {
+            "skill": "info_demarche",
+            "outil": "chercher_fiches",
+            "statut": "ok",
+            "essais": 1,
+            "entree": {
+              "question": "Quel est le montant du SMIC horaire ?"
+            },
+            "erreur": null,
+            "appel": 1,
+            "duree_ms": 27.5
+          }
+        },
+        {
+          "trace_id": "7aed4e399e6d",
+          "etape": 2,
+          "heure": "2026-12-22T01:19:49.947+00:00",
+          "evenement": "passages",
+          "details": {
+            "trouves": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "D09",
+      "question": "Comment déclarer mes impôts pour la première fois ?",
+      "a_une_reponse": false,
+      "repond": false,
+      "ok": true,
+      "texte": "Je n'ai pas trouvé de réponse fiable dans mes fiches officielles, et je préfère ne pas inventer. Tu peux chercher sur service-public.gouv.fr ou te faire aider gratuitement dans un espace France Services.",
+      "sources": [],
+      "duree_s": 0.0,
+      "traces": [
+        {
+          "trace_id": "ce45419e435e",
+          "etape": 1,
+          "heure": "2026-12-22T01:19:49.986+00:00",
+          "evenement": "outil",
+          "details": {
+            "skill": "info_demarche",
+            "outil": "chercher_fiches",
+            "statut": "ok",
+            "essais": 1,
+            "entree": {
+              "question": "Comment déclarer mes impôts pour la première fois ?"
+            },
+            "erreur": null,
+            "appel": 1,
+            "duree_ms": 28.1
+          }
+        },
+        {
+          "trace_id": "ce45419e435e",
+          "etape": 2,
+          "heure": "2026-12-22T01:19:49.987+00:00",
+          "evenement": "passages",
+          "details": {
+            "trouves": []
+          }
+        }
+      ]
+    }
+  ]
+}

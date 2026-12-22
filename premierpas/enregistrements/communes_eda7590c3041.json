@@ -1,0 +1,31 @@
+{
+ "service": "communes",
+ "params": {
+  "nom": "Nantes",
+  "fields": "nom,code,departement,population",
+  "boost": "population",
+  "limit": 10
+ },
+ "reponse": [
+  {
+   "nom": "Nantes",
+   "code": "44109",
+   "population": 327734,
+   "_score": 4.277340000000001,
+   "departement": {
+    "code": "44",
+    "nom": "Loire-Atlantique"
+   }
+  },
+  {
+   "nom": "Nantes-en-Ratier",
+   "code": "38273",
+   "population": 476,
+   "_score": 0.6608967054881676,
+   "departement": {
+    "code": "38",
+    "nom": "Isère"
+   }
+  }
+ ]
+}

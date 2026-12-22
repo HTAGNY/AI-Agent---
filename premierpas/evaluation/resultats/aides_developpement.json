@@ -1,0 +1,82 @@
+{
+  "split": "developpement",
+  "modele": "qwen2.5:3b",
+  "aide_reconnue": "6/6",
+  "verdict_skill": "5/5",
+  "verdict_llm_seul": "4/5",
+  "questions_moyenne": 2.4,
+  "details": [
+    {
+      "id": "D01",
+      "message": "J'ai 23 ans et je gagne 1 500 € net, j'ai droit à la prime d'activité ?",
+      "aide_ok": true,
+      "verdict_ok": true,
+      "aide": "prime_activite",
+      "verdict": "potentiellement_eligible",
+      "questions": 2,
+      "duree_s": 0.04,
+      "llm_seul": "potentiellement_eligible",
+      "llm_seul_ok": true
+    },
+    {
+      "id": "D02",
+      "message": "Je finis mon apprentissage, est-ce que je peux toucher le chômage ?",
+      "aide_ok": true,
+      "verdict_ok": true,
+      "aide": "allocation_chomage",
+      "verdict": "potentiellement_eligible",
+      "questions": 4,
+      "duree_s": 0.03,
+      "llm_seul": "non_eligible",
+      "llm_seul_ok": false
+    },
+    {
+      "id": "D03",
+      "message": "Est-ce que j'ai droit au CEJ ?",
+      "aide_ok": true,
+      "verdict_ok": true,
+      "aide": "contrat_engagement_jeune",
+      "verdict": "non_eligible",
+      "questions": 2,
+      "duree_s": 0.03,
+      "llm_seul": "non_eligible",
+      "llm_seul_ok": true
+    },
+    {
+      "id": "D04",
+      "message": "On peut m'aider à payer mon appartement ?",
+      "aide_ok": true,
+      "verdict_ok": true,
+      "aide": "aide_logement",
+      "verdict": "potentiellement_eligible",
+      "questions": 3,
+      "duree_s": 0.62,
+      "llm_seul": "potentiellement_eligible",
+      "llm_seul_ok": true
+    },
+    {
+      "id": "D05",
+      "message": "Je peux avoir une aide pour passer le permis ?",
+      "aide_ok": true,
+      "verdict_ok": true,
+      "aide": null,
+      "verdict": null,
+      "questions": 0,
+      "duree_s": 0.57,
+      "llm_seul": null,
+      "llm_seul_ok": null
+    },
+    {
+      "id": "D06",
+      "message": "J'ai démissionné, je peux avoir le chômage ?",
+      "aide_ok": true,
+      "verdict_ok": true,
+      "aide": "allocation_chomage",
+      "verdict": "non_eligible",
+      "questions": 1,
+      "duree_s": 0.03,
+      "llm_seul": "non_eligible",
+      "llm_seul_ok": true
+    }
+  ]
+}

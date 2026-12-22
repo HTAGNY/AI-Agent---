@@ -1,0 +1,51 @@
+{
+ "service": "communes",
+ "params": {
+  "nom": "Marseille",
+  "fields": "nom,code,departement,population",
+  "boost": "population",
+  "limit": 10
+ },
+ "reponse": [
+  {
+   "nom": "Marseille",
+   "code": "13055",
+   "population": 886040,
+   "_score": 4.953310028125956,
+   "departement": {
+    "code": "13",
+    "nom": "Bouches-du-Rhône"
+   }
+  },
+  {
+   "nom": "Marseillette",
+   "code": "11220",
+   "population": 697,
+   "_score": 0.6156741667933626,
+   "departement": {
+    "code": "11",
+    "nom": "Aude"
+   }
+  },
+  {
+   "nom": "Marseilles-lès-Aubigny",
+   "code": "18139",
+   "population": 645,
+   "_score": 0.47333950162835925,
+   "departement": {
+    "code": "18",
+    "nom": "Cher"
+   }
+  },
+  {
+   "nom": "Marseille-en-Beauvaisis",
+   "code": "60387",
+   "population": 1409,
+   "_score": 0.3012319964042962,
+   "departement": {
+    "code": "60",
+    "nom": "Oise"
+   }
+  }
+ ]
+}

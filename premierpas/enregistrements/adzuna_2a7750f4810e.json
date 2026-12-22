@@ -1,0 +1,92 @@
+{
+ "service": "adzuna",
+ "note": "OFFRES FICTIVES pour la démonstration hors ligne",
+ "params": {
+  "what": "data analyst",
+  "where": "Lyon",
+  "results_per_page": 50,
+  "max_days_old": 30
+ },
+ "reponse": {
+  "results": [
+   {
+    "title": "Data analyst",
+    "company": {
+     "display_name": "Entreprise fictive A"
+    },
+    "location": {
+     "display_name": "Lyon, Rhône"
+    },
+    "created": "2026-12-15T09:00:00Z",
+    "contract_type": "permanent",
+    "description": "Analyse de données de vente. SQL et tableaux de bord.",
+    "redirect_url": null
+   },
+   {
+    "title": "Data analyst junior",
+    "company": {
+     "display_name": "Entreprise fictive B"
+    },
+    "location": {
+     "display_name": "Lyon, Rhône"
+    },
+    "created": "2026-12-15T09:00:00Z",
+    "contract_type": "permanent",
+    "description": "Poste ouvert aux jeunes diplômés. Python et SQL.",
+    "redirect_url": null
+   },
+   {
+    "title": "Data analyst senior",
+    "company": {
+     "display_name": "Entreprise fictive C"
+    },
+    "location": {
+     "display_name": "Lyon, Rhône"
+    },
+    "created": "2026-12-15T09:00:00Z",
+    "contract_type": "permanent",
+    "description": "Encadrement d'une équipe.",
+    "redirect_url": null
+   },
+   {
+    "title": "Chargé d'études data",
+    "company": {
+     "display_name": "Entreprise fictive D"
+    },
+    "location": {
+     "display_name": "Lyon, Rhône"
+    },
+    "created": "2026-12-15T09:00:00Z",
+    "contract_type": "contract",
+    "description": "Mission de 8 mois. Débutant accepté.",
+    "redirect_url": null
+   },
+   {
+    "title": "Alternance data analyst",
+    "company": {
+     "display_name": "Entreprise fictive E"
+    },
+    "location": {
+     "display_name": "Lyon, Rhône"
+    },
+    "created": "2026-12-15T09:00:00Z",
+    "contract_type": "permanent",
+    "description": "Contrat d'apprentissage.",
+    "redirect_url": null
+   },
+   {
+    "title": "Analyste BI",
+    "company": {
+     "display_name": "Entreprise fictive F"
+    },
+    "location": {
+     "display_name": "Lyon, Rhône"
+    },
+    "created": "2026-12-15T09:00:00Z",
+    "contract_type": "permanent",
+    "description": "Minimum 5 ans d'expérience.",
+    "redirect_url": null
+   }
+  ]
+ }
+}

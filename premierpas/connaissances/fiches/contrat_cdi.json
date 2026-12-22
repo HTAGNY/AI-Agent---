@@ -1,0 +1,19 @@
+{
+  "id": "contrat_cdi",
+  "titre": "Contrat à durée indéterminée (CDI)",
+  "organisation": "Service-Public.fr (DILA)",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1906",
+  "page_mise_a_jour": "2026-11-20",
+  "consulte_le": "2026-12-22",
+  "origine": "premierpas",
+  "sections": [
+    {
+      "titre": "Ce qu'est un CDI",
+      "texte": "Le CDI est la forme normale et générale d'embauche : il n'a pas de date de fin prévue. Un employeur ne peut utiliser un CDD ou l'intérim que dans les situations autorisées."
+    },
+    {
+      "titre": "Forme du contrat",
+      "texte": "Un CDI à temps plein n'est pas forcément écrit, sauf si la convention collective l'impose. Un CDI à temps partiel doit être écrit. Le contrat écrit est rédigé en français et chacun en garde un exemplaire signé."
+    }
+  ]
+}

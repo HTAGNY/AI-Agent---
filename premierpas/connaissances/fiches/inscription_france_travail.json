@@ -1,0 +1,27 @@
+{
+  "id": "inscription_france_travail",
+  "titre": "Inscription à France Travail",
+  "organisation": "Service-Public.fr (DILA)",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1636",
+  "page_mise_a_jour": "2025-10-10",
+  "consulte_le": "2026-12-22",
+  "origine": "premierpas",
+  "sections": [
+    {
+      "titre": "À quoi sert l'inscription",
+      "texte": "S'inscrire à France Travail (anciennement Pôle emploi) n'est pas obligatoire et c'est gratuit. L'inscription donne le statut de demandeur d'emploi et accès à un accompagnement, à des formations et, si l'on y a droit, à l'allocation chômage."
+    },
+    {
+      "titre": "Qui peut s'inscrire et quand",
+      "texte": "Il faut chercher un emploi, être disponible, avoir plus de 16 ans et habiter en France. Après un contrat de travail, l'inscription est possible dès le lendemain de la fin du contrat."
+    },
+    {
+      "titre": "Comment s'inscrire",
+      "texte": "L'inscription se fait en ligne sur francetravail.fr, rubrique « M'inscrire, me réinscrire ». Sans accès à Internet, elle est possible dans une agence, où des agents peuvent aider."
+    },
+    {
+      "titre": "Documents à préparer",
+      "texte": "La carte Vitale est indispensable pour s'inscrire à France Travail. Selon la situation, il faut aussi un CV, un RIB et, si l'on a déjà travaillé, l'attestation employeur et les derniers bulletins de salaire. Il n'est pas nécessaire d'attendre tous les documents : ils peuvent être envoyés en plusieurs fois."
+    }
+  ]
+}

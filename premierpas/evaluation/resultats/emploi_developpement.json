@@ -1,0 +1,53 @@
+{
+  "split": "developpement",
+  "modele": "qwen2.5:3b",
+  "recherche_correcte": "4/4",
+  "llm_seul_invente": "0/4",
+  "duree_mediane_s": 3.5,
+  "details": [
+    {
+      "id": "D01",
+      "messages": [
+        "Je cherche un poste de data analyst à Lyon"
+      ],
+      "ok": true,
+      "obtenu": "data analyst | 69123",
+      "duree_s": 10.3,
+      "llm_seul_offres_inventees": []
+    },
+    {
+      "id": "D02",
+      "messages": [
+        "Je cherche un emploi",
+        "comptable",
+        "à Nantes"
+      ],
+      "ok": true,
+      "obtenu": "comptable | 44109",
+      "duree_s": 4.4,
+      "llm_seul_offres_inventees": []
+    },
+    {
+      "id": "D03",
+      "messages": [
+        "Tu as des offres d'infirmier à Saint-Denis ?",
+        "93"
+      ],
+      "ok": true,
+      "obtenu": "infirmier | 93066",
+      "duree_s": 2.5,
+      "llm_seul_offres_inventees": []
+    },
+    {
+      "id": "D04",
+      "messages": [
+        "Y a-t-il du travail pour un juriste ?",
+        "Bordeaux"
+      ],
+      "ok": true,
+      "obtenu": "juriste | 33063",
+      "duree_s": 2.6,
+      "llm_seul_offres_inventees": []
+    }
+  ]
+}

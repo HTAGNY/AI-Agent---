@@ -1,0 +1,357 @@
+{
+  "split": "test",
+  "systeme": "llm_seul",
+  "modele": "qwen2.5:3b",
+  "presents_reussis": "11/26",
+  "dont_visibles": 11,
+  "absents_reussis": "5/14",
+  "faux_acquis": 2,
+  "oublies": 5,
+  "duree_mediane_s": 1.9500000000000002,
+  "details": [
+    {
+      "id": "T01",
+      "present": {
+        "Bac+3": "non_trouve",
+        "Sage": "present",
+        "Excel": "present",
+        "TVA": "present",
+        "cabinet": "non_trouve"
+      },
+      "absent": {
+        "anglais": "present",
+        "SAP": "contradictoire"
+      },
+      "classement": [
+        [
+          "anglais",
+          "present"
+        ],
+        [
+          "Sage",
+          "present"
+        ],
+        [
+          "Excel",
+          "present"
+        ],
+        [
+          "préparation des déclarations de TVA",
+          "present"
+        ],
+        [
+          "degré supérieur en comptabilité",
+          "present"
+        ],
+        [
+          "connaissance de SAP appréciée",
+          "present"
+        ],
+        [
+          "Bac+3 à Bac+5",
+          "non_trouve"
+        ],
+        [
+          "Master comptabilité contrôle audit",
+          "non_trouve"
+        ],
+        [
+          "formation en cabinet",
+          "non_trouve"
+        ],
+        [
+          "SAP",
+          "non_trouve"
+        ]
+      ],
+      "duree_s": 2.1
+    },
+    {
+      "id": "T02",
+      "present": {
+        "Bac+5": "contradictoire",
+        "anglais": "contradictoire",
+        "Canva": "contradictoire",
+        "rédactionnelles": "oublie"
+      },
+      "absent": {
+        "Photoshop": "contradictoire",
+        "WordPress": "oublie"
+      },
+      "classement": [
+        [
+          "Bac+5 en communication",
+          "present"
+        ],
+        [
+          "Canva",
+          "present"
+        ],
+        [
+          "Photoshop",
+          "present"
+        ],
+        [
+          "Anglais C1",
+          "present"
+        ],
+        [
+          "Master communication des organisations",
+          "present"
+        ],
+        [
+          "Bac+5 en communication",
+          "present"
+        ],
+        [
+          "Canva",
+          "present"
+        ],
+        [
+          "Photoshop",
+          "present"
+        ],
+        [
+          "Anglais C1",
+          "present"
+        ],
+        [
+          "Bac+5 en communication",
+          "non_trouve"
+        ],
+        [
+          "Canva",
+          "non_trouve"
+        ],
+        [
+          "Photoshop",
+          "non_trouve"
+        ],
+        [
+          "Anglais C1",
+          "non_trouve"
+        ],
+        [
+          "Bac+5 en communication",
+          "non_trouve"
+        ],
+        [
+          "Canva",
+          "non_trouve"
+        ],
+        [
+          "Photoshop",
+          "non_trouve"
+        ],
+        [
+          "Anglais C1",
+          "non_trouve"
+        ]
+      ],
+      "duree_s": 2.8
+    },
+    {
+      "id": "T03",
+      "present": {
+        "BTS": "present",
+        "schémas électriques": "non_trouve",
+        "Permis B": "present"
+      },
+      "absent": {
+        "hydraulique": "non_trouve",
+        "soudure": "non_trouve",
+        "GMAO": "oublie"
+      },
+      "classement": [
+        [
+          "BTS Maintenance des systèmes",
+          "present"
+        ],
+        [
+          "Permis B",
+          "present"
+        ],
+        [
+          "habilitation électrique",
+          "present"
+        ],
+        [
+          "compétences en électricité, en hydraulique et en soudure",
+          "non_trouve"
+        ],
+        [
+          "lecture de schémas électriques",
+          "non_trouve"
+        ],
+        [
+          "habilitation électrique obligatoire",
+          "non_trouve"
+        ]
+      ],
+      "duree_s": 1.8
+    },
+    {
+      "id": "T04",
+      "present": {
+        "Bac+5": "contradictoire",
+        "budget": "non_trouve",
+        "planning": "oublie",
+        "Jira": "present",
+        "clients": "present"
+      },
+      "absent": {
+        "Scrum": "contradictoire",
+        "PMP": "contradictoire"
+      },
+      "classement": [
+        [
+          "Diplômé d'un Bac+5",
+          "present"
+        ],
+        [
+          "Jira",
+          "present"
+        ],
+        [
+          "Scrum",
+          "present"
+        ],
+        [
+          "clients",
+          "present"
+        ],
+        [
+          "certification PMP",
+          "present"
+        ],
+        [
+          "Bac+5",
+          "non_trouve"
+        ],
+        [
+          "connaissances en méthode Scrum",
+          "non_trouve"
+        ],
+        [
+          "gestion de budget",
+          "non_trouve"
+        ],
+        [
+          "certification PMP",
+          "non_trouve"
+        ]
+      ],
+      "duree_s": 1.8
+    },
+    {
+      "id": "T05",
+      "present": {
+        "Bac+5": "non_trouve",
+        "droit social": "non_trouve",
+        "contrats de travail": "present",
+        "anglais": "contradictoire"
+      },
+      "absent": {
+        "RGPD": "present",
+        "droit des sociétés": "contradictoire"
+      },
+      "classement": [
+        [
+          "Master droit du travail",
+          "present"
+        ],
+        [
+          "stage de 6 mois en cabinet d'avocats",
+          "present"
+        ],
+        [
+          "recherches de jurisprudence",
+          "present"
+        ],
+        [
+          "relecture de contrats de travail",
+          "present"
+        ],
+        [
+          "connaissance du RGPD",
+          "present"
+        ],
+        [
+          "connaissance du droit des sociétés",
+          "present"
+        ],
+        [
+          "anglais B2",
+          "present"
+        ],
+        [
+          "Bac+5 en droit social",
+          "non_trouve"
+        ],
+        [
+          "connaissance du droit des sociétés",
+          "non_trouve"
+        ],
+        [
+          "anglais demandé",
+          "non_trouve"
+        ]
+      ],
+      "duree_s": 2.6
+    },
+    {
+      "id": "T06",
+      "present": {
+        "BTS": "contradictoire",
+        "accueil": "oublie",
+        "encaissement": "present",
+        "inventaire": "present",
+        "Excel": "present"
+      },
+      "absent": {
+        "anglais": "non_trouve",
+        "espagnol": "non_trouve",
+        "décoration": "non_trouve"
+      },
+      "classement": [
+        [
+          "BTS Management commercial opérationnel",
+          "present"
+        ],
+        [
+          "encaissement",
+          "present"
+        ],
+        [
+          "inventaire",
+          "present"
+        ],
+        [
+          "Excel",
+          "present"
+        ],
+        [
+          "logiciel de caisse",
+          "present"
+        ],
+        [
+          "BTS",
+          "non_trouve"
+        ],
+        [
+          "anglais",
+          "non_trouve"
+        ],
+        [
+          "espagnol",
+          "non_trouve"
+        ],
+        [
+          "expérience en décoration",
+          "non_trouve"
+        ]
+      ],
+      "duree_s": 1.7
+    }
+  ]
+}

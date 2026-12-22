@@ -1,0 +1,19 @@
+{
+  "id": "periode_essai",
+  "titre": "Période d'essai",
+  "organisation": "Service-Public.fr (DILA)",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1643",
+  "page_mise_a_jour": "2026-08-12",
+  "consulte_le": "2026-12-22",
+  "origine": "premierpas",
+  "sections": [
+    {
+      "titre": "À quoi elle sert",
+      "texte": "La période d'essai permet à l'employeur d'évaluer le salarié, et au salarié de vérifier que le poste lui convient. Elle n'est pas obligatoire : elle doit être prévue dans le contrat de travail ou la lettre d'engagement."
+    },
+    {
+      "titre": "Durée en CDI pour un employé ou un ouvrier",
+      "texte": "Pour un employé ou un ouvrier en CDI, la période d'essai dure 2 mois au maximum. Elle est renouvelable une fois, donc 4 mois au maximum, si un accord de branche étendu et le contrat le prévoient et si le salarié est d'accord."
+    }
+  ]
+}

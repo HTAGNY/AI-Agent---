@@ -1,0 +1,23 @@
+{
+  "id": "allocation_chomage",
+  "titre": "Allocation chômage (ARE)",
+  "organisation": "Service-Public.fr (DILA)",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F38881",
+  "page_mise_a_jour": "2026-07-23",
+  "consulte_le": "2026-12-22",
+  "origine": "premierpas",
+  "sections": [
+    {
+      "titre": "Durée de travail nécessaire",
+      "texte": "Avant 55 ans, il faut avoir travaillé au moins 6 mois (130 jours ou 910 heures) au cours des 24 derniers mois pour avoir droit à l'allocation chômage (ARE). Depuis le 1er avril 2026, 5 mois peuvent suffire pour une personne qui n'a jamais bénéficié de l'assurance chômage, ou pas depuis plus de 20 ans."
+    },
+    {
+      "titre": "Situations qui ouvrent le droit",
+      "texte": "Il faut avoir perdu son emploi de façon involontaire : fin de CDD non renouvelé, licenciement ou rupture conventionnelle, par exemple. Une démission n'ouvre pas ce droit, sauf si elle est considérée comme légitime."
+    },
+    {
+      "titre": "Inscription et délai",
+      "texte": "Pour toucher l'allocation chômage, il faut être inscrit à France Travail, dans les 12 mois qui suivent la fin du contrat de travail. Il faut aussi rechercher activement un emploi, être apte à travailler et résider en France."
+    }
+  ]
+}

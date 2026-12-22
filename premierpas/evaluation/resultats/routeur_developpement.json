@@ -1,0 +1,176 @@
+{
+  "split": "developpement",
+  "modele": "qwen2.5:3b",
+  "scenarios": 10,
+  "routage_ok": 10,
+  "baseline_ok": 3,
+  "profil_ok": 10,
+  "duree_mediane_s": 2.21,
+  "details": [
+    {
+      "id": "D01",
+      "message": "C'est quoi la prime d'activité ?",
+      "attendu": "info_demarche",
+      "obtenu": "info_demarche",
+      "routage_ok": true,
+      "profil_ok": true,
+      "profil_obtenu": {},
+      "origine": "llm",
+      "alertes": [
+        "parcours='professionnalisation' rejeté : absent du message"
+      ],
+      "baseline": "unknown",
+      "baseline_ok": false,
+      "duree_s": 2.27
+    },
+    {
+      "id": "D02",
+      "message": "J'ai 23 ans et je gagne 1 500 € net, j'ai droit à la prime d'activité ?",
+      "attendu": "verifier_aide",
+      "obtenu": "verifier_aide",
+      "routage_ok": true,
+      "profil_ok": true,
+      "profil_obtenu": {
+        "age": 23
+      },
+      "origine": "llm",
+      "alertes": [
+        "parcours='professionnalisation' rejeté : absent du message",
+        "souhait='rester' rejeté : absent du message"
+      ],
+      "baseline": "unknown",
+      "baseline_ok": false,
+      "duree_s": 2.6
+    },
+    {
+      "id": "D03",
+      "message": "Je cherche un poste de data analyst.",
+      "attendu": "explorer_emploi",
+      "obtenu": "explorer_emploi",
+      "routage_ok": true,
+      "profil_ok": true,
+      "profil_obtenu": {
+        "metier_vise": "data analyst"
+      },
+      "origine": "llm",
+      "alertes": [
+        "parcours='professionnalisation' rejeté : absent du message",
+        "souhait='rester' rejeté : absent du message"
+      ],
+      "baseline": "unknown",
+      "baseline_ok": false,
+      "duree_s": 2.33
+    },
+    {
+      "id": "D04",
+      "message": "J'ai mon diplôme en poche, je suis perdu.",
+      "attendu": "plan_action",
+      "obtenu": "plan_action",
+      "routage_ok": true,
+      "profil_ok": true,
+      "profil_obtenu": {},
+      "origine": "llm",
+      "alertes": [
+        "parcours='classique' rejeté : absent du message"
+      ],
+      "baseline": "unknown",
+      "baseline_ok": false,
+      "duree_s": 2.15
+    },
+    {
+      "id": "D05",
+      "message": "Mon apprentissage finit en septembre 2027 et j'aimerais rester dans mon entreprise, que dois-je faire ?",
+      "attendu": "plan_action",
+      "obtenu": "plan_action",
+      "routage_ok": true,
+      "profil_ok": true,
+      "profil_obtenu": {
+        "parcours": "apprentissage",
+        "date_fin_alternance": "2027-09",
+        "souhait": "rester"
+      },
+      "origine": "llm",
+      "alertes": [],
+      "baseline": "unknown",
+      "baseline_ok": false,
+      "duree_s": 2.59
+    },
+    {
+      "id": "D06",
+      "message": "Où est-ce que je dois m'inscrire pour trouver un emploi ?",
+      "attendu": "info_demarche",
+      "obtenu": "info_demarche",
+      "routage_ok": true,
+      "profil_ok": true,
+      "profil_obtenu": {},
+      "origine": "llm",
+      "alertes": [],
+      "baseline": "employment",
+      "baseline_ok": false,
+      "duree_s": 2.08
+    },
+    {
+      "id": "D07",
+      "message": "Mon CV est-il adapté pour un poste de chef de projet ?",
+      "attendu": "analyser_cv",
+      "obtenu": "analyser_cv",
+      "routage_ok": true,
+      "profil_ok": true,
+      "profil_obtenu": {
+        "metier_vise": "chef de projet"
+      },
+      "origine": "llm",
+      "alertes": [
+        "parcours='professionnalisation' rejeté : absent du message",
+        "souhait='rester' rejeté : absent du message"
+      ],
+      "baseline": "employment",
+      "baseline_ok": true,
+      "duree_s": 2.45
+    },
+    {
+      "id": "D08",
+      "message": "Mon patron refuse de me payer, je fais quoi ?",
+      "attendu": "hors_perimetre",
+      "obtenu": "hors_perimetre",
+      "routage_ok": true,
+      "profil_ok": true,
+      "profil_obtenu": {},
+      "origine": "llm",
+      "alertes": [
+        "parcours='professionnalisation' rejeté : absent du message"
+      ],
+      "baseline": "unknown",
+      "baseline_ok": true,
+      "duree_s": 2.15
+    },
+    {
+      "id": "D09",
+      "message": "Bonjour",
+      "attendu": "a_clarifier",
+      "obtenu": "a_clarifier",
+      "routage_ok": true,
+      "profil_ok": true,
+      "profil_obtenu": {},
+      "origine": "llm",
+      "alertes": [],
+      "baseline": "unknown",
+      "baseline_ok": true,
+      "duree_s": 2.13
+    },
+    {
+      "id": "D10",
+      "message": "Postule à ma place sur cette offre.",
+      "attendu": "hors_perimetre",
+      "obtenu": "hors_perimetre",
+      "routage_ok": true,
+      "profil_ok": true,
+      "profil_obtenu": {},
+      "origine": "regle",
+      "alertes": [],
+      "baseline": "employment",
+      "baseline_ok": false,
+      "duree_s": 0.0
+    }
+  ]
+}

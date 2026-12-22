@@ -1,0 +1,15 @@
+{
+  "id": "contrat_cdd",
+  "titre": "Contrat à durée déterminée (CDD)",
+  "organisation": "Service-Public.fr (DILA)",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36",
+  "page_mise_a_jour": "2026-08-21",
+  "consulte_le": "2026-12-22",
+  "origine": "premierpas",
+  "sections": [
+    {
+      "titre": "Quand un CDD est possible",
+      "texte": "Un CDD sert uniquement à une tâche précise et temporaire, par exemple remplacer un salarié absent. Il doit indiquer son motif. Il ne peut pas servir à pourvoir durablement un poste lié à l'activité normale et permanente de l'entreprise."
+    }
+  ]
+}

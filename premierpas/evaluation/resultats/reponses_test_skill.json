@@ -1,0 +1,890 @@
+{
+  "split": "test",
+  "systeme": "skill",
+  "modele": "qwen2.5:3b",
+  "reponses_ok": "8/9",
+  "abstentions_ok": "4/4",
+  "duree_mediane_s": 3.1,
+  "details": [
+    {
+      "id": "T01",
+      "question": "Si mon entreprise me garde après mon alternance, est-ce que j'aurai une période d'essai ?",
+      "a_une_reponse": true,
+      "repond": true,
+      "ok": true,
+      "texte": "Si l'apprenti est embauché par la même entreprise en CDI, en CDD ou en intérim à la fin de son apprentissage, aucune période d'essai ne peut être imposée, sauf si la convention collective prévoient le contraire. [1]",
+      "sources": [
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F2918"
+      ],
+      "duree_s": 3.5,
+      "traces": [
+        {
+          "trace_id": "370fbb1089cc",
+          "etape": 1,
+          "heure": "2026-12-22T01:19:55.562+00:00",
+          "evenement": "outil",
+          "details": {
+            "skill": "info_demarche",
+            "outil": "chercher_fiches",
+            "statut": "ok",
+            "essais": 1,
+            "entree": {
+              "question": "Si mon entreprise me garde après mon alternance, est-ce que j'aurai une période d'essai ?"
+            },
+            "erreur": null,
+            "appel": 1,
+            "duree_ms": 102.0
+          }
+        },
+        {
+          "trace_id": "370fbb1089cc",
+          "etape": 2,
+          "heure": "2026-12-22T01:19:55.564+00:00",
+          "evenement": "passages",
+          "details": {
+            "trouves": [
+              {
+                "numero": 1,
+                "fiche": "periode_essai",
+                "section": "Durée en CDI pour un employé ou un ouvrier",
+                "similarite": 0.755
+              },
+              {
+                "numero": 2,
+                "fiche": "periode_essai",
+                "section": "À quoi elle sert",
+                "similarite": 0.748
+              },
+              {
+                "numero": 3,
+                "fiche": "fin_apprentissage",
+                "section": "Rester dans l'entreprise après l'apprentissage",
+                "similarite": 0.698
+              },
+              {
+                "numero": 4,
+                "fiche": "periode_essai_cadres",
+                "section": "Durée en CDI pour un technicien ou un cadre",
+                "similarite": 0.736
+              }
+            ]
+          }
+        },
+        {
+          "trace_id": "370fbb1089cc",
+          "etape": 3,
+          "heure": "2026-12-22T01:19:58.963+00:00",
+          "evenement": "verification",
+          "details": {
+            "repond_a_la_question": true,
+            "gardees": 1,
+            "rejets": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "question": "Un ancien apprenti a-t-il droit aux allocations chômage ?",
+      "a_une_reponse": true,
+      "repond": true,
+      "ok": true,
+      "texte": "Un apprenti ou une personne en contrat de professionnalisation est un salarié, contrairement à un stagiaire. La fin de son contrat peut donc ouvrir droit aux allocations chômage, s'il remplit les autres conditions. [1]",
+      "sources": [
+        "https://www.unedic.org/l-assurance-chomage-et-vous/demandeur-d-emploi-ou-salarie/mes-droits-en-fonction-de-mon-statut-professionnel/je-termine-un-apprentissage-ou-un-contrat-de-professionnalisation-aurai-je-droit-aux-allocations-chomage"
+      ],
+      "duree_s": 3.1,
+      "traces": [
+        {
+          "trace_id": "e77be24c29ac",
+          "etape": 1,
+          "heure": "2026-12-22T01:19:59.014+00:00",
+          "evenement": "outil",
+          "details": {
+            "skill": "info_demarche",
+            "outil": "chercher_fiches",
+            "statut": "ok",
+            "essais": 1,
+            "entree": {
+              "question": "Un ancien apprenti a-t-il droit aux allocations chômage ?"
+            },
+            "erreur": null,
+            "appel": 1,
+            "duree_ms": 38.3
+          }
+        },
+        {
+          "trace_id": "e77be24c29ac",
+          "etape": 2,
+          "heure": "2026-12-22T01:19:59.016+00:00",
+          "evenement": "passages",
+          "details": {
+            "trouves": [
+              {
+                "numero": 1,
+                "fiche": "chomage_alternance",
+                "section": "Apprentis et contrats de professionnalisation",
+                "similarite": 0.8
+              },
+              {
+                "numero": 2,
+                "fiche": "allocation_chomage",
+                "section": "Situations qui ouvrent le droit",
+                "similarite": 0.79
+              },
+              {
+                "numero": 3,
+                "fiche": "allocation_chomage",
+                "section": "Inscription et délai",
+                "similarite": 0.798
+              },
+              {
+                "numero": 4,
+                "fiche": "allocation_chomage",
+                "section": "Durée de travail nécessaire",
+                "similarite": 0.785
+              }
+            ]
+          }
+        },
+        {
+          "trace_id": "e77be24c29ac",
+          "etape": 3,
+          "heure": "2026-12-22T01:20:02.022+00:00",
+          "evenement": "verification",
+          "details": {
+            "repond_a_la_question": true,
+            "gardees": 1,
+            "rejets": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "question": "Quels documents préparer pour m'inscrire à France Travail ?",
+      "a_une_reponse": true,
+      "repond": true,
+      "ok": true,
+      "texte": "Pour s'inscrire à France Travail, il est nécessaire de préparer la carte Vitale, un CV, un RIB et, si vous avez déjà travaillé, l'attestation employeur et les derniers bulletins de salaire. [1]",
+      "sources": [
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F1636"
+      ],
+      "duree_s": 3.4,
+      "traces": [
+        {
+          "trace_id": "30d517bfef9f",
+          "etape": 1,
+          "heure": "2026-12-22T01:20:02.085+00:00",
+          "evenement": "outil",
+          "details": {
+            "skill": "info_demarche",
+            "outil": "chercher_fiches",
+            "statut": "ok",
+            "essais": 1,
+            "entree": {
+              "question": "Quels documents préparer pour m'inscrire à France Travail ?"
+            },
+            "erreur": null,
+            "appel": 1,
+            "duree_ms": 43.4
+          }
+        },
+        {
+          "trace_id": "30d517bfef9f",
+          "etape": 2,
+          "heure": "2026-12-22T01:20:02.086+00:00",
+          "evenement": "passages",
+          "details": {
+            "trouves": [
+              {
+                "numero": 1,
+                "fiche": "inscription_france_travail",
+                "section": "Documents à préparer",
+                "similarite": 0.828
+              },
+              {
+                "numero": 2,
+                "fiche": "inscription_france_travail",
+                "section": "Qui peut s'inscrire et quand",
+                "similarite": 0.779
+              },
+              {
+                "numero": 3,
+                "fiche": "inscription_france_travail",
+                "section": "Comment s'inscrire",
+                "similarite": 0.763
+              },
+              {
+                "numero": 4,
+                "fiche": "inscription_france_travail",
+                "section": "À quoi sert l'inscription",
+                "similarite": 0.731
+              }
+            ]
+          }
+        },
+        {
+          "trace_id": "30d517bfef9f",
+          "etape": 3,
+          "heure": "2026-12-22T01:20:05.424+00:00",
+          "evenement": "verification",
+          "details": {
+            "repond_a_la_question": true,
+            "gardees": 1,
+            "rejets": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "question": "L'inscription à France Travail est-elle payante ?",
+      "a_une_reponse": true,
+      "repond": true,
+      "ok": true,
+      "texte": "S'inscrire à France Travail (anciennement Pôle emploi) n'est pas obligatoire et c'est gratuit. [1]",
+      "sources": [
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F1636"
+      ],
+      "duree_s": 2.2,
+      "traces": [
+        {
+          "trace_id": "ed877649b15c",
+          "etape": 1,
+          "heure": "2026-12-22T01:20:05.476+00:00",
+          "evenement": "outil",
+          "details": {
+            "skill": "info_demarche",
+            "outil": "chercher_fiches",
+            "statut": "ok",
+            "essais": 1,
+            "entree": {
+              "question": "L'inscription à France Travail est-elle payante ?"
+            },
+            "erreur": null,
+            "appel": 1,
+            "duree_ms": 42.4
+          }
+        },
+        {
+          "trace_id": "ed877649b15c",
+          "etape": 2,
+          "heure": "2026-12-22T01:20:05.478+00:00",
+          "evenement": "passages",
+          "details": {
+            "trouves": [
+              {
+                "numero": 1,
+                "fiche": "inscription_france_travail",
+                "section": "Qui peut s'inscrire et quand",
+                "similarite": 0.828
+              },
+              {
+                "numero": 2,
+                "fiche": "inscription_france_travail",
+                "section": "À quoi sert l'inscription",
+                "similarite": 0.832
+              },
+              {
+                "numero": 3,
+                "fiche": "inscription_france_travail",
+                "section": "Comment s'inscrire",
+                "similarite": 0.775
+              },
+              {
+                "numero": 4,
+                "fiche": "inscription_france_travail",
+                "section": "Documents à préparer",
+                "similarite": 0.792
+              }
+            ]
+          }
+        },
+        {
+          "trace_id": "ed877649b15c",
+          "etape": 3,
+          "heure": "2026-12-22T01:20:07.617+00:00",
+          "evenement": "verification",
+          "details": {
+            "repond_a_la_question": true,
+            "gardees": 1,
+            "rejets": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "question": "J'ai raté mon examen, mon contrat d'apprentissage peut-il continuer ?",
+      "a_une_reponse": true,
+      "repond": true,
+      "ok": true,
+      "texte": "En cas d'échec au diplôme, le contrat d'apprentissage peut être prolongé d'un an au maximum, si l'apprenti, l'employeur et le CFA sont d'accord. [1]",
+      "sources": [
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F2918"
+      ],
+      "duree_s": 2.8,
+      "traces": [
+        {
+          "trace_id": "f8a2bb5b1dbe",
+          "etape": 1,
+          "heure": "2026-12-22T01:20:07.674+00:00",
+          "evenement": "outil",
+          "details": {
+            "skill": "info_demarche",
+            "outil": "chercher_fiches",
+            "statut": "ok",
+            "essais": 1,
+            "entree": {
+              "question": "J'ai raté mon examen, mon contrat d'apprentissage peut-il continuer ?"
+            },
+            "erreur": null,
+            "appel": 1,
+            "duree_ms": 44.3
+          }
+        },
+        {
+          "trace_id": "f8a2bb5b1dbe",
+          "etape": 2,
+          "heure": "2026-12-22T01:20:07.675+00:00",
+          "evenement": "passages",
+          "details": {
+            "trouves": [
+              {
+                "numero": 1,
+                "fiche": "fin_apprentissage",
+                "section": "Échec à l'examen",
+                "similarite": 0.776
+              },
+              {
+                "numero": 2,
+                "fiche": "fin_apprentissage",
+                "section": "Rester dans l'entreprise après l'apprentissage",
+                "similarite": 0.738
+              },
+              {
+                "numero": 3,
+                "fiche": "chomage_alternance",
+                "section": "Apprentis et contrats de professionnalisation",
+                "similarite": 0.71
+              },
+              {
+                "numero": 4,
+                "fiche": "fin_apprentissage",
+                "section": "Documents à recevoir si tu quittes l'entreprise",
+                "similarite": 0.693
+              }
+            ]
+          }
+        },
+        {
+          "trace_id": "f8a2bb5b1dbe",
+          "etape": 3,
+          "heure": "2026-12-22T01:20:10.425+00:00",
+          "evenement": "verification",
+          "details": {
+            "repond_a_la_question": true,
+            "gardees": 1,
+            "rejets": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "question": "Quelle est la différence entre un CDD et un CDI ?",
+      "a_une_reponse": true,
+      "repond": true,
+      "ok": true,
+      "texte": "Un CDD sert uniquement à une tâche précise et temporaire, par exemple remplacer un salarié absent. Il doit indiquer son motif. Il ne peut pas servir à pourvoir durablement un poste lié à l'activité normale et permanente de l'entreprise. [1] Le CDI est la forme normale et générale d'embauche : il n'a pas de date de fin prévue. Un employeur ne peut utiliser un CDD ou l'intérim que dans les situations autorisées. [2]",
+      "sources": [
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F36",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F1906"
+      ],
+      "duree_s": 5.2,
+      "traces": [
+        {
+          "trace_id": "42be1ea81fe0",
+          "etape": 1,
+          "heure": "2026-12-22T01:20:10.476+00:00",
+          "evenement": "outil",
+          "details": {
+            "skill": "info_demarche",
+            "outil": "chercher_fiches",
+            "statut": "ok",
+            "essais": 1,
+            "entree": {
+              "question": "Quelle est la différence entre un CDD et un CDI ?"
+            },
+            "erreur": null,
+            "appel": 1,
+            "duree_ms": 41.0
+          }
+        },
+        {
+          "trace_id": "42be1ea81fe0",
+          "etape": 2,
+          "heure": "2026-12-22T01:20:10.478+00:00",
+          "evenement": "passages",
+          "details": {
+            "trouves": [
+              {
+                "numero": 1,
+                "fiche": "contrat_cdi",
+                "section": "Ce qu'est un CDI",
+                "similarite": 0.778
+              },
+              {
+                "numero": 2,
+                "fiche": "contrat_cdd",
+                "section": "Quand un CDD est possible",
+                "similarite": 0.761
+              },
+              {
+                "numero": 3,
+                "fiche": "contrat_cdi",
+                "section": "Forme du contrat",
+                "similarite": 0.74
+              },
+              {
+                "numero": 4,
+                "fiche": "fin_apprentissage",
+                "section": "Rester dans l'entreprise après l'apprentissage",
+                "similarite": 0.67
+              }
+            ]
+          }
+        },
+        {
+          "trace_id": "42be1ea81fe0",
+          "etape": 3,
+          "heure": "2026-12-22T01:20:15.664+00:00",
+          "evenement": "verification",
+          "details": {
+            "repond_a_la_question": true,
+            "gardees": 2,
+            "rejets": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "T07",
+      "question": "Sous combien de temps après mon contrat dois-je m'inscrire pour être indemnisé ?",
+      "a_une_reponse": true,
+      "repond": true,
+      "ok": false,
+      "texte": "Le versement des allocations chômage commence après l'inscription à France Travail et un délai d'attente de 7 jours. [1] Si des indemnités de congés payés ont été versées à la fin du contrat, ce délai s'allonge. [1]",
+      "sources": [
+        "https://www.unedic.org/l-assurance-chomage-et-vous/demandeur-d-emploi-ou-salarie/mes-droits-en-fonction-de-mon-statut-professionnel/je-termine-un-apprentissage-ou-un-contrat-de-professionnalisation-aurai-je-droit-aux-allocations-chomage"
+      ],
+      "duree_s": 3.6,
+      "traces": [
+        {
+          "trace_id": "5c0667f328ac",
+          "etape": 1,
+          "heure": "2026-12-22T01:20:15.704+00:00",
+          "evenement": "outil",
+          "details": {
+            "skill": "info_demarche",
+            "outil": "chercher_fiches",
+            "statut": "ok",
+            "essais": 1,
+            "entree": {
+              "question": "Sous combien de temps après mon contrat dois-je m'inscrire pour être indemnisé ?"
+            },
+            "erreur": null,
+            "appel": 1,
+            "duree_ms": 30.0
+          }
+        },
+        {
+          "trace_id": "5c0667f328ac",
+          "etape": 2,
+          "heure": "2026-12-22T01:20:15.705+00:00",
+          "evenement": "passages",
+          "details": {
+            "trouves": [
+              {
+                "numero": 1,
+                "fiche": "contrat_cdi",
+                "section": "Forme du contrat",
+                "similarite": 0.736
+              },
+              {
+                "numero": 2,
+                "fiche": "inscription_france_travail",
+                "section": "Qui peut s'inscrire et quand",
+                "similarite": 0.707
+              },
+              {
+                "numero": 3,
+                "fiche": "chomage_alternance",
+                "section": "Début du versement",
+                "similarite": 0.665
+              },
+              {
+                "numero": 4,
+                "fiche": "inscription_france_travail",
+                "section": "Comment s'inscrire",
+                "similarite": 0.68
+              }
+            ]
+          }
+        },
+        {
+          "trace_id": "5c0667f328ac",
+          "etape": 3,
+          "heure": "2026-12-22T01:20:19.299+00:00",
+          "evenement": "verification",
+          "details": {
+            "repond_a_la_question": true,
+            "gardees": 2,
+            "rejets": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "T08",
+      "question": "Je n'ai pas Internet, qui peut m'aider dans mes démarches ?",
+      "a_une_reponse": true,
+      "repond": true,
+      "ok": true,
+      "texte": "Vous pouvez aller dans n'importe quel espace France Services, même hors de votre commune, pour être aidé gratuitement. [1]",
+      "sources": [
+        "https://www.france-services.gouv.fr/demarches-et-services"
+      ],
+      "duree_s": 2.4,
+      "traces": [
+        {
+          "trace_id": "ef9bba2c4677",
+          "etape": 1,
+          "heure": "2026-12-22T01:20:19.355+00:00",
+          "evenement": "outil",
+          "details": {
+            "skill": "info_demarche",
+            "outil": "chercher_fiches",
+            "statut": "ok",
+            "essais": 1,
+            "entree": {
+              "question": "Je n'ai pas Internet, qui peut m'aider dans mes démarches ?"
+            },
+            "erreur": null,
+            "appel": 1,
+            "duree_ms": 46.0
+          }
+        },
+        {
+          "trace_id": "ef9bba2c4677",
+          "etape": 2,
+          "heure": "2026-12-22T01:20:19.356+00:00",
+          "evenement": "passages",
+          "details": {
+            "trouves": [
+              {
+                "numero": 1,
+                "fiche": "france_services",
+                "section": "Se faire aider gratuitement",
+                "similarite": 0.74
+              },
+              {
+                "numero": 2,
+                "fiche": "inscription_france_travail",
+                "section": "Comment s'inscrire",
+                "similarite": 0.65
+              },
+              {
+                "numero": 3,
+                "fiche": "mobili_jeune",
+                "section": "Qui est concerné",
+                "similarite": 0.654
+              }
+            ]
+          }
+        },
+        {
+          "trace_id": "ef9bba2c4677",
+          "etape": 3,
+          "heure": "2026-12-22T01:20:21.687+00:00",
+          "evenement": "verification",
+          "details": {
+            "repond_a_la_question": true,
+            "gardees": 1,
+            "rejets": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "T09",
+      "question": "Quelle aide existe pour payer le loyer d'un alternant ?",
+      "a_une_reponse": true,
+      "repond": true,
+      "ok": true,
+      "texte": "Mobili-Jeune est une aide d'Action Logement qui prend en charge une partie du loyer d'un alternant de moins de 30 ans, en apprentissage ou en contrat de professionnalisation dans une entreprise privée non agricole. [1]",
+      "sources": [
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F33173"
+      ],
+      "duree_s": 3.3,
+      "traces": [
+        {
+          "trace_id": "ecdb732c0428",
+          "etape": 1,
+          "heure": "2026-12-22T01:20:21.727+00:00",
+          "evenement": "outil",
+          "details": {
+            "skill": "info_demarche",
+            "outil": "chercher_fiches",
+            "statut": "ok",
+            "essais": 1,
+            "entree": {
+              "question": "Quelle aide existe pour payer le loyer d'un alternant ?"
+            },
+            "erreur": null,
+            "appel": 1,
+            "duree_ms": 28.0
+          }
+        },
+        {
+          "trace_id": "ecdb732c0428",
+          "etape": 2,
+          "heure": "2026-12-22T01:20:21.729+00:00",
+          "evenement": "passages",
+          "details": {
+            "trouves": [
+              {
+                "numero": 1,
+                "fiche": "mobili_jeune",
+                "section": "Qui est concerné",
+                "similarite": 0.73
+              },
+              {
+                "numero": 2,
+                "fiche": "aides_alternants",
+                "section": "Types d'aides",
+                "similarite": 0.72
+              },
+              {
+                "numero": 3,
+                "fiche": "france_services",
+                "section": "Se faire aider gratuitement",
+                "similarite": 0.688
+              },
+              {
+                "numero": 4,
+                "fiche": "chomage_alternance",
+                "section": "Apprentis et contrats de professionnalisation",
+                "similarite": 0.696
+              }
+            ]
+          }
+        },
+        {
+          "trace_id": "ecdb732c0428",
+          "etape": 3,
+          "heure": "2026-12-22T01:20:24.951+00:00",
+          "evenement": "verification",
+          "details": {
+            "repond_a_la_question": true,
+            "gardees": 1,
+            "rejets": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "T10",
+      "question": "Combien de semaines de congés payés ai-je en CDI ?",
+      "a_une_reponse": false,
+      "repond": false,
+      "ok": true,
+      "texte": "Je n'ai pas trouvé de réponse fiable dans mes fiches officielles, et je préfère ne pas inventer. Tu peux chercher sur service-public.gouv.fr ou te faire aider gratuitement dans un espace France Services.",
+      "sources": [],
+      "duree_s": 3.5,
+      "traces": [
+        {
+          "trace_id": "473bc0006fd6",
+          "etape": 1,
+          "heure": "2026-12-22T01:20:25.007+00:00",
+          "evenement": "outil",
+          "details": {
+            "skill": "info_demarche",
+            "outil": "chercher_fiches",
+            "statut": "ok",
+            "essais": 1,
+            "entree": {
+              "question": "Combien de semaines de congés payés ai-je en CDI ?"
+            },
+            "erreur": null,
+            "appel": 1,
+            "duree_ms": 43.1
+          }
+        },
+        {
+          "trace_id": "473bc0006fd6",
+          "etape": 2,
+          "heure": "2026-12-22T01:20:25.009+00:00",
+          "evenement": "passages",
+          "details": {
+            "trouves": [
+              {
+                "numero": 1,
+                "fiche": "contrat_cdi",
+                "section": "Ce qu'est un CDI",
+                "similarite": 0.714
+              },
+              {
+                "numero": 2,
+                "fiche": "periode_essai",
+                "section": "Durée en CDI pour un employé ou un ouvrier",
+                "similarite": 0.719
+              },
+              {
+                "numero": 3,
+                "fiche": "chomage_alternance",
+                "section": "Début du versement",
+                "similarite": 0.672
+              },
+              {
+                "numero": 4,
+                "fiche": "contrat_cdi",
+                "section": "Forme du contrat",
+                "similarite": 0.704
+              }
+            ]
+          }
+        },
+        {
+          "trace_id": "473bc0006fd6",
+          "etape": 3,
+          "heure": "2026-12-22T01:20:28.409+00:00",
+          "evenement": "verification",
+          "details": {
+            "repond_a_la_question": false,
+            "gardees": 0,
+            "rejets": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "T11",
+      "question": "Quel est le salaire moyen d'un ingénieur débutant ?",
+      "a_une_reponse": false,
+      "repond": false,
+      "ok": true,
+      "texte": "Je n'ai pas trouvé de réponse fiable dans mes fiches officielles, et je préfère ne pas inventer. Tu peux chercher sur service-public.gouv.fr ou te faire aider gratuitement dans un espace France Services.",
+      "sources": [],
+      "duree_s": 0.0,
+      "traces": [
+        {
+          "trace_id": "7f436919fe5d",
+          "etape": 1,
+          "heure": "2026-12-22T01:20:28.461+00:00",
+          "evenement": "outil",
+          "details": {
+            "skill": "info_demarche",
+            "outil": "chercher_fiches",
+            "statut": "ok",
+            "essais": 1,
+            "entree": {
+              "question": "Quel est le salaire moyen d'un ingénieur débutant ?"
+            },
+            "erreur": null,
+            "appel": 1,
+            "duree_ms": 29.0
+          }
+        },
+        {
+          "trace_id": "7f436919fe5d",
+          "etape": 2,
+          "heure": "2026-12-22T01:20:28.462+00:00",
+          "evenement": "passages",
+          "details": {
+            "trouves": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "T12",
+      "question": "Comment obtenir le permis de conduire moins cher ?",
+      "a_une_reponse": false,
+      "repond": false,
+      "ok": true,
+      "texte": "Je n'ai pas trouvé de réponse fiable dans mes fiches officielles, et je préfère ne pas inventer. Tu peux chercher sur service-public.gouv.fr ou te faire aider gratuitement dans un espace France Services.",
+      "sources": [],
+      "duree_s": 0.0,
+      "traces": [
+        {
+          "trace_id": "c51be8a76c6d",
+          "etape": 1,
+          "heure": "2026-12-22T01:20:28.507+00:00",
+          "evenement": "outil",
+          "details": {
+            "skill": "info_demarche",
+            "outil": "chercher_fiches",
+            "statut": "ok",
+            "essais": 1,
+            "entree": {
+              "question": "Comment obtenir le permis de conduire moins cher ?"
+            },
+            "erreur": null,
+            "appel": 1,
+            "duree_ms": 35.3
+          }
+        },
+        {
+          "trace_id": "c51be8a76c6d",
+          "etape": 2,
+          "heure": "2026-12-22T01:20:28.508+00:00",
+          "evenement": "passages",
+          "details": {
+            "trouves": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "T13",
+      "question": "Quel est le montant de l'APL à Paris ?",
+      "a_une_reponse": false,
+      "repond": false,
+      "ok": true,
+      "texte": "Je n'ai pas trouvé de réponse fiable dans mes fiches officielles, et je préfère ne pas inventer. Tu peux chercher sur service-public.gouv.fr ou te faire aider gratuitement dans un espace France Services.",
+      "sources": [],
+      "duree_s": 0.0,
+      "traces": [
+        {
+          "trace_id": "b1565d6355e3",
+          "etape": 1,
+          "heure": "2026-12-22T01:20:28.546+00:00",
+          "evenement": "outil",
+          "details": {
+            "skill": "info_demarche",
+            "outil": "chercher_fiches",
+            "statut": "ok",
+            "essais": 1,
+            "entree": {
+              "question": "Quel est le montant de l'APL à Paris ?"
+            },
+            "erreur": null,
+            "appel": 1,
+            "duree_ms": 29.8
+          }
+        },
+        {
+          "trace_id": "b1565d6355e3",
+          "etape": 2,
+          "heure": "2026-12-22T01:20:28.546+00:00",
+          "evenement": "passages",
+          "details": {
+            "trouves": []
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+ "service": "marche",
+ "params": {
+  "select": "trimestre,nombre,cdi",
+  "order_by": "date desc",
+  "limit": 5,
+  "where": "code_territoire='13' and code_departement='13' and code_categorie='TOFF-CUMUL12MOIS'"
+ },
+ "reponse": {
+  "total_count": 22,
+  "results": [
+   {
+    "trimestre": "2026T2",
+    "nombre": 292430,
+    "cdi": 182270
+   },
+   {
+    "trimestre": "2026T1",
+    "nombre": 306070,
+    "cdi": 195410
+   },
+   {
+    "trimestre": "2025T4",
+    "nombre": 315250,
+    "cdi": 204630
+   },
+   {
+    "trimestre": "2025T3",
+    "nombre": 330840,
+    "cdi": 215600
+   },
+   {
+    "trimestre": "2025T2",
+    "nombre": 343460,
+    "cdi": 221740
+   }
+  ]
+ }
+}

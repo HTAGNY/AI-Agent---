@@ -1,0 +1,10 @@
+{
+ "service": "communes",
+ "params": {
+  "nom": "comptable",
+  "fields": "nom,code,departement,population",
+  "boost": "population",
+  "limit": 10
+ },
+ "reponse": []
+}

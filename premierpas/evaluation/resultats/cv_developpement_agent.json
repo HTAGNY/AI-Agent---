@@ -1,0 +1,141 @@
+{
+  "split": "developpement",
+  "systeme": "agent",
+  "modele": "qwen2.5:3b",
+  "presents_reussis": "10/12",
+  "dont_visibles": 10,
+  "absents_reussis": "5/6",
+  "faux_acquis": 0,
+  "oublies": 3,
+  "duree_mediane_s": 2.6,
+  "details": [
+    {
+      "id": "D01",
+      "present": {
+        "Bac+5": "present",
+        "Python": "present",
+        "Power BI": "present",
+        "anglais": "present"
+      },
+      "absent": {
+        "SQL": "non_trouve",
+        "Snowflake": "oublie"
+      },
+      "classement": [
+        [
+          "Bac+5",
+          "present"
+        ],
+        [
+          "Python",
+          "present"
+        ],
+        [
+          "SQL",
+          "non_trouve"
+        ],
+        [
+          "Power BI",
+          "present"
+        ],
+        [
+          "Anglais",
+          "present"
+        ],
+        [
+          "Rigueur",
+          "non_trouve"
+        ],
+        [
+          "Synthèse",
+          "non_trouve"
+        ]
+      ],
+      "duree_s": 2.6
+    },
+    {
+      "id": "D02",
+      "present": {
+        "Bac+2": "present",
+        "ressources humaines": "oublie",
+        "Excel": "present",
+        "Silae": "present",
+        "organisation": "present"
+      },
+      "absent": {
+        "anglais": "non_trouve",
+        "paie": "non_trouve"
+      },
+      "classement": [
+        [
+          "Bac+2",
+          "present"
+        ],
+        [
+          "Excel",
+          "present"
+        ],
+        [
+          "Silae",
+          "present"
+        ],
+        [
+          "anglais",
+          "non_trouve"
+        ],
+        [
+          "discretion",
+          "non_trouve"
+        ],
+        [
+          "organisation",
+          "present"
+        ],
+        [
+          "paie",
+          "non_trouve"
+        ]
+      ],
+      "duree_s": 2.6
+    },
+    {
+      "id": "D03",
+      "present": {
+        "React": "present",
+        "Git": "present",
+        "travail en équipe": "oublie"
+      },
+      "absent": {
+        "TypeScript": "non_trouve",
+        "Docker": "non_trouve"
+      },
+      "classement": [
+        [
+          "React",
+          "present"
+        ],
+        [
+          "TypeScript",
+          "non_trouve"
+        ],
+        [
+          "HTML",
+          "non_trouve"
+        ],
+        [
+          "CSS",
+          "non_trouve"
+        ],
+        [
+          "Git",
+          "present"
+        ],
+        [
+          "Docker",
+          "non_trouve"
+        ]
+      ],
+      "duree_s": 3.2
+    }
+  ]
+}

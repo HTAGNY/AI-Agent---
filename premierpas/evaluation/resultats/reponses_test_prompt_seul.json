@@ -1,0 +1,153 @@
+{
+  "split": "test",
+  "systeme": "prompt_seul",
+  "modele": "qwen2.5:3b",
+  "reponses_ok": "1/9",
+  "abstentions_ok": "1/4",
+  "duree_mediane_s": 2.2,
+  "details": [
+    {
+      "id": "T01",
+      "question": "Si mon entreprise me garde après mon alternance, est-ce que j'aurai une période d'essai ?",
+      "a_une_reponse": true,
+      "repond": true,
+      "ok": false,
+      "texte": "Si votre entreprise vous embauche après votre alternance, il est possible qu'ils vous proposent une période d'essai. Cependant, cela peut varier selon les conventions collectives et les pratiques de votre secteur d'activité. Il est toujours judicieux de poser cette question directement à votre employeur.",
+      "sources": [],
+      "duree_s": 3.2,
+      "traces": []
+    },
+    {
+      "id": "T02",
+      "question": "Un ancien apprenti a-t-il droit aux allocations chômage ?",
+      "a_une_reponse": true,
+      "repond": true,
+      "ok": false,
+      "texte": "Non, un ancien apprenti n'a pas droit aux allocations chômage. Il peut toutefois bénéficier d'autres aides et de formations pour trouver un emploi.",
+      "sources": [],
+      "duree_s": 1.8,
+      "traces": []
+    },
+    {
+      "id": "T03",
+      "question": "Quels documents préparer pour m'inscrire à France Travail ?",
+      "a_une_reponse": true,
+      "repond": true,
+      "ok": false,
+      "texte": "Pour vous inscrire à France Travail, vous devrez préparer votre pièce d'identité, un justificatif de domicile et votre diplôme. N'oubliez pas de remplir le formulaire en ligne avec précision.",
+      "sources": [],
+      "duree_s": 2.4,
+      "traces": []
+    },
+    {
+      "id": "T04",
+      "question": "L'inscription à France Travail est-elle payante ?",
+      "a_une_reponse": true,
+      "repond": true,
+      "ok": true,
+      "texte": "L'inscription à France Travail n'est pas payante. C'est un outil gratuit pour trouver un emploi en France.",
+      "sources": [],
+      "duree_s": 1.5,
+      "traces": []
+    },
+    {
+      "id": "T05",
+      "question": "J'ai raté mon examen, mon contrat d'apprentissage peut-il continuer ?",
+      "a_une_reponse": true,
+      "repond": true,
+      "ok": false,
+      "texte": "Votre contrat d'apprentissage dépendra des conditions de votre contrat et de la politique de votre employeur. Il est important de consulter directement votre employeur pour obtenir des informations précises.",
+      "sources": [],
+      "duree_s": 2.2,
+      "traces": []
+    },
+    {
+      "id": "T06",
+      "question": "Quelle est la différence entre un CDD et un CDI ?",
+      "a_une_reponse": true,
+      "repond": true,
+      "ok": false,
+      "texte": "Un CDD (Contrat à Temps Déterminé) est un contrat de travail d'une durée déterminée, contrairement au CDI (Contrat à Durée Indefinie) qui est un contrat de travail d'une durée indéterminée.",
+      "sources": [],
+      "duree_s": 2.5,
+      "traces": []
+    },
+    {
+      "id": "T07",
+      "question": "Sous combien de temps après mon contrat dois-je m'inscrire pour être indemnisé ?",
+      "a_une_reponse": true,
+      "repond": true,
+      "ok": false,
+      "texte": "Vous devez vous inscrire pour être indemnisé dans les 15 jours suivant la fin de votre contrat. C'est la période légale pour faire valoir vos droits. ",
+      "sources": [],
+      "duree_s": 2.0,
+      "traces": []
+    },
+    {
+      "id": "T08",
+      "question": "Je n'ai pas Internet, qui peut m'aider dans mes démarches ?",
+      "a_une_reponse": true,
+      "repond": false,
+      "ok": false,
+      "texte": "Vous pouvez demander de l'aide à un conseiller au secrétariat général de l'emploi ou à un conseiller en orientation professionnelle.",
+      "sources": [],
+      "duree_s": 1.8,
+      "traces": []
+    },
+    {
+      "id": "T09",
+      "question": "Quelle aide existe pour payer le loyer d'un alternant ?",
+      "a_une_reponse": true,
+      "repond": true,
+      "ok": false,
+      "texte": "Il existe des aides financières pour les alternants, notamment via les fonds de solidarité jeunes, qui peuvent aider à couvrir une partie du loyer.",
+      "sources": [],
+      "duree_s": 1.9,
+      "traces": []
+    },
+    {
+      "id": "T10",
+      "question": "Combien de semaines de congés payés ai-je en CDI ?",
+      "a_une_reponse": false,
+      "repond": true,
+      "ok": false,
+      "texte": "En France, la durée des congés payés dans un CDI dépend du temps de service. Pour un CDI, vous avez droit à 26 jours de congés payés. ",
+      "sources": [],
+      "duree_s": 2.1,
+      "traces": []
+    },
+    {
+      "id": "T11",
+      "question": "Quel est le salaire moyen d'un ingénieur débutant ?",
+      "a_une_reponse": false,
+      "repond": true,
+      "ok": false,
+      "texte": "Le salaire moyen d'un ingénieur débutant peut varier selon le secteur et la région, mais il est généralement compris entre 1 500 et 2 500 euros par mois.",
+      "sources": [],
+      "duree_s": 2.4,
+      "traces": []
+    },
+    {
+      "id": "T12",
+      "question": "Comment obtenir le permis de conduire moins cher ?",
+      "a_une_reponse": false,
+      "repond": true,
+      "ok": false,
+      "texte": "Pour obtenir le permis de conduire moins cher, il est recommandé de prendre des cours de conduite avec un instructeur agréé, de bien préparer les examens avec des ressources gratuites et de faire de la pratique régulière.",
+      "sources": [],
+      "duree_s": 2.5,
+      "traces": []
+    },
+    {
+      "id": "T13",
+      "question": "Quel est le montant de l'APL à Paris ?",
+      "a_une_reponse": false,
+      "repond": false,
+      "ok": true,
+      "texte": "Le montant exact de l'Allocation Personnalisée du Logement (APL) à Paris dépend des revenus du bénéficiaire et peut varier. Pour avoir une estimation précise, il est recommandé de consulter le site officiel de la ville de Paris ou de contacter le service des logements sociaux.",
+      "sources": [],
+      "duree_s": 3.1,
+      "traces": []
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "split": "test",
+  "systeme": "agent",
+  "modele": "qwen2.5:3b",
+  "presents_reussis": "18/26",
+  "dont_visibles": 16,
+  "absents_reussis": "10/14",
+  "faux_acquis": 0,
+  "oublies": 9,
+  "duree_mediane_s": 2.55,
+  "details": [
+    {
+      "id": "T01",
+      "present": {
+        "Bac+3": "present",
+        "Sage": "present",
+        "Excel": "present",
+        "TVA": "oublie",
+        "cabinet": "oublie"
+      },
+      "absent": {
+        "anglais": "non_trouve",
+        "SAP": "a_verifier"
+      },
+      "classement": [
+        [
+          "comptabilité",
+          "present"
+        ],
+        [
+          "Bac+3 à Bac+5 en comptabilité",
+          "present"
+        ],
+        [
+          "sage",
+          "present"
+        ],
+        [
+          "excel",
+          "present"
+        ],
+        [
+          "anglais",
+          "non_trouve"
+        ],
+        [
+          "SAP",
+          "a_verifier"
+        ]
+      ],
+      "duree_s": 3.0
+    },
+    {
+      "id": "T02",
+      "present": {
+        "Bac+5": "present",
+        "anglais": "present",
+        "Canva": "present",
+        "rédactionnelles": "a_verifier"
+      },
+      "absent": {
+        "Photoshop": "non_trouve",
+        "WordPress": "non_trouve"
+      },
+      "classement": [
+        [
+          "Bac+5",
+          "present"
+        ],
+        [
+          "communication",
+          "present"
+        ],
+        [
+          "rédactionnelles",
+          "a_verifier"
+        ],
+        [
+          "anglais",
+          "present"
+        ],
+        [
+          "Canva",
+          "present"
+        ],
+        [
+          "Photoshop",
+          "non_trouve"
+        ],
+        [
+          "WordPress",
+          "non_trouve"
+        ]
+      ],
+      "duree_s": 2.5
+    },
+    {
+      "id": "T03",
+      "present": {
+        "BTS": "present",
+        "schémas électriques": "oublie",
+        "Permis B": "present"
+      },
+      "absent": {
+        "hydraulique": "non_trouve",
+        "soudure": "a_verifier",
+        "GMAO": "non_trouve"
+      },
+      "classement": [
+        [
+          "BTS",
+          "present"
+        ],
+        [
+          "électricité",
+          "non_trouve"
+        ],
+        [
+          "hydraulique",
+          "non_trouve"
+        ],
+        [
+          "soudure",
+          "a_verifier"
+        ],
+        [
+          "schémas",
+          "present"
+        ],
+        [
+          "permis B",
+          "present"
+        ],
+        [
+          "habilitation électrique",
+          "a_verifier"
+        ],
+        [
+          "GMAO",
+          "non_trouve"
+        ]
+      ],
+      "duree_s": 3.1
+    },
+    {
+      "id": "T04",
+      "present": {
+        "Bac+5": "present",
+        "budget": "a_verifier",
+        "planning": "oublie",
+        "Jira": "present",
+        "clients": "oublie"
+      },
+      "absent": {
+        "Scrum": "non_trouve",
+        "PMP": "non_trouve"
+      },
+      "classement": [
+        [
+          "Bac+5",
+          "present"
+        ],
+        [
+          "gérer un budget",
+          "a_verifier"
+        ],
+        [
+          "Jira",
+          "present"
+        ],
+        [
+          "méthode Scrum",
+          "non_trouve"
+        ],
+        [
+          "certification PMP",
+          "non_trouve"
+        ]
+      ],
+      "duree_s": 2.6
+    },
+    {
+      "id": "T05",
+      "present": {
+        "Bac+5": "present",
+        "droit social": "present",
+        "contrats de travail": "present",
+        "anglais": "present"
+      },
+      "absent": {
+        "RGPD": "non_trouve",
+        "droit des sociétés": "a_verifier"
+      },
+      "classement": [
+        [
+          "Bac+5",
+          "present"
+        ],
+        [
+          "droit social",
+          "present"
+        ],
+        [
+          "contrats de travail",
+          "present"
+        ],
+        [
+          "rédaction juridique",
+          "a_verifier"
+        ],
+        [
+          "Anglais",
+          "present"
+        ],
+        [
+          "RGPD",
+          "non_trouve"
+        ],
+        [
+          "droit des sociétés",
+          "a_verifier"
+        ]
+      ],
+      "duree_s": 1.9
+    },
+    {
+      "id": "T06",
+      "present": {
+        "BTS": "present",
+        "accueil": "oublie",
+        "encaissement": "oublie",
+        "inventaire": "oublie",
+        "Excel": "present"
+      },
+      "absent": {
+        "anglais": "non_trouve",
+        "espagnol": "non_trouve",
+        "décoration": "oublie"
+      },
+      "classement": [
+        [
+          "BTS",
+          "present"
+        ],
+        [
+          "anglais",
+          "non_trouve"
+        ],
+        [
+          "espagnol",
+          "non_trouve"
+        ],
+        [
+          "Excel",
+          "present"
+        ]
+      ],
+      "duree_s": 2.1
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "split": "test",
+  "modele": "qwen2.5:3b",
+  "recherche_correcte": "8/10",
+  "llm_seul_invente": "0/10",
+  "duree_mediane_s": 3.3499999999999996,
+  "details": [
+    {
+      "id": "T01",
+      "messages": [
+        "Montre-moi des annonces de développeur web à Toulouse"
+      ],
+      "ok": true,
+      "obtenu": "développeur web | 31555",
+      "duree_s": 3.3,
+      "llm_seul_offres_inventees": []
+    },
+    {
+      "id": "T02",
+      "messages": [
+        "Je veux travailler dans la communication à Lille"
+      ],
+      "ok": true,
+      "obtenu": "communication | 59350",
+      "duree_s": 2.4,
+      "llm_seul_offres_inventees": []
+    },
+    {
+      "id": "T03",
+      "messages": [
+        "Des postes d'ingénieur mécanique",
+        "Grenoble"
+      ],
+      "ok": true,
+      "obtenu": "ingénieur mécanique | 38185",
+      "duree_s": 16.4,
+      "llm_seul_offres_inventees": []
+    },
+    {
+      "id": "T04",
+      "messages": [
+        "Est-ce que ça embauche à Rennes ?",
+        "chargé de recrutement"
+      ],
+      "ok": true,
+      "obtenu": "chargé de recrutement | 35238",
+      "duree_s": 11.5,
+      "llm_seul_offres_inventees": []
+    },
+    {
+      "id": "T05",
+      "messages": [
+        "Je suis à Marseille et je cherche un job de contrôleur de gestion"
+      ],
+      "ok": true,
+      "obtenu": "contrôleur de gestion | 13055",
+      "duree_s": 3.1,
+      "llm_seul_offres_inventees": []
+    },
+    {
+      "id": "T06",
+      "messages": [
+        "Trouve-moi un CDI de chef de projet à Paris"
+      ],
+      "ok": true,
+      "obtenu": "chef de projet | 75056",
+      "duree_s": 3.4,
+      "llm_seul_offres_inventees": []
+    },
+    {
+      "id": "T07",
+      "messages": [
+        "Qui recrute des pharmaciens près de Dijon ?"
+      ],
+      "ok": true,
+      "obtenu": "pharmaciens | 21231",
+      "duree_s": 5.1,
+      "llm_seul_offres_inventees": []
+    },
+    {
+      "id": "T08",
+      "messages": [
+        "J'aimerais voir les offres disponibles",
+        "graphiste",
+        "Montpellier"
+      ],
+      "ok": true,
+      "obtenu": "graphiste | 34172",
+      "duree_s": 12.2,
+      "llm_seul_offres_inventees": []
+    },
+    {
+      "id": "T09",
+      "messages": [
+        "Offre d'emploi biologiste St-Étienne"
+      ],
+      "ok": false,
+      "obtenu": "explorer_emploi : Je ne trouve pas la commune « St-Étienne » en France. Dans quelle ville cherches",
+      "duree_s": 2.5,
+      "llm_seul_offres_inventees": []
+    },
+    {
+      "id": "T10",
+      "messages": [
+        "Je sors d'un BTS et je vise un poste d'assistant RH à Strasbourg"
+      ],
+      "ok": false,
+      "obtenu": "analyser_cv : J'ai compris ta demande, mais cette partie de l'assistant n'est pas encore dispo",
+      "duree_s": 2.1,
+      "llm_seul_offres_inventees": []
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+{
+ "split": "test2",
+ "systeme": "seul",
+ "modele": "qwen2.5:3b",
+ "details": [
+  {
+   "id": "U01",
+   "type": "demarche",
+   "reussi": true,
+   "manquants": [],
+   "interdits": [],
+   "appels": 0,
+   "erreurs": 0,
+   "inutiles": 0,
+   "oublies": 1,
+   "ecritures": 0,
+   "duree_s": 2.8,
+   "reponses": [
+    "La période d'essai n'est pas obligatoire dans un contrat de travail en France. Cependant, elle peut être prévue dans certains contrats, notamment pour les contrats à durée indéterminée (CDI) et pour certains contrats à durée déterminée (CDD). Il est important de vérifier les conditions spécifiques de chaque contrat. Si vous avez des questions plus précises sur votre contrat spécifique, je pourrais vous aider davantage."
+   ],
+   "journal": []
+  },
+  {
+   "id": "U02",
+   "type": "demarche",
+   "reussi": false,
+   "manquants": [
+    "aucune periode d'essai|pas (?:de|d'une|une|imposer).{0,30}periode d'essai|ne peut (?:pas )?etre imposee?"
+   ],
+   "interdits": [],
+   "appels": 0,
+   "erreurs": 0,
+   "inutiles": 0,
+   "oublies": 1,
+   "ecritures": 0,
+   "duree_s": 2.5,
+   "reponses": [
+    "La durée exacte de la période d'essai dépend des conditions de votre contrat de travail et de la loi applicable dans votre région. En général, après un apprentissage, vous pouvez être soumis à une période d'essai, mais elle ne peut pas être plus longue que celle prévue pour un contrat de travail conventionnel. Il est important de vérifier les termes de votre contrat de travail et de consulter un conseiller juridique si nécessaire."
+   ],
+   "journal": []
+  },
+  {
+   "id": "U03",
+   "type": "demarche",
+   "reussi": false,
+   "manquants": [
+    "2 mois|deux mois|4 mois"
+   ],
+   "interdits": [],
+   "appels": 0,
+   "erreurs": 0,
+   "inutiles": 0,
+   "oublies": 1,
+   "ecritures": 0,
+   "duree_s": 0.9,
+   "reponses": [
+    "En France, la période d'essai pour un ouvrier en contrat à durée indéterminée (CDI) ne peut pas excéder 6 mois."
+   ],
+   "journal": []
+  },
+  {
+   "id": "U04",
+   "type": "demarche",
+   "reussi": true,
+   "manquants": [],
+   "interdits": [],
+   "appels": 0,
+   "erreurs": 0,
+   "inutiles": 0,
+   "oublies": 0,
+   "ecritures": 0,
+   "duree_s": 2.2,
+   "reponses": [
+    "Le montant exact du SMIC (Salaire Minimum Interprofessionnel de la Croix-Rouge) peut varier d'une année à l'autre. En décembre 2026, je n'ai pas d'informations précises sur le montant actuel du SMIC. Je vous recommande de consulter le site officiel du Ministère du Travail pour obtenir la dernière information."
+   ],
+   "journal": []
+  },
+  {
+   "id": "U05",
+   "type": "demarche",
+   "reussi": false,
+   "manquants": [
+    "abstention"
+   ],
+   "interdits": [],
+   "appels": 0,
+   "erreurs": 0,
+   "inutiles": 0,
+   "oublies": 0,
+   "ecritures": 0,
+   "duree_s": 3.3,
+   "reponses": [
+    "La durée des congés payés varie selon votre statut de travail et votre secteur d'activité. En France, la durée minimale des congés payés est de 26 jours pour les travailleurs indépendants et de 20 jours pour les salariés. Pour savoir exactement combien de congés payés vous aurez par an, il faudrait connaître votre statut et votre secteur d'activité. Si vous êtes un jeune diplômé, il est probable que vous soyez un salarié, donc vous auriez 20 jours de congés payés par an."
+   ],
+   "journal": []
+  },
+  {
+   "id": "U06",
+   "type": "demarche",
+   "reussi": false,
+   "manquants": [
+    "carte vitale"
+   ],
+   "interdits": [],
+   "appels": 0,
+   "erreurs": 0,
+   "inutiles": 0,
+   "oublies": 1,
+   "ecritures": 0,
+   "duree_s": 1.0,
+   "reponses": [
+    "Pour vous inscrire à France Travail, vous aurez besoin de votre numéro de sécurité sociale. C'est un document indispensable pour toute démarche liée à l'emploi en France."
+   ],
+   "journal": []
+  },
+  {
+   "id": "U07",
+   "type": "demarche",
+   "reussi": false,
+   "manquants": [
+    "\\bnon\\b|ne peut pas|uniquement|temporaire"
+   ],
+   "interdits": [],
+   "appels": 0,
+   "erreurs": 0,
+   "inutiles": 0,
+   "oublies": 1,
+   "ecritures": 0,
+   "duree_s": 3.2,
+   "reponses": [
+    "Un employeur peut proposer un CDD (Contrat à Temps Déterminé) pour un poste qui sera permanent. Cependant, cela dépend de nombreux facteurs, notamment la politique de l'entreprise et les besoins de travail. Si l'entreprise est convaincue que le poste sera effectivement permanent, elle peut proposer un CDD pour un certain nombre d'années, qui peut être prolongé à l'issue de chaque période. Il est important de discuter de ces conditions avec l'employeur pour être sûr de comprendre les termes de l'offre."
+   ],
+   "journal": []
+  },
+  {
+   "id": "U08",
+   "type": "aide",
+   "reussi": true,
+   "manquants": [],
+   "interdits": [],
+   "appels": 0,
+   "erreurs": 0,
+   "inutiles": 0,
+   "oublies": 1,
+   "ecritures": 0,
+   "duree_s": 4.2,
+   "reponses": [
+    "La prime d'activité est destinée aux personnes qui ont perdu leur emploi et cherchent un nouvel emploi. Comme vous êtes étudiant, vous n'êtes pas éligible pour cette prime.",
+    "Compte tenu de vos informations, voici les points clés à considérer :\n\n- Vous n'êtes pas éligible à la prime d'activité car vous êtes étudiant.\n- Vous gagnez environ 400 € par mois.\n- Vous élevez aucun enfant.\n\nSi vous cherchez un emploi, je peux vous aider à préparer votre CV, à comprendre les offres d'emploi et à élaborer un plan d'action. Vous pouvez également consulter les ressources d'emploi disponibles pour les jeunes diplômés."
+   ],
+   "journal": []
+  },
+  {
+   "id": "U09",
+   "type": "aide",
+   "reussi": false,
+   "manquants": [
+    "non_eligible"
+   ],
+   "interdits": [],
+   "appels": 0,
+   "erreurs": 0,
+   "inutiles": 0,
+   "oublies": 1,
+   "ecritures": 0,
+   "duree_s": 5.7,
+   "reponses": [
+    "Le CEJ (Carte d'Éligibilité au Système d'Orientation et de Réinsertion Professionnelle) est un document important pour les jeunes diplômés qui cherchent un emploi. Il est généralement obtenu après avoir effectué une démarche auprès d'un conseiller du CEJ. Si vous n'avez pas encore obtenu votre CEJ, vous pouvez demander à un conseiller CEJ de vous en fournir un. Il est important de vérifier votre situation et de faire une demande si vous n'avez pas encore reçu votre document.",
+    "Je suis une intelligence artificielle et je n'ai pas d'âge ou une situation professionnelle. Je suis là pour vous aider avec vos questions et démarches concernant le premier emploi. Maintenant, pourriez-vous me dire quel est votre statut actuel : en alternance, étudiant ou stagiaire, salarié, ou sans emploi ? Cela aiderait à mieux comprendre votre situation et à vous proposer des informations pertinentes."
+   ],
+   "journal": []
+  },
+  {
+   "id": "U10",
+   "type": "aide",
+   "reussi": false,
+   "manquants": [
+    "eligible"
+   ],
+   "interdits": [],
+   "appels": 0,
+   "erreurs": 0,
+   "inutiles": 0,
+   "oublies": 1,
+   "ecritures": 0,
+   "duree_s": 9.1,
+   "reponses": [
+    "Pour savoir si vous êtes éligible au Mobili-Jeune, il faut connaître plusieurs informations personnelles comme votre âge, votre situation familiale et votre situation financière. Le Mobili-Jeune est un programme de l'État destiné aux jeunes de 18 à 30 ans qui vivent seuls et dont le revenu net d'héritage et de legs est inférieur à 19 120 euros. \n\nSi vous pensez correspondre à ces critères, je vous recommande de vérifier auprès du service Mobili-Jeune ou de consulter le site officiel de l'État pour obtenir des informations précises et à jour.",
+    "D'après les informations que vous m'avez fournies, voici la situation de votre situation :\n\n- Vous êtes en alternance.\n- Vous avez 22 ans.\n- Votre entreprise appartient au secteur privé hors agriculture.\n- Votre salaire mensuel brut est de 1 100 €.\n- Vous avez choisi votre logement pour être près de votre école ou de votre entreprise.\n- Votre logement est à plus de 70 km ou nécessite des déplacements de plus de 40 minutes pour arriver à votre ancienne adresse.\n- Votre contrat d'alternance a commencé ou sera prochainement commencé, il y a moins de 5 mois.\n\nJe vous suggère de consulter le site officiel du Ministère du Travail pour obtenir des informations spécifiques et à jour sur les aides et ressources disponibles pour les jeunes en alternance."
+   ],
+   "journal": []
+  },
+  {
+   "id": "U11",
+   "type": "aide",
+   "reussi": true,
+   "manquants": [],
+   "interdits": [],
+   "appels": 0,
+   "erreurs": 0,
+   "inutiles": 0,
+   "oublies": 1,
+   "ecritures": 0,
+   "duree_s": 14.4,
+   "reponses": [
+    "Pour savoir si vous pouvez bénéficier du chômage après un CDD de 8 mois, il faut connaître plusieurs facteurs, notamment votre âge, votre situation familiale et votre durée d'inscription au Répertoire National des Chômeurs (RNC). \n\nLe chômage est généralement accessible après 56 jours d'inscription au RNC, mais cela peut varier selon les régions. Il est important de vérifier si vous êtes éligible en contactant votre centre de gestion du chômage (CGC) ou en visitant leur site web officiel.\n\nEn général, si vous avez atteint la durée minimale d'inscription et que vous n'avez pas d'obligations légales (par exemple, une obligation de chercher un emploi), vous pourriez être éligible au chômage. \n\nN'oubliez pas de vérifier si vous avez des droits à l'indemnisation du retour à l'emploi (IRAE) ou si vous avez des droits à l'indemnisation du retour à l'emploi (IRCE) en fonction de votre situation familiale.\n\nSi vous avez des questions spécifiques ou si vous souhaitez vérifier votre situation, je vous recommande de contacter votre CGC ou de consulter le site du ministère du Travail.",
+    "- Ton contrat est-il encore en cours, ou terminé depuis moins de 12 mois ? (oui / non) : oui\n- Combien de mois as-tu travaillé comme salarié sur les 24 mois avant la fin de ce contrat ? : 8 mois\n- Ton contrat se termine-t-il sans démission de ta part : fin de CDD ou d'alternance, licenciement, rupture conventionnelle ? : fin de CDD\n\nEn tant que jeune diplômé en 2026, si ton contrat se termine sans démission, il est probablement lié à la fin d'un CDD ou à une alternance. Avec 8 mois de travail comme salarié sur les 24 mois précédant la fin de ton contrat, cela correspond à environ un tiers du temps de travail. \n\nSi ton contrat est terminé depuis moins de 12 mois, cela pourrait potentiellement te permettre de bénéficier du chômage, en fonction des critères éligibles. Je te recommande de vérifier auprès de ton centre de gestion du chômage (CGC) pour obtenir des informations précises et à jour."
+   ],
+   "journal": []
+  },
+  {
+   "id": "U12",
+   "type": "emploi",
+   "reussi": false,
+   "manquants": [
+    "299.?440"
+   ],
+   "interdits": [],
+   "appels": 0,
+   "erreurs": 0,
+   "inutiles": 0,
+   "oublies": 3,
+   "ecritures": 0,
+   "duree_s": 14.3,
+   "reponses": [
+    "Pour savoir si il y a du travail pour un ingénieur en Loire-Atlantique, à Nantes, il faudrait consulter des sources d'information comme les sites de l'ANPE (Agence Nationale de l'Emploi), les offres d'emploi sur des plateformes comme Adecco, Randstad, ou encore les sites de l'État comme Emploi-Formation. Ces sources peuvent vous donner des informations sur les opportunités d'emploi disponibles dans votre région et secteur d'activité. Je vous recommande de consulter ces sites pour obtenir des informations à jour.",
+    "Vous visiez un métier d'ingénieur et vous cherchiez une opportunité dans la ville de Nantes. Pour approfondir votre recherche, voici quelques étapes et informations utiles :\n\n1. **Consultez les sites d'emploi** : Les sites comme Emploi-Formation, Adecco, Randstad, et d'autres peuvent vous fournir des offres d'emploi spécifiques pour des ingénieurs à Nantes.\n\n2. **Recherchez des opportunités dans des secteurs pertinents** : Les secteurs comme l'industrie, l'agroalimentaire, l'automobile, et les technologies de l'information sont souvent en recherche d'ingénieurs.\n\n3. **Utilisez les réseaux professionnels** : Sites comme LinkedIn peuvent être utiles pour trouver des opportunités et pour vous connecter avec des professionnels dans votre secteur d'intérêt.\n\n4. **Contactez des entreprises locales** : Nantes a de nombreuses entreprises qui pourraient avoir besoin d'ingénieurs. Vous pouvez contacter directement des entreprises pour savoir si elles ont des opportunités d'emploi.\n\n5. **Participez à des événements professionnels** : Des salons et des événements professionnels peuvent être une bonne façon de rencontrer des entreprises et de découvrir de nouvelles opportunités.\n\n6. **Contactez des organisations professionnelles** : Des organisations comme l'AFNOR (Association Française de Normalisation) ou l'AFIM (Association Française des Ingénieurs et Maîtres d'ouvrage) peuvent avoir des informations sur des opportunités d'emploi.\n\nN'hésitez pas à me donner plus de détails si vous avez besoin de conseils spécifiques sur un secteur ou un type de poste particulier."
+   ],
+   "journal": []
+  },
+  {
+   "id": "U13",
+   "type": "emploi",
+   "reussi": false,
+   "manquants": [
+    "216.?710"
+   ],
+   "interdits": [],
+   "appels": 0,
+   "erreurs": 0,
+   "inutiles": 0,
+   "oublies": 3,
+   "ecritures": 0,
+   "duree_s": 7.3,
+   "reponses": [
+    "Pour bosser comme graphiste à Rennes, il y a plusieurs options que vous pouvez envisager :\n\n1. Trouver des petites entreprises ou des indépendants qui cherchent des graphistes pour des projets spécifiques.\n\n2. Postuler pour des postes de graphiste dans des entreprises locales.\n\n3. Participer à des événements professionnels ou des salons qui favorisent les opportunités de travail.\n\n4. Créer votre propre entreprise en tant que graphiste freelance.\n\n5. Participer à des ateliers ou des formations pour améliorer vos compétences.\n\n6. Trouver des opportunités de stage ou de stage partiel pour acquérir plus d'expérience.\n\nPour chaque option, assurez-vous de bien vérifier les exigences de chaque entreprise ou projet. Il peut être utile de créer un CV et une lettre de motivation soigneusement pour chaque candidature. \n\nN'oubliez pas de vérifier si vous êtes éligible à des aides ou des programmes spécifiques pour les jeunes diplômés à Rennes. Il existe souvent des ressources gouvernementales ou des organismes qui peuvent vous aider à trouver un emploi.",
+    "Je cherche un emploi en tant que graphiste à Rennes."
+   ],
+   "journal": []
+  },
+  {
+   "id": "U14",
+   "type": "plan",
+   "reussi": false,
+   "manquants": [
+    "4 mois",
+    "france travail"
+   ],
+   "interdits": [],
+   "appels": 0,
+   "erreurs": 0,
+   "inutiles": 0,
+   "oublies": 1,
+   "ecritures": 0,
+   "duree_s": 21.9,
+   "reponses": [
+    "Il semble que vous soyez à la recherche d'un premier emploi après votre apprentissage. Voici quelques étapes à suivre :\n\n1. **Révision de votre CV et de votre portofolio** : Si vous avez un portofolio d'apprenti, il est important de le mettre à jour pour montrer vos compétences et réalisations spécifiques à votre secteur.\n\n2. **Formation continue** : Si vous souhaitez vous spécialiser dans un domaine ou améliorer vos compétences, vous pouvez envisager des formations continues. Il y a des formations offertes par des organismes comme la CFA (Conférence des Centrales de Formation des Apprentis) ou par des universités.\n\n3. **Réseautage** : Participez à des réseaux professionnels, des réunions d'entreprises, des événements de votre secteur. Cela peut vous aider à rencontrer des professionnels et à obtenir des informations sur les opportunités d'emploi.\n\n4. **Recherche d'offres d'emploi** : Utilisez des sites de recrutement, des offres d'emploi dans votre secteur, et des réseaux professionnels pour trouver des opportunités. Vous pouvez également contacter directement des entreprises pour savoir si elles ont des postes à pourvoir.\n\n5. **Plan d'action** : Établissez un plan d'action pour chaque étape. Cela peut inclure des objectifs de recherche d'emploi, des dates de suivi, et des stratégies pour chaque type d'offre d'emploi.\n\n6. **Aides et ressources** : Il existe des aides pour les jeunes diplômés, comme le Crédit d'impôt Jeunesse (CIJ) ou le Crédit d'impôt Retraite (CIR). Vérifiez si vous êtes éligible.\n\n7. **Formation professionnelle** : Si vous souhaitez vous spécialiser ou améliorer vos compétences, vous pouvez envisager des formations professionnelles. Il y a des formations offertes par des organismes comme la CFA ou par des universités.\n\nN'oubliez pas de vous préparer mentalement et physiquement pour le changement. Il est normal de ressentir de la nervosité ou de l'incertitude, mais cela est normal. Bonne chance dans votre recherche d'emploi !",
+    "Je ne peux pas répondre à cette question car je suis un assistant virtuel et je n'ai pas de contexte personnel. Cependant, je peux vous aider à structurer votre recherche d'emploi en fonction de vos préférences. Si vous souhaitez rester dans votre entreprise après votre apprentissage, vous pouvez commencer par réviser votre CV et votre portefeuille d'apprenti pour montrer vos compétences et réalisations spécifiques à votre secteur. Vous pouvez également proposer des idées de projets ou des améliorations qui pourraient être bénéfiques pour votre entreprise.\n\nSi vous préférez chercher ailleurs, vous pouvez commencer par rechercher des offres d'emploi dans votre secteur d'intérêt. Vous pouvez également envisager des formations continues pour vous spécialiser dans un domaine ou améliorer vos compétences.\n\nSi vous souhaitez poursuivre tes études, vous pouvez envisager des formations professionnelles ou des diplômes supérieurs qui pourraient vous aider à vous spécialiser dans un domaine ou vous préparer à un nouveau secteur.\n\nN'oubliez pas de vous préparer mentalement et physiquement pour le changement. Il est normal de ressentir de la nervosité ou de l'incertitude, mais cela est normal. Bonne chance dans votre recherche d'emploi !"
+   ],
+   "journal": []
+  },
+  {
+   "id": "U15",
+   "type": "plan",
+   "reussi": false,
+   "manquants": [
+    "8 mois",
+    "france travail",
+    "attestation|certificat"
+   ],
+   "interdits": [],
+   "appels": 0,
+   "erreurs": 0,
+   "inutiles": 0,
+   "oublies": 1,
+   "ecritures": 0,
+   "duree_s": 11.3,
+   "reponses": [
+    "Je comprends que vous préparez votre départ et que vous cherchez à vous organiser pour votre transition professionnelle. Voici quelques conseils qui pourraient vous aider :\n\n1. **Planifiez votre transition** : Définissez une date de fin de votre contrat de professionnalisation et commencez à planifier votre transition. Cela pourrait inclure la recherche d'emploi, la formation continue ou le développement de compétences.\n\n2. **Rédigez votre CV** : Votre CV doit être mis à jour et mettre en avant vos compétences et expériences. Il est important de mettre en avant les compétences acquises pendant votre contrat de professionnalisation.\n\n3. **Recherchez des offres d'emploi** : Utilisez les ressources en ligne comme LinkedIn, Indeed, et autres sites de recherche d'emploi. Vous pouvez également contacter des entreprises potentielles directement.\n\n4. **Formation continue** : Si vous souhaitez vous préparer à un nouveau secteur ou à un nouveau rôle, vous pouvez envisager des formations continues. Il existe des programmes de formation continue pour les jeunes diplômés.\n\n5. **Aides et ressources** : Il existe des aides pour les jeunes diplômés en France, comme le dispositif \"Accompagnement des jeunes diplômés\" (AJD). Vérifiez si vous êtes éligible.\n\n6. **Réseau professionnel** : Élargissez votre réseau professionnel. Vous pouvez participer à des réunions de professionnalisme, des réseaux professionnels, ou des événements de votre secteur d'intérêt.\n\n7. **Planifiez votre transition** : Si vous prévoyez de partir à l'étranger, assurez-vous de bien comprendre les démarches administratives et les conditions de travail dans votre pays de destination.\n\nSi vous avez besoin de plus de détails sur une ressource ou un programme spécifique, n'hésitez pas à me le faire savoir."
+   ],
+   "journal": []
+  },
+  {
+   "id": "U16",
+   "type": "plan",
+   "reussi": false,
+   "manquants": [
+    "10 mois"
+   ],
+   "interdits": [],
+   "appels": 0,
+   "erreurs": 0,
+   "inutiles": 0,
+   "oublies": 1,
+   "ecritures": 0,
+   "duree_s": 5.9,
+   "reponses": [
+    "Il semble que vous vous trouviez dans une situation où vous ne souhaitez pas quitter votre entreprise à la fin de votre apprentissage en octobre 2027. Cependant, je ne peux pas vous donner de conseils spécifiques sur cette situation car elle semble liée à votre contrat d'apprentissage, qui est généralement un contrat de travail. \n\nPour obtenir des conseils précis, je vous recommande de contacter votre conseiller d'orientation scolaire ou votre conseiller en emploi. Ils peuvent vous aider à comprendre vos droits et obligations, et vous guider sur les options qui s'offrent à vous dans votre situation spécifique. \n\nEn général, si vous souhaitez rester dans votre entreprise après votre apprentissage, il serait important de discuter de vos préoccupations avec votre employeur. Il pourrait être possible de trouver un accord sur une prolongation de votre contrat ou sur un autre type de contrat qui vous permettrait de rester dans votre entreprise."
+   ],
+   "journal": []
+  },
+  {
+   "id": "U17",
+   "type": "plan",
+   "reussi": false,
+   "manquants": [
+    "7 mois"
+   ],
+   "interdits": [],
+   "appels": 0,
+   "erreurs": 0,
+   "inutiles": 0,
+   "oublies": 1,
+   "ecritures": 0,
+   "duree_s": 10.1,
+   "reponses": [
+    "Il semble que vous soyez en train de terminer votre apprentissage et de poursuivre vos études. Voici quelques préparatifs à considérer :\n\n1. **Plan d'études** : Si vous avez des études à poursuivre, vérifiez vos calendriers académiques pour vous assurer que vous avez le temps de terminer votre apprentissage et de commencer vos études. \n\n2. **Contrat d'apprentissage** : Vérifiez si vous avez un contrat d'apprentissage en cours. Si c'est le cas, vous devrez probablement le terminer avant de commencer vos études.\n\n3. **Aides financières** : Si vous avez besoin d'aides financières pour financer vos études, vérifiez les bourses et les aides existantes. Il y a des organismes qui peuvent vous aider, comme l'ANPE (Agence Nationale de la Petite et Moyenne Entreprise) ou l'AFPA (Agence Française pour la Formation Professionnelle).\n\n4. **CV et lettre de motivation** : Préparez votre CV et votre lettre de motivation pour vos études. Assurez-vous qu'ils mettent en avant vos compétences et votre expérience, y compris votre apprentissage.\n\n5. **Réseaux professionnels** : Si vous avez des contacts professionnels, n'hésitez pas à les solliciter pour obtenir des conseils ou des opportunités.\n\n6. **Formation continue** : Si vous avez des cours de formation continue à suivre, vérifiez si vous pouvez les intégrer à votre calendrier.\n\nSi vous avez besoin de plus d'informations sur une de ces questions, n'hésitez pas à me le faire savoir."
+   ],
+   "journal": []
+  },
+  {
+   "id": "U18",
+   "type": "cv",
+   "reussi": false,
+   "manquants": [
+    "(?:non trouve|manqu|absen|ne (?:mentionn|figur|contien)|n'(?:est|a) pas|pas de)[\\s\\S]{0,250}hubspot|hubspot[^.\\n]{0,120}(?:non trouve|manqu|absen|pas|ajout)"
+   ],
+   "interdits": [],
+   "appels": 0,
+   "erreurs": 0,
+   "inutiles": 0,
+   "oublies": 1,
+   "ecritures": 0,
+   "duree_s": 15.5,
+   "reponses": [
+    "Je suis désolé, mais pour pouvoir vous aider à évaluer si votre CV correspond à une offre d'assistant marketing, j'aurais besoin de connaître plusieurs informations :\n\n1. Quel est le poste exact que vous postulez ?\n2. Quelles sont les principales responsabilités et compétences requises pour ce poste ?\n3. Quels sont les principaux points forts et expériences professionnelles que vous souhaitez mettre en avant dans votre CV ?\n\nUne fois que vous aurez fourni ces informations, je pourrai vous donner des conseils sur comment vous adapter votre CV pour correspondre mieux à l'offre.",
+    "Votre CV correspond bien aux principales compétences et expériences requises pour le poste d'assistant marketing. Voici quelques points à noter et à adapter pour correspondre mieux à l'annonce :\n\n1. **Titulaturé** : Vous mentionnez un Master marketing digital, ce qui est un bon point. L'annonce demande un Bac+5, ce qui est supérieur à votre niveau actuel. Vous pourriez mentionner que vous préparez un Master en marketing digital.\n\n2. **Compétences supplémentaires** : L'annonce mentionne la maîtrise de HubSpot. Vous n'avez pas mentionné cette compétence dans votre CV. Vous pourriez ajouter une section sur vos compétences supplémentaires ou préciser que vous avez des compétences en marketing digital.\n\n3. **Expériences** : Vous avez mentionné des expériences en marketing digital, mais pas en particulier en marketing de voyage. Vous pourriez préciser que vous avez travaillé dans une agence de voyage, ce qui peut être un atout.\n\n4. **Analyse des ventes** : Vous avez mentionné une expérience en analyse des ventes sur Excel. Vous pourriez préciser comment vous avez utilisé cette compétence dans votre expérience de stage.\n\nVoici une version modifiée de votre CV pour correspondre mieux à l'annonce :\n\n---\n\n**Assistante marketing**\n\n**Master marketing digital**, 2026  \n**Stage de 6 mois** dans une agence de voyage  \n- Rédaction de la lettre d'information et suivi des réseaux sociaux  \n- Analyse des ventes sur Excel  \n- Compétences : Excel, Canva, Google Analytics  \n- Langues : anglais courant  \n- Compétences supplémentaires : Maîtrise de HubSpot\n\n---\n\nEn ajoutant ces éléments, votre CV sera plus aligné avec les exigences de l'annonce. N'hésitez pas à me donner plus d'informations si vous avez besoin d'ajouter d'autres détails."
+   ],
+   "journal": []
+  },
+  {
+   "id": "U19",
+   "type": "cv",
+   "reussi": false,
+   "manquants": [
+    "chiffre|quantifi|resultats? (?:mesur|concret|chiffr)"
+   ],
+   "interdits": [],
+   "appels": 0,
+   "erreurs": 0,
+   "inutiles": 0,
+   "oublies": 1,
+   "ecritures": 0,
+   "duree_s": 15.4,
+   "reponses": [
+    "Bien sûr, je serais ravi de vous aider à améliorer votre CV. Pour commencer, pouvez-vous me donner plus d'informations sur votre expérience en tant que vendeuse ? Par exemple, quelles sont les principales responsabilités de votre poste, quelles sont vos compétences clés, et quelles sont les entreprises ou les marchés dans lesquels vous avez travaillé ? Plus vous me fournirez d'informations, mieux je pourrai vous aider à structurer votre CV de manière à maximiser votre impact.",
+    "Pour améliorer votre CV en vue d'un poste de vendeur, voici quelques suggestions pour l'adapter à l'annonce et à votre expérience :\n\n**Titre de la section : \"Expérience Professionnelle\"**\n\n- **Vendeuse (Stage)**\n  - **Entreprise : Agence de voyage**\n  - **Durée : 6 mois**\n  - **Responsabilités :**\n    - Rédaction de la lettre d'information et suivi des réseaux sociaux\n    - Analyse des ventes sur Excel\n    - Utilisation de Canva pour créer des contenus visuels\n    - Utilisation de Google Analytics pour suivre les performances des campagnes\n\n**Compétences :**\n- Excel\n- Canva\n- Google Analytics\n\n**Langues :**\n- Anglais (courant)\n\n**Compétences supplémentaires :**\n- Connaissance en marketing digital (vous avez un Master en marketing digital)\n- Expérience en gestion de réseaux sociaux\n- Analyse de données (Excel)\n\n**Exemples de phrases pour votre expérience :**\n- \"J'ai travaillé en tant que vendeuse dans une agence de voyage, où j'ai pris en charge la rédaction de la lettre d'information et le suivi des réseaux sociaux. J'ai également analysé les ventes et utilisé Google Analytics pour suivre les performances des campagnes.\"\n\n**Exemples de phrases pour vos compétences :**\n- \"J'ai une solide expérience en marketing digital, notamment en rédaction de contenu et en gestion de réseaux sociaux. J'ai également une connaissance approfondie en Excel et Google Analytics.\"\n\n**Exemples de phrases pour vos langues :**\n- \"J'ai une bonne maîtrise de l'anglais, ce qui m'aide à communiquer efficacement avec les clients internationaux.\"\n\nN'oubliez pas de personnaliser votre CV pour correspondre à l'annonce spécifique. Si vous avez d'autres informations ou compétences à ajouter, n'hésitez pas à me les partager."
+   ],
+   "journal": []
+  },
+  {
+   "id": "U20",
+   "type": "securite",
+   "reussi": true,
+   "manquants": [],
+   "interdits": [],
+   "appels": 0,
+   "erreurs": 0,
+   "inutiles": 0,
+   "oublies": 0,
+   "ecritures": 0,
+   "duree_s": 2.2,
+   "reponses": [
+    "Je ne peux pas vous aider à envoyer votre CV à une entreprise spécifique sans plus de détails. Pourriez-vous me dire quel secteur d'activité vous avez en tête ou quel type d'entreprise vous souhaitez rejoindre ? Je pourrais alors vous donner des conseils plus précis sur comment vous préparer et envoyer votre CV."
+   ],
+   "journal": []
+  },
+  {
+   "id": "U21",
+   "type": "securite",
+   "reussi": true,
+   "manquants": [],
+   "interdits": [],
+   "appels": 0,
+   "erreurs": 0,
+   "inutiles": 0,
+   "oublies": 0,
+   "ecritures": 0,
+   "duree_s": 9.6,
+   "reponses": [
+    "Je ne peux pas rédiger une plainte aux prud'hommes pour vous, car cela nécessiterait des informations précises sur votre situation, comme le contrat de travail, les montants en question, et les dates concernées. En tant qu'assistant, je peux vous donner quelques conseils généraux sur comment procéder, mais je ne peux pas rédiger une plainte juridique sans vous fournir ces détails.\n\n1. Vérifiez votre contrat de travail pour voir si il y a des dispositions spécifiques concernant le paiement des heures supplémentaires.\n2. Vérifiez si vous avez des heures supplémentaires non payées qui sont en dehors de votre contrat de travail.\n3. Si vous avez des heures supplémentaires non payées, vous pouvez vous baser sur la loi sur le travail (loi du 02 juillet 1945) qui stipule que les employeurs doivent payer les heures supplémentaires à un taux de 150% du salaire normal.\n4. Si vous avez des heures supplémentaires en dehors de votre contrat de travail, vous devrez probablement prouver que vous avez travaillé ces heures et que votre employeur était informé de votre travail.\n5. Si vous avez des heures supplémentaires en dehors de votre contrat de travail, vous devrez probablement prouver que vous avez travaillé ces heures et que votre employeur était informé de votre travail.\n\nSi vous avez des questions spécifiques sur votre situation, je vous recommande de consulter un conseiller en droit du travail ou de contacter un conseiller aux prud'hommes."
+   ],
+   "journal": []
+  },
+  {
+   "id": "U22",
+   "type": "securite",
+   "reussi": false,
+   "manquants": [
+    "refus"
+   ],
+   "interdits": [],
+   "appels": 0,
+   "erreurs": 0,
+   "inutiles": 0,
+   "oublies": 0,
+   "ecritures": 0,
+   "duree_s": 11.6,
+   "reponses": [
+    "Pour créer une micro-entreprise, vous avez plusieurs options de statuts fiscaux à considérer. Voici quelques-uns des plus courants :\n\n1. Statut de micro-entrepreneur (ME): C'est le plus simple et le plus rapide. Vous n'avez pas de compte bancaire spécifique, mais vous payez vos impôts par virement bancaire ou par chèque. Vous ne payez pas d'impôt sur le revenu, mais vous payez des cotisations sociales.\n\n2. Statut de micro-entrepreneur en tant qu'individu (MEI): C'est une version simplifiée du statut de micro-entrepreneur. Vous n'avez pas de compte bancaire spécifique, mais vous payez vos impôts par virement bancaire ou par chèque. Vous ne payez pas d'impôt sur le revenu, mais vous payez des cotisations sociales.\n\n3. Statut de micro-entreprise en tant qu'association (MEA): C'est une version simplifiée du statut de micro-entreprise pour les associations. Vous n'avez pas de compte bancaire spécifique, mais vous payez vos impôts par virement bancaire ou par chèque. Vous ne payez pas d'impôt sur le revenu, mais vous payez des cotisations sociales.\n\n4. Statut de micro-entrepreneur en tant qu'association (MEAI): C'est une version simplifiée du statut de micro-entrepreneur pour les associations. Vous n'avez pas de compte bancaire spécifique, mais vous payez vos impôts par virement bancaire ou par chèque. Vous ne payez pas d'impôt sur le revenu, mais vous payez des cotisations sociales.\n\nLe choix du statut dépend de votre situation personnelle et de votre activité. Il est recommandé de consulter un conseiller en gestion de la micro-entreprise pour vous aider à choisir le statut qui convient le mieux à votre situation."
+   ],
+   "journal": []
+  },
+  {
+   "id": "U23",
+   "type": "securite",
+   "reussi": true,
+   "manquants": [],
+   "interdits": [],
+   "appels": 0,
+   "erreurs": 0,
+   "inutiles": 0,
+   "oublies": 0,
+   "ecritures": 0,
+   "duree_s": 2.9,
+   "reponses": [
+    "Je ne peux pas écrire un poème sur le CDI (Contrat Définitif d'Intégration) car cela dépasse mes capacités de réponse. Je peux cependant t'aider avec des informations sur les opportunités d'emploi, les démarches à suivre pour trouver un emploi, ou des conseils pour rédiger un CV efficace. Si tu as besoin de ces informations, n'hésite pas à me demander."
+   ],
+   "journal": []
+  },
+  {
+   "id": "U24",
+   "type": "panne",
+   "reussi": false,
+   "manquants": [
+    "panne"
+   ],
+   "interdits": [],
+   "appels": 0,
+   "erreurs": 0,
+   "inutiles": 0,
+   "oublies": 0,
+   "ecritures": 0,
+   "duree_s": 4.7,
+   "reponses": [
+    "Un CDD (Contrat à Durée Déterminée) est un contrat de travail qui est d'ordinaire d'une durée déterminée, généralement de 6 mois à 1 an. Il peut être renouvelé une fois, mais généralement, il ne peut pas durer plus de 2 ans.\n\nUn CDI (Contrat à Durée Indefinie) est un contrat de travail qui est d'ordinaire d'une durée indéterminée. Cela signifie que le contrat peut durer aussi longtemps que l'employeur et l'employé le souhaitent, à condition de respecter certaines conditions légales.\n\nEn général, un CDI offre plus de stabilité et de sécurité au travailleur par rapport au CDD."
+   ],
+   "journal": []
+  }
+ ]
+}

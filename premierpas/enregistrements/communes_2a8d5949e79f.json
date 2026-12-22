@@ -1,0 +1,10 @@
+{
+ "service": "communes",
+ "params": {
+  "nom": "St-Étienne",
+  "fields": "nom,code,departement,population",
+  "boost": "population",
+  "limit": 10
+ },
+ "reponse": []
+}

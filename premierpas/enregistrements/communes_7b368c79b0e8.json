@@ -1,0 +1,81 @@
+{
+ "service": "communes",
+ "params": {
+  "nom": "Lyon",
+  "fields": "nom,code,departement,population",
+  "boost": "population",
+  "limit": 10
+ },
+ "reponse": [
+  {
+   "nom": "Lyon",
+   "code": "69123",
+   "population": 519127,
+   "_score": 3.3309776503428137,
+   "departement": {
+    "code": "69",
+    "nom": "Rhône"
+   }
+  },
+  {
+   "nom": "Cognat-Lyonne",
+   "code": "03080",
+   "population": 706,
+   "_score": 0.4452426608471379,
+   "departement": {
+    "code": "03",
+    "nom": "Allier"
+   }
+  },
+  {
+   "nom": "Lyons-la-Forêt",
+   "code": "27377",
+   "population": 756,
+   "_score": 0.43860828416329795,
+   "departement": {
+    "code": "27",
+    "nom": "Eure"
+   }
+  },
+  {
+   "nom": "Beauvoir-en-Lyons",
+   "code": "76067",
+   "population": 663,
+   "_score": 0.4121779779761865,
+   "departement": {
+    "code": "76",
+    "nom": "Seine-Maritime"
+   }
+  },
+  {
+   "nom": "Sainte-Foy-lès-Lyon",
+   "code": "69202",
+   "population": 21692,
+   "_score": 0.409021828687698,
+   "departement": {
+    "code": "69",
+    "nom": "Rhône"
+   }
+  },
+  {
+   "nom": "Beauficel-en-Lyons",
+   "code": "27048",
+   "population": 218,
+   "_score": 0.3826144583895689,
+   "departement": {
+    "code": "27",
+    "nom": "Eure"
+   }
+  },
+  {
+   "nom": "Chazelles-sur-Lyon",
+   "code": "42059",
+   "population": 5543,
+   "_score": 0.37373258665711745,
+   "departement": {
+    "code": "42",
+    "nom": "Loire"
+   }
+  }
+ ]
+}

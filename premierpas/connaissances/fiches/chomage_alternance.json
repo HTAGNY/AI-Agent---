@@ -1,0 +1,19 @@
+{
+  "id": "chomage_alternance",
+  "titre": "Chômage après une alternance",
+  "organisation": "Unédic",
+  "url": "https://www.unedic.org/l-assurance-chomage-et-vous/demandeur-d-emploi-ou-salarie/mes-droits-en-fonction-de-mon-statut-professionnel/je-termine-un-apprentissage-ou-un-contrat-de-professionnalisation-aurai-je-droit-aux-allocations-chomage",
+  "page_mise_a_jour": "2025-04-01",
+  "consulte_le": "2026-12-22",
+  "origine": "premierpas",
+  "sections": [
+    {
+      "titre": "Apprentis et contrats de professionnalisation",
+      "texte": "Un apprenti ou une personne en contrat de professionnalisation est un salarié, contrairement à un stagiaire. La fin de son contrat peut donc ouvrir droit aux allocations chômage, s'il remplit les autres conditions, dont la durée de travail."
+    },
+    {
+      "titre": "Début du versement",
+      "texte": "Le versement des allocations chômage commence après l'inscription à France Travail et un délai d'attente de 7 jours. Ce délai s'allonge si des indemnités de congés payés ont été versées à la fin du contrat."
+    }
+  ]
+}

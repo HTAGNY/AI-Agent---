@@ -1,1 +1,11 @@
-.venv/\n__pycache__/\n.pytest_cache/\n*.py[cod]\n.env\n*.sqlite3\n*.jsonl\nevaluation/results/*\n!evaluation/results/.gitkeep\n
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+*.sqlite3
+*.jsonl
+evaluation/results/*
+!evaluation/results/.gitkeep
+premierpas/connaissances/index.json
+exports/

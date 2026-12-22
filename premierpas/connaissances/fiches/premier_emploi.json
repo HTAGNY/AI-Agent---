@@ -1,0 +1,23 @@
+{
+  "id": "premier_emploi",
+  "titre": "Trouver son premier emploi",
+  "organisation": "France Travail",
+  "url": "https://www.francetravail.fr/candidat/vos-recherches/bien-vous-organiser/6-conseils-pour-trouver-votre-pr.html",
+  "page_mise_a_jour": null,
+  "consulte_le": "2026-12-20",
+  "origine": "nextstep",
+  "sections": [
+    {
+      "titre": "Préparer sa recherche",
+      "texte": "Pour un premier emploi, France Travail conseille de clarifier le métier, le secteur et le type de contrat visés, puis de se renseigner sur les entreprises et les compétences demandées dans les offres."
+    },
+    {
+      "titre": "CV et lettre",
+      "texte": "Le CV s'adapte à chaque poste avec les mots-clés de l'offre. Les stages, jobs étudiants et projets d'études peuvent y être mis en valeur. La lettre de motivation doit être personnalisée."
+    },
+    {
+      "titre": "Où chercher",
+      "texte": "Il est utile de combiner les offres publiées, les candidatures spontanées, les salons et forums de recrutement et le réseau professionnel."
+    }
+  ]
+}

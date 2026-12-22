@@ -1,0 +1,111 @@
+{
+ "service": "communes",
+ "params": {
+  "nom": "Saint-Étienne",
+  "fields": "nom,code,departement,population",
+  "boost": "population",
+  "limit": 10
+ },
+ "reponse": [
+  {
+   "nom": "Saint-Étienne",
+   "code": "42218",
+   "population": 173136,
+   "_score": 0.836911643571915,
+   "departement": {
+    "code": "42",
+    "nom": "Loire"
+   }
+  },
+  {
+   "nom": "Saint-Étienne-du-Rouvray",
+   "code": "76575",
+   "population": 29518,
+   "_score": 0.23080572067685434,
+   "departement": {
+    "code": "76",
+    "nom": "Seine-Maritime"
+   }
+  },
+  {
+   "nom": "Saint-Étienne-du-Bois",
+   "code": "01350",
+   "population": 2584,
+   "_score": 0.2170538293765241,
+   "departement": {
+    "code": "01",
+    "nom": "Ain"
+   }
+  },
+  {
+   "nom": "Saint-Étienne-du-Bois",
+   "code": "85210",
+   "population": 2311,
+   "_score": 0.21647619840658927,
+   "departement": {
+    "code": "85",
+    "nom": "Vendée"
+   }
+  },
+  {
+   "nom": "Saint-Étienne-l'Allier",
+   "code": "27538",
+   "population": 516,
+   "_score": 0.21555696983067557,
+   "departement": {
+    "code": "27",
+    "nom": "Eure"
+   }
+  },
+  {
+   "nom": "Saint-Étienne-au-Mont",
+   "code": "62746",
+   "population": 5029,
+   "_score": 0.2023574104678347,
+   "departement": {
+    "code": "62",
+    "nom": "Pas-de-Calais"
+   }
+  },
+  {
+   "nom": "Saint-Étienne-en-Bresse",
+   "code": "71410",
+   "population": 825,
+   "_score": 0.19811676757755392,
+   "departement": {
+    "code": "71",
+    "nom": "Saône-et-Loire"
+   }
+  },
+  {
+   "nom": "Saint-Étienne-de-Serre",
+   "code": "07233",
+   "population": 230,
+   "_score": 0.19643733274918057,
+   "departement": {
+    "code": "07",
+    "nom": "Ardèche"
+   }
+  },
+  {
+   "nom": "Saint-Étienne-de-Saint-Geoirs",
+   "code": "38384",
+   "population": 3425,
+   "_score": 0.19614793958805687,
+   "departement": {
+    "code": "38",
+    "nom": "Isère"
+   }
+  },
+  {
+   "nom": "Saint-Étienne-de-Boulogne",
+   "code": "07230",
+   "population": 399,
+   "_score": 0.1924087393087958,
+   "departement": {
+    "code": "07",
+    "nom": "Ardèche"
+   }
+  }
+ ]
+}

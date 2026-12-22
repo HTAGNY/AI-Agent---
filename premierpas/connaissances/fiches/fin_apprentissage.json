@@ -1,0 +1,23 @@
+{
+  "id": "fin_apprentissage",
+  "titre": "Fin du contrat d'apprentissage",
+  "organisation": "Service-Public.fr (DILA)",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2918",
+  "page_mise_a_jour": "2026-12-01",
+  "consulte_le": "2026-12-22",
+  "origine": "premierpas",
+  "sections": [
+    {
+      "titre": "Documents à recevoir si tu quittes l'entreprise",
+      "texte": "À la fin d'un contrat d'apprentissage qui ne se poursuit pas, l'employeur doit remettre à l'apprenti un certificat de travail, une attestation France Travail et un solde de tout compte. Il remet aussi, si l'entreprise a ces dispositifs, un récapitulatif de l'épargne salariale (participation, intéressement, plan d'épargne)."
+    },
+    {
+      "titre": "Rester dans l'entreprise après l'apprentissage",
+      "texte": "Si l'apprenti est embauché par la même entreprise en CDI, en CDD ou en intérim à la fin de son apprentissage, aucune période d'essai ne peut être imposée, sauf si la convention collective prévoit le contraire. La durée de l'apprentissage compte pour calculer la rémunération et pour les droits liés à l'ancienneté."
+    },
+    {
+      "titre": "Échec à l'examen",
+      "texte": "En cas d'échec au diplôme, le contrat d'apprentissage peut être prolongé d'un an au maximum, si l'apprenti, l'employeur et le CFA sont d'accord. Le salaire minimum reste celui de la dernière année avant la prolongation."
+    }
+  ]
+}
