@@ -17,4 +17,6 @@ data/user_preferences.sqlite3
 sessions/*.json
 sessions/*.jsonl
 traces/*.jsonl
-\ndata/nextstep_memory.sqlite3\n*.sqlite3-wal\n*.sqlite3-shm
+data/nextstep_memory.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm

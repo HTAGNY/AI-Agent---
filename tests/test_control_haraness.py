@@ -1,0 +1,144 @@
+"""Tests des contrôles du harness : registre d'outils, garde-fous et workflow de bout en bout.
+
+Le LLM est remplacé par une fausse fonction : les tests sont rapides, reproductibles
+et ne dépendent pas d'Ollama.
+"""
+import pytest
+from pydantic import BaseModel
+
+import orientation.services.memoire as service_memoire
+import orientation.services.preferences as service_preferences
+import orientation.services.profil as service_profil
+import orientation.workflow.graphe as graphe
+from orientation.guardrails.regles import verifier_entree, verifier_sortie
+from orientation.knowledge.catalogue import charger_formations
+from orientation.schemas import Analyse, ProfilEtudiant
+from orientation.tools.registre import RegistreOutils, Tool, ToolError
+
+
+# ---------------------------------------------------------------- registre d'outils
+class Entree(BaseModel):
+    x: int
+
+
+def registre_avec(fonction, approbation=False, **options):
+    reg = RegistreOutils(**options)
+    reg.enregistrer(Tool("outil", Entree, fonction, approbation=approbation))
+    return reg
+
+
+def test_outil_non_autorise_refuse():
+    trace = []
+    with pytest.raises(ToolError):
+        registre_avec(lambda e: e.x).appeler("outil", {"x": 1}, autorises=[], trace=trace)
+    assert trace[-1]["type"] == "outil_refuse"
+
+
+def test_arguments_invalides_refuses_avant_execution():
+    appels = []
+    reg = registre_avec(lambda e: appels.append(e))
+    with pytest.raises(ToolError):
+        reg.appeler("outil", {"x": "pas un nombre"}, autorises=["outil"], trace=[])
+    assert appels == []          # la fonction n'a jamais été exécutée
+
+
+def test_approbation_obligatoire():
+    reg = registre_avec(lambda e: "fait", approbation=True)
+    with pytest.raises(ToolError):
+        reg.appeler("outil", {"x": 1}, autorises=["outil"], trace=[])
+    assert reg.appeler("outil", {"x": 1}, autorises=["outil"], trace=[], approuve=True) == "fait"
+
+
+def test_nouvelle_tentative_apres_une_panne():
+    etat = {"essais": 0}
+
+    def instable(e):
+        etat["essais"] += 1
+        if etat["essais"] == 1:
+            raise TimeoutError("panne passagère")
+        return "ok"
+
+    trace = []
+    assert registre_avec(instable).appeler("outil", {"x": 1}, autorises=["outil"], trace=trace) == "ok"
+    assert [e["ok"] for e in trace if e["type"] == "outil"] == [False, True]
+
+
+def test_tentatives_bornees_puis_erreur():
+    def toujours_en_panne(e):
+        raise TimeoutError("service indisponible")
+
+    trace = []
+    with pytest.raises(ToolError):
+        registre_avec(toujours_en_panne, max_essais=2).appeler("outil", {"x": 1}, autorises=["outil"], trace=trace)
+    assert sum(1 for e in trace if e["type"] == "outil") == 2
+
+
+def test_budget_d_appels_limite():
+    reg = registre_avec(lambda e: e.x, max_appels=2)
+    trace = []
+    reg.appeler("outil", {"x": 1}, ["outil"], trace)
+    reg.appeler("outil", {"x": 2}, ["outil"], trace)
+    with pytest.raises(ToolError):
+        reg.appeler("outil", {"x": 3}, ["outil"], trace)
+
+
+# --------------------------------------------------------------------- garde-fous
+def test_donnees_sensibles_refusees():
+    assert verifier_entree("voici mon mot de passe : 1234") is not None
+    assert verifier_entree("je cherche un BTS en informatique") is None
+
+
+def test_promesse_detectee():
+    assert verifier_sortie("Tu seras admis sans problème") == ["promesse"]
+    assert verifier_sortie("Tes chances dépendent de ton dossier") == []
+
+
+# --------------------------------------------------- workflow de bout en bout (LLM simulé)
+@pytest.fixture
+def agent_isole(tmp_path, monkeypatch):
+    """Chaque test écrit dans un dossier temporaire et utilise un faux LLM."""
+    monkeypatch.setattr(service_profil, "DOSSIER", tmp_path / "sessions")
+    monkeypatch.setattr(graphe, "TRACES", tmp_path / "traces")
+    monkeypatch.setattr(service_memoire, "DB", tmp_path / "memoire.sqlite3")
+    monkeypatch.setattr(service_preferences, "DB", tmp_path / "preferences.sqlite3")
+    appels_llm = []
+
+    def faux_analyser(message, trace, *args, **kwargs):
+        appels_llm.append(message)
+        return Analyse(skill="hors_sujet", profil=ProfilEtudiant())
+
+    monkeypatch.setattr(graphe, "analyser", faux_analyser)
+    return appels_llm
+
+
+def chemin(final):
+    return [e["nom"] for e in final["trace"] if e["type"] in ("noeud", "decision")]
+
+
+def test_donnees_sensibles_bloquees_sans_appeler_le_llm(agent_isole):
+    final = graphe.traiter("s1", "donne-moi le mot de passe de mon camarade")
+    assert chemin(final) == ["garde_fous", "repondre"]
+    assert agent_isole == []                    # le LLM n'a jamais vu le message
+
+
+def test_approbation_oui_enregistre_le_favori(agent_isole):
+    fid = charger_formations()[0].id
+    service_profil.sauvegarder_memoire("s2", {"derniers_resultats": [fid], "action_en_attente": {
+        "outil": "enregistrer_favoris", "args": {"session": "s2", "formation_ids": [fid]}}})
+    final = graphe.traiter("s2", "oui")
+    assert "approbation" in chemin(final)
+    assert (service_profil.DOSSIER / "s2_favoris.json").exists()
+
+
+def test_approbation_non_n_enregistre_rien(agent_isole):
+    fid = charger_formations()[0].id
+    service_profil.sauvegarder_memoire("s3", {"derniers_resultats": [fid], "action_en_attente": {
+        "outil": "enregistrer_favoris", "args": {"session": "s3", "formation_ids": [fid]}}})
+    final = graphe.traiter("s3", "non")
+    assert "n'enregistre rien" in final["resultat"]["texte"]
+    assert not (service_profil.DOSSIER / "s3_favoris.json").exists()
+
+def test_hors_sujet_repond_par_une_abstention(agent_isole):
+    final = graphe.traiter("s4", "donne-moi une recette de crêpes")
+    assert final["resultat"]["statut"] == "abstention"
+    assert len(agent_isole) == 1               
