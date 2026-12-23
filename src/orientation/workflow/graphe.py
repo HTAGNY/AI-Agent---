@@ -1,19 +1,25 @@
 """Le harness : workflow explicite LangGraph.
 
-garde_fous -> analyser -> verifier -> executer -> repondre
-     |            |           |
-     +------------+-----------+---> repondre   (refus, hors sujet, clarification)
+garde_fous -> approbation -> analyser -> verifier -> executer -> repondre
+     |              |            |           |
+     +--------------+------------+-----------+---> repondre   (refus, accord, hors sujet, clarification)
+
+Dans `analyser`, le LLM propose un skill et un profil ; le CODE corrige ensuite ce qui est écrit
+en toutes lettres dans le message (domaine, niveau, demande d'enregistrement). Chaque correction
+est tracée, pour pouvoir compter combien de fois le code a rattrapé le modèle.
 """
 import json
+import re
 import time
 from pathlib import Path
-from typing import Optional, TypedDict
-import re
+from typing import Optional, TypedDict, get_args
+
 from langgraph.graph import END, StateGraph
 
 from orientation.guardrails.regles import verifier_entree, verifier_sortie
+from orientation.knowledge.catalogue import normaliser
 from orientation.llm.client import analyser
-from orientation.schemas import Analyse, ProfilEtudiant, ResultatSkill
+from orientation.schemas import Analyse, Domaine, ProfilEtudiant, ResultatSkill
 from orientation.services import profil as service_profil
 from orientation.services.conversation import completer_reponse_courte
 from orientation.services import memoire as service_memoire
@@ -75,6 +81,35 @@ def noeud_approbation(etat: Etat) -> dict:
 
 
 
+# ------------------------------------------------------------------------------------------
+# Filets de sécurité : ce qui est écrit en toutes lettres dans le message fait foi
+# ------------------------------------------------------------------------------------------
+def domaines_cites(message: str) -> list[str]:
+    """Domaines écrits en toutes lettres dans le message (si le LLM les oublie)."""
+    m = normaliser(message)
+    trouves = [d for d in get_args(Domaine) if re.search(rf"\b{d}\b", m)]
+    # « j'ai droit à une aide » ne parle pas du domaine juridique
+    if "droit" in trouves and re.search(
+            r"\b(ai|as|a|avoir|ont)\s+droit\b|\bdroit\s+(a|aux)\s+(une?|des|la|le|l|ce|cette|ces|aucune?)\b", m):
+        trouves.remove("droit")
+    return trouves
+
+
+def niveau_cite(message: str) -> str | None:
+    """Niveau d'études écrit en toutes lettres (le texte fait foi face à l'interprétation du LLM)."""
+    m = normaliser(message)
+    if re.search(r"\bterminale\b", m):
+        if re.search(r"\b(bac pro|professionnelle)\b", m):
+            return "terminale_pro"
+        if re.search(r"\b(stmg|sti2d|st2s|stl|std2a|techno|technologique)\b", m):
+            return "terminale_techno"
+        return "terminale_generale"   # cas le plus fréquent si rien n'est précisé
+    return None
+
+
+DEMANDE_ENREGISTREMENT = r"\b(enregistre|sauvegarde|garde|ajoute)\w*\b.*\b(formation|suivi|favori)"
+
+
 def noeud_analyser(etat: Etat) -> dict:
     etat["trace"].append({"type": "noeud", "nom": "analyser"})
     attente = etat.get("attente")
@@ -94,12 +129,32 @@ def noeud_analyser(etat: Etat) -> dict:
         )).model_dump(), "suite": "repondre"}
     profil = ProfilEtudiant(**etat["profil"]).fusionner(analyse.profil)
     profil = completer_reponse_courte(etat["message"], attente, profil)
-    if attente:
-        # Une réponse à une clarification appartient au Skill en attente, même si le LLM
-        # classe un mot isolé comme hors sujet. Le choix est déterministe et tracé.
+
+    # Filet 1 : un domaine écrit en toutes lettres est ajouté au profil
+    if cites := domaines_cites(etat["message"]):
+        profil = profil.fusionner(ProfilEtudiant(centres_interet=cites))
+        etat["trace"].append({"type": "decision", "nom": "domaine_detecte", "domaines": cites})
+
+    # Filet 2 : un niveau écrit en toutes lettres remplace celui deviné par le LLM
+    if (niveau := niveau_cite(etat["message"])) and profil.niveau != niveau:
+        etat["trace"].append({"type": "decision", "nom": "niveau_corrige",
+                              "niveau_llm": profil.niveau, "niveau_texte": niveau})
+        profil = profil.model_copy(update={"niveau": niveau})
+
+    # Filet 3 : après une question, une réponse COURTE (« terminale », « le sport ») lui appartient.
+    # Une vraie nouvelle demande garde le skill choisi par le LLM.
+    reponse_courte = len(etat["message"].split()) <= 6
+    if attente and (reponse_courte or analyse.skill in ("hors_sujet", "discussion")):
         etat["trace"].append({"type": "decision", "nom": "reponse_a_la_question",
-                              "skill": attente["skill"], "domaine": profil.centres_interet})
+                              "skill": attente["skill"], "skill_llm": analyse.skill})
         analyse.skill = attente["skill"]
+
+    # Filet 4 (placé APRÈS le 3 : il a le dernier mot) : une demande d'enregistrement va au suivi
+    if re.search(DEMANDE_ENREGISTREMENT, normaliser(etat["message"])):
+        if analyse.skill != "suivi":
+            etat["trace"].append({"type": "decision", "nom": "routage_suivi_force", "skill_llm": analyse.skill})
+        analyse.skill = "suivi"
+
     if analyse.skill == "hors_sujet":
         return {"profil": profil.model_dump(), "skill": None, "suite": "repondre",
                 "resultat": ResultatSkill(statut="abstention", texte=(

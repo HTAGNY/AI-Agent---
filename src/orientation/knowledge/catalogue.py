@@ -4,6 +4,9 @@ import unicodedata
 from pathlib import Path
 from collections import Counter
 
+from functools import lru_cache
+
+
 from orientation.schemas import Formation, Metier, Passage
 
 DATA = Path(__file__).resolve().parents[3] / "data" / "processed"
@@ -90,3 +93,16 @@ def rechercher_passages(question: str, limite: int, seuil: float=0.16, domaine: 
     ranked.sort(key=lambda x:x[0],reverse=True)
     return [Passage(**{k:v for k,v in p.items() if k in Passage.model_fields},score=round(sc,3))
             for sc,p in ranked[:limite]]
+
+@lru_cache(maxsize=1)
+def vocabulaire_du_corpus() -> frozenset:
+    """Tous les mots présents dans les fiches (calculé une seule fois, puis gardé en mémoire)."""
+    vocab = set()
+    for p in charger_passages_aides():
+        vocab |= mots(p["titre"] + " " + p["texte"])
+    return frozenset(vocab)
+
+
+def mots_inconnus(question: str) -> set[str]:
+    """Mots de la question qui n'apparaissent dans AUCUNE fiche."""
+    return mots(question) - vocabulaire_du_corpus()

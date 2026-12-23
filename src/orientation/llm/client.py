@@ -7,7 +7,7 @@ import json
 
 import os
 
-MODELE = os.getenv("OLLAMA_MODEL", "qwen2.5:3b")
+MODELE = os.getenv("OLLAMA_MODEL", "gemma3:4b")
 
 CONSIGNE_ANALYSE = """Tu analyses le message d'un lycéen ou étudiant pour NEXT STEP.
 Choisis un seul skill :
