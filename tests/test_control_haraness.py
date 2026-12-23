@@ -141,4 +141,16 @@ def test_approbation_non_n_enregistre_rien(agent_isole):
 def test_hors_sujet_repond_par_une_abstention(agent_isole):
     final = graphe.traiter("s4", "donne-moi une recette de crêpes")
     assert final["resultat"]["statut"] == "abstention"
-    assert len(agent_isole) == 1               
+    assert len(agent_isole) == 1  
+
+# -------------------------------------------------------  réponses non sourcées
+def test_reponse_non_sourcee_sans_chiffre_acceptee():
+    from orientation.guardrails.regles import verifier_reponse_non_sourcee
+    assert verifier_reponse_non_sourcee("Le BUT dure plus longtemps que le BTS et inclut des projets.") == []
+
+
+def test_reponse_non_sourcee_avec_chiffres_bloquee():
+    from orientation.guardrails.regles import verifier_reponse_non_sourcee
+    assert "chiffre_precis_non_source" in verifier_reponse_non_sourcee("Un junior gagne 2 500 € par mois.")
+    assert "chiffre_precis_non_source" in verifier_reponse_non_sourcee("Le taux d'admission est de 35 %.")
+    assert "chiffre_precis_non_source" in verifier_reponse_non_sourcee("Les inscriptions ouvrent en 2027.")             
