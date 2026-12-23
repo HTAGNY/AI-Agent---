@@ -154,3 +154,15 @@ def test_reponse_non_sourcee_avec_chiffres_bloquee():
     assert "chiffre_precis_non_source" in verifier_reponse_non_sourcee("Un junior gagne 2 500 € par mois.")
     assert "chiffre_precis_non_source" in verifier_reponse_non_sourcee("Le taux d'admission est de 35 %.")
     assert "chiffre_precis_non_source" in verifier_reponse_non_sourcee("Les inscriptions ouvrent en 2027.")             
+
+# ------------------------------------------------------- fiches obsolètes
+def test_fiche_ancienne_detectee():
+    from datetime import date
+    from orientation.schemas import Passage
+    from orientation.skills.aides import fiches_anciennes
+
+    def fiche(titre, verifie_le):
+        return Passage(titre=titre, organisme="x", url="https://x", verifie_le=verifie_le, texte="t", score=1.0)
+
+    passages = [fiche("Récente", "2026-12-01"), fiche("Ancienne", "2024-09-01"), fiche("Sans date", "")]
+    assert fiches_anciennes(passages, aujourd_hui=date(2026, 12, 23)) == ["Ancienne", "Sans date"]
