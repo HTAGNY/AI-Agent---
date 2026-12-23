@@ -109,6 +109,22 @@ def niveau_cite(message: str) -> str | None:
 
 DEMANDE_ENREGISTREMENT = r"\b(enregistre|sauvegarde|garde|ajoute)\w*\b.*\b(formation|suivi|favori)"
 
+# IA08 : une question peut contenir plusieurs demandes (« je veux faire du droit ET savoir quelles aides
+# existent »). Le skill choisi traite la principale ; on repère les autres pour les proposer ensuite.
+THEMES = {
+    "formations": ("les formations", r"\b(formations?|licence|bts|but|master|ecoles?|prepa|cpge|cursus|etudes de)\b"
+                                     r"|\bfaire (du|de la|de l|des) (droit|informatique|medecine|sante|commerce|gestion|finance|"
+                                     r"psychologie|communication|sciences|sport|ingenierie|rh)\b"),
+    "metiers": ("les métiers et débouchés", r"\b(metiers?|debouches?|salaires?|profession)\b"),
+    "aides": ("les aides financières", r"\b(aides?|bourses?|apl|logement|loyer|financer|financement|crous)\b"),
+}
+
+
+def demandes_secondaires(message: str, skill: str | None) -> list[str]:
+    """Thèmes mentionnés dans le message, autres que celui traité par le skill choisi."""
+    m = normaliser(message)
+    return [nom for cle, (nom, motif) in THEMES.items() if cle != skill and re.search(motif, m)]
+
 
 def noeud_analyser(etat: Etat) -> dict:
     etat["trace"].append({"type": "noeud", "nom": "analyser"})
@@ -190,6 +206,10 @@ def noeud_executer(etat: Etat) -> dict:
     if verifier_sortie(resultat.texte):
         etat["trace"].append({"type": "garde_fou_sortie", "probleme": "promesse"})
         resultat.texte += "\n\n⚠️ Rien n'est garanti : la décision finale appartient à l'organisme."
+    # IA08 : proposer de traiter les autres demandes contenues dans le message
+    if resultat.statut == "reponse" and skill.nom in THEMES and (autres := demandes_secondaires(etat["message"], skill.nom)):
+        etat["trace"].append({"type": "decision", "nom": "demande_secondaire", "themes": autres})
+        resultat.texte += f"\n\n👉 Tu as aussi parlé de {' et de '.join(autres)} : demande-moi si tu veux que je regarde ça ensuite."
     return {"resultat": resultat.model_dump(), "suite": "repondre"}
 
 

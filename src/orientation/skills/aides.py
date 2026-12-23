@@ -5,9 +5,10 @@ Trois protections :
 2. abstention si aucune fiche pertinente n'est trouvée ;
 3. avertissement si une fiche utilisée est ancienne, et consigne de signaler les contradictions (IA07).
 """
+import re
 from datetime import date
 
-from orientation.knowledge.catalogue import mots, mots_inconnus
+from orientation.knowledge.catalogue import mots, mots_inconnus, normaliser
 from orientation.llm.client import rediger_depuis_sources
 from orientation.schemas import ResultatSkill
 from orientation.skills.base import Contexte, Skill
@@ -15,6 +16,18 @@ from orientation.skills.base import Contexte, Skill
 FRAICHEUR_MAX_JOURS = 365   # au-delà, une fiche est considérée comme potentiellement obsolète
 ABSTENTION = ("Je n'ai pas trouvé d'information fiable sur ce point dans mes fiches officielles. "
               "Je préfère ne pas inventer : consulte service-public.fr ou le Crous de ton académie.")
+
+
+# Mots qui décrivent la SITUATION de l'étudiant (niveau, statut), pas le SUJET de la question :
+# ils ne doivent pas déclencher l'abstention même s'ils n'apparaissent dans aucune fiche.
+MOTS_DE_CONTEXTE = {"terminale", "premiere", "seconde", "lycee", "lyceen", "lyceenne", "licence", "master",
+                    "bts", "but", "bac", "annee", "etudiant", "etudiante", "alternant", "alternante", "apprenti"}
+
+
+def mots_du_sujet_inconnus(message: str) -> set[str]:
+    """Mots inconnus des fiches, sans compter le contexte de l'étudiant ni les noms propres (villes...)."""
+    noms_propres = {normaliser(m) for m in re.findall(r"(?<!^)(?<![.?!] )\b[A-ZÉÈÀ][a-zéèêàçîïôû-]+", message.strip())}
+    return {m for m in mots_inconnus(message) if m not in MOTS_DE_CONTEXTE and m not in noms_propres}
 
 
 def fiches_anciennes(passages: list, aujourd_hui: date | None = None) -> list[str]:
@@ -37,7 +50,7 @@ class SkillAides(Skill):
 
     def executer(self, ctx: Contexte) -> ResultatSkill:
         # Protection 1 : les mots clés de la question n'existent dans aucune fiche
-        inconnus = mots_inconnus(ctx.message)
+        inconnus = mots_du_sujet_inconnus(ctx.message)
         if len(inconnus) >= 2 and len(inconnus) / max(len(mots(ctx.message)), 1) >= 0.4:
             ctx.trace.append({"type": "decision", "nom": "abstention_mots_inconnus", "mots": sorted(inconnus)})
             return ResultatSkill(statut="abstention", texte=(

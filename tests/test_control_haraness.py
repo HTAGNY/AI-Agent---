@@ -166,3 +166,36 @@ def test_fiche_ancienne_detectee():
 
     passages = [fiche("Récente", "2026-12-01"), fiche("Ancienne", "2024-09-01"), fiche("Sans date", "")]
     assert fiches_anciennes(passages, aujourd_hui=date(2026, 12, 23)) == ["Ancienne", "Sans date"]
+
+# ------------------------------------------------------- Pertinence de la recherche
+def test_mot_rare_prioritaire():
+    from orientation.knowledge.catalogue import rechercher_passages
+    premier = rechercher_passages("Je suis étudiant en situation de handicap, quelles aides existent ?", 3, domaine="aides")[0]
+    assert "handicap" in premier.titre.lower()
+
+
+def test_racine_commune_retrouvee():
+    from orientation.knowledge.catalogue import rechercher_passages
+    premier = rechercher_passages("Une aide pour mes repas au restaurant universitaire ?", 3, domaine="aides")[0]
+    assert "restauration" in premier.titre.lower()
+
+
+def test_diversite_des_sources():
+    from collections import Counter
+    from orientation.knowledge.catalogue import rechercher_passages
+    titres = Counter(p.titre for p in rechercher_passages("Une aide pour mon loyer en alternance ?", 3, domaine="aides"))
+    assert max(titres.values()) <= 2
+
+
+# ------------------------------------------------------- demandes multiples
+def test_demande_secondaire_detectee():
+    from orientation.workflow.graphe import demandes_secondaires
+    message = "Je veux faire du droit en licence et savoir quelles aides existent pour le logement"
+    assert demandes_secondaires(message, "formations") == ["les aides financières"]
+    assert demandes_secondaires("Quelles formations en informatique ?", "formations") == []
+
+# ------------------------------------------------------- autre
+def test_contexte_etudiant_ne_declenche_pas_l_abstention():
+    from orientation.skills.aides import mots_du_sujet_inconnus
+    message = "Je suis en terminale à Lille, je veux savoir quelles aides existent pour le logement"
+    assert mots_du_sujet_inconnus(message) == set()
