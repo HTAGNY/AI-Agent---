@@ -44,6 +44,7 @@ python -m streamlit run app/streamlit_app.py
 
 ## Tests
 ```powershell
+python scripts/import_national_referentials.py
 python -m pytest -q
 python scripts/validate_project.py
 ```
