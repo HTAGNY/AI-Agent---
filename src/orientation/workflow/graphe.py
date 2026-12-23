@@ -95,8 +95,16 @@ def domaines_cites(message: str) -> list[str]:
     return trouves
 
 
+ANNEE = r"(1|1re|1ere|premiere|2|2e|2eme|deuxieme|3|3e|3eme|troisieme)"
+NUMERO = {"1": 1, "1re": 1, "1ere": 1, "premiere": 1, "2": 2, "2e": 2, "2eme": 2, "deuxieme": 2,
+          "3": 3, "3e": 3, "3eme": 3, "troisieme": 3}
+
+
 def niveau_cite(message: str) -> str | None:
-    """Niveau d'études écrit en toutes lettres (le texte fait foi face à l'interprétation du LLM)."""
+    """Niveau d'études écrit en toutes lettres (le texte fait foi face à l'interprétation du LLM).
+
+    Post-bac : l'année EN COURS donne le niveau (L3, 3e année de BUT -> bac+3 ; M1 -> bac+4).
+    """
     m = normaliser(message)
     if re.search(r"\bterminale\b", m):
         if re.search(r"\b(bac pro|professionnelle)\b", m):
@@ -104,6 +112,14 @@ def niveau_cite(message: str) -> str | None:
         if re.search(r"\b(stmg|sti2d|st2s|stl|std2a|techno|technologique)\b", m):
             return "terminale_techno"
         return "terminale_generale"   # cas le plus fréquent si rien n'est précisé
+    if mo := re.search(r"\b(l|m)([1-3])\b", m):                                   # L1, L2, L3, M1, M2
+        return f"bac+{int(mo.group(2)) + (3 if mo.group(1) == 'm' else 0)}"
+    if mo := re.search(r"\b(licence|master)\s+([1-3])\b", m):                    # licence 3, master 1
+        return f"bac+{int(mo.group(2)) + (3 if mo.group(1) == 'master' else 0)}"
+    if mo := re.search(rf"\b{ANNEE}\s+annee\s+(de |d |en )?(but|bts|licence|master)\b", m):   # 3e année de BUT
+        return f"bac+{NUMERO[mo.group(1)] + (3 if mo.group(3) == 'master' else 0)}"
+    if mo := re.search(rf"\b(but|bts|licence|master)\s+{ANNEE}(\s+annee)?\b", m):      # BUT 2e année, BTS 1
+        return f"bac+{NUMERO[mo.group(2)] + (3 if mo.group(1) == 'master' else 0)}"
     return None
 
 

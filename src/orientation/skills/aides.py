@@ -25,9 +25,13 @@ MOTS_DE_CONTEXTE = {"terminale", "premiere", "seconde", "lycee", "lyceen", "lyce
 
 
 def mots_du_sujet_inconnus(message: str) -> set[str]:
-    """Mots inconnus des fiches, sans compter le contexte de l'étudiant ni les noms propres (villes...)."""
-    noms_propres = {normaliser(m) for m in re.findall(r"(?<!^)(?<![.?!] )\b[A-ZÉÈÀ][a-zéèêàçîïôû-]+", message.strip())}
-    return {m for m in mots_inconnus(message) if m not in MOTS_DE_CONTEXTE and m not in noms_propres}
+    """Mots inconnus des fiches, sans compter le contexte de l'étudiant.
+
+    Seuls les noms propres précédés de « à » sont ignorés : « à Lille » décrit où vit l'étudiant,
+    alors que « en Thaïlande » peut être le SUJET même de la question (correction après le test T08).
+    """
+    villes = {normaliser(m) for m in re.findall(r"\b[àa]\s+([A-ZÉÈÀ][a-zéèêàçîïôû-]+)", message)}
+    return {m for m in mots_inconnus(message) if m not in MOTS_DE_CONTEXTE and m not in villes}
 
 
 def fiches_anciennes(passages: list, aujourd_hui: date | None = None) -> list[str]:
