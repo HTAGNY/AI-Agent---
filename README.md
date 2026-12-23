@@ -38,13 +38,13 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
 pip install -r requirements.txt
+python scripts/import_national_referentials.py
 ollama pull qwen2.5:3b
 python -m streamlit run app/streamlit_app.py
 ```
 
 ## Tests
 ```powershell
-python scripts/import_national_referentials.py
 python -m pytest -q
 python scripts/validate_project.py
 ```
