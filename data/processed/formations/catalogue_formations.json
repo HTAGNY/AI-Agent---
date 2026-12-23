@@ -1,0 +1,140 @@
+{
+  "description": "Catalogue de démonstration. Vérifier chaque offre sur la plateforme officielle.",
+  "sources": [
+    "https://www.parcoursup.gouv.fr/",
+    "https://www.monmaster.gouv.fr/",
+    "https://www.onisep.fr/"
+  ],
+  "items": [
+    {
+      "id": "but-info-toulouse",
+      "nom": "BUT Informatique",
+      "type": "BUT",
+      "niveau_entree": "bac",
+      "domaine": "informatique",
+      "ville": "Toulouse",
+      "region": "Occitanie",
+      "alternance": true,
+      "source_url": "https://dossierappel.parcoursup.fr/Candidat/carte",
+      "source_type": "catalogue_indicatif",
+      "verification_requise": true
+    },
+    {
+      "id": "master-rh-rennes",
+      "nom": "Master Gestion des ressources humaines",
+      "type": "Master",
+      "niveau_entree": "bac+3",
+      "domaine": "rh",
+      "ville": "Rennes",
+      "region": "Bretagne",
+      "alternance": true,
+      "source_url": "https://www.monmaster.gouv.fr",
+      "source_type": "catalogue_indicatif",
+      "verification_requise": true
+    },
+    {
+      "id": "licence-psychologie-bordeaux",
+      "nom": "Licence mention psychologie",
+      "type": "Licence",
+      "niveau_entree": "bac",
+      "domaine": "psychologie",
+      "ville": "Bordeaux",
+      "region": "Nouvelle-Aquitaine",
+      "alternance": false,
+      "source_url": "https://www.onisep.fr/ressources/structures-enseignement/nouvelle-aquitaine/gironde/faculte-de-psychologie-campus-victoire-universite-de-bordeaux/licence-mention-psychologie",
+      "source_type": "catalogue_indicatif",
+      "verification_requise": true
+    },
+    {
+      "id": "master-cybersecurite-toulouse",
+      "nom": "Master Ingénierie et Management de la Cybersécurité",
+      "type": "Master",
+      "niveau_entree": "bac+3",
+      "domaine": "informatique",
+      "ville": "Toulouse",
+      "region": "Occitanie",
+      "alternance": true,
+      "source_url": "https://www.imcyber.fr/",
+      "source_type": "catalogue_indicatif",
+      "verification_requise": true
+    },
+    {
+      "id": "master-rh-rennes",
+      "nom": "Master Gestion des ressources humaines - Parcours Négociation, Stratégie et Dialogue Social",
+      "type": "Master",
+      "niveau_entree": "bac+3",
+      "domaine": "rh",
+      "ville": "Rennes",
+      "region": "Bretagne",
+      "alternance": true,
+      "source_url": "https://www.igr.univ-rennes.fr/fr/formation/master-1-grh-fa/",
+      "source_type": "catalogue_indicatif",
+      "verification_requise": true
+    },
+    {
+      "id": "bts-sio-paris",
+      "nom": "BTS Services informatiques aux organisations",
+      "type": "BTS",
+      "niveau_entree": "bac",
+      "domaine": "informatique",
+      "ville": "Paris",
+      "region": "Île-de-France",
+      "alternance": true,
+      "source_url": "https://www.pstb.fr/programme-bts/bts-sio",
+      "source_type": "catalogue_indicatif",
+      "verification_requise": true
+    },
+    {
+      "id": "licence-droit-lille",
+      "nom": "Licence mention droit",
+      "type": "Licence",
+      "niveau_entree": "bac",
+      "domaine": "droit",
+      "ville": "Lille",
+      "region": "Hauts-de-France",
+      "alternance": false,
+      "source_url": "https://studies.univ-lille.fr/fr/offre-de-formation/licence-lmd-XA/licence-droit-MG002437.html",
+      "source_type": "catalogue_indicatif",
+      "verification_requise": true
+    },
+    {
+      "id": "master-finance-paris",
+      "nom": "Master mention finance",
+      "type": "Master",
+      "niveau_entree": "bac+3",
+      "domaine": "finance",
+      "ville": "Paris",
+      "region": "Île-de-France",
+      "alternance": true,
+      "source_url": "https://www.onisep.fr/ressources/structures-enseignement/ile-de-france/paris/ufr-06-ecole-de-management-de-la-sorbonne-universite-paris-1-pantheon-sorbonne/master-mention-finance",
+      "source_type": "catalogue_indicatif",
+      "verification_requise": true
+    },
+    {
+      "id": "bts-gestion-evry-courcouronnes",
+      "nom": "BTS Gestion de la PME",
+      "type": "BTS",
+      "niveau_entree": "bac",
+      "domaine": "gestion",
+      "ville": "Évry-Courcouronnes",
+      "region": "Île-de-France",
+      "alternance": true,
+      "source_url": "https://www.cci-paris-idf.fr/fr/education/formations/faculte-des-metiers-de-lessonne/bts-gestion-de-pme",
+      "source_type": "catalogue_indicatif",
+      "verification_requise": true
+    },
+    {
+      "id": "licence-staps-toulouse",
+      "nom": "Licence STAPS",
+      "type": "Licence",
+      "niveau_entree": "bac",
+      "domaine": "sport",
+      "ville": "Toulouse",
+      "region": "Occitanie",
+      "alternance": false,
+      "source_url": "https://dossierappel.parcoursup.fr/Candidat/carte",
+      "source_type": "catalogue_indicatif",
+      "verification_requise": true
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "description": "Catalogue de découverte des métiers. Les fiches sont indicatives.",
+  "sources": [
+    "https://www.onisep.fr/",
+    "https://www.francetravail.fr/"
+  ],
+  "items": [
+    {
+      "id": "product-manager",
+      "nom": "Product manager",
+      "domaine": "informatique",
+      "description": "Définit les fonctionnalités d'un produit numérique et coordonne les équipes techniques et métier.",
+      "competences": [
+        "gestion de projet",
+        "analyse des besoins",
+        "communication"
+      ],
+      "source_url": "https://www.onisep.fr",
+      "source_type": "catalogue_indicatif",
+      "verification_requise": true
+    },
+    {
+      "id": "auditeur-financier",
+      "nom": "Auditeur financier",
+      "domaine": "finance",
+      "description": "Vérifie la fiabilité des comptes d'une entreprise et conseille sur les risques financiers.",
+      "competences": [
+        "comptabilité",
+        "rigueur",
+        "analyse"
+      ],
+      "source_url": "https://www.onisep.fr",
+      "source_type": "catalogue_indicatif",
+      "verification_requise": true
+    },
+    {
+      "id": "product-manager",
+      "nom": "Product manager",
+      "domaine": "informatique",
+      "description": "Définit les fonctionnalités d'un produit numérique et coordonne les équipes techniques et métier.",
+      "competences": [
+        "gestion de projet",
+        "analyse des besoins",
+        "communication"
+      ],
+      "source_url": "https://www.onisep.fr",
+      "source_type": "catalogue_indicatif",
+      "verification_requise": true
+    },
+    {
+      "id": "auditeur-financier",
+      "nom": "Auditeur financier",
+      "domaine": "finance",
+      "description": "Vérifie la fiabilité des comptes d'une entreprise et conseille sur les risques financiers.",
+      "competences": [
+        "comptabilité",
+        "rigueur",
+        "analyse"
+      ],
+      "source_url": "https://www.onisep.fr",
+      "source_type": "catalogue_indicatif",
+      "verification_requise": true
+    },
+    {
+      "id": "ingenieur-robotique",
+      "nom": "Ingénieur en robotique",
+      "domaine": "ingenierie",
+      "description": "Conçoit, programme et teste des robots destinés à l'industrie, à la santé ou aux services.",
+      "competences": [
+        "mécanique",
+        "électronique",
+        "programmation"
+      ],
+      "source_url": "https://www.onisep.fr",
+      "source_type": "catalogue_indicatif",
+      "verification_requise": true
+    },
+    {
+      "id": "technicien-maintenance-industrielle",
+      "nom": "Technicien de maintenance industrielle",
+      "domaine": "ingenierie",
+      "description": "Entretient, dépanne et améliore les équipements de production pour limiter les arrêts.",
+      "competences": [
+        "diagnostic de pannes",
+        "mécanique",
+        "électrotechnique"
+      ],
+      "source_url": "https://www.onisep.fr",
+      "source_type": "catalogue_indicatif",
+      "verification_requise": true
+    },
+    {
+      "id": "developpeur-web",
+      "nom": "Développeur web",
+      "domaine": "informatique",
+      "description": "Conçoit, code et fait évoluer des sites et des applications web.",
+      "competences": [
+        "programmation",
+        "bases de données",
+        "résolution de problèmes"
+      ],
+      "source_url": "https://www.onisep.fr",
+      "source_type": "catalogue_indicatif",
+      "verification_requise": true
+    },
+    {
+      "id": "data-scientist",
+      "nom": "Data scientist",
+      "domaine": "informatique",
+      "description": "Exploite de grands volumes de données et crée des modèles prédictifs pour éclairer les décisions.",
+      "competences": [
+        "statistiques",
+        "machine learning",
+        "programmation"
+      ],
+      "source_url": "https://www.onisep.fr",
+      "source_type": "catalogue_indicatif",
+      "verification_requise": true
+    },
+    {
+      "id": "commercial-export",
+      "nom": "Commercial export",
+      "domaine": "commerce",
+      "description": "Développe les ventes d'une entreprise à l'étranger, de la prospection à la négociation des contrats.",
+      "competences": [
+        "négociation",
+        "langues étrangères",
+        "prospection"
+      ],
+      "source_url": "https://www.onisep.fr",
+      "source_type": "catalogue_indicatif",
+      "verification_requise": true
+    },
+    {
+      "id": "chef-projet-digital",
+      "nom": "Chef de projet digital",
+      "domaine": "communication",
+      "description": "Pilote des projets numériques, comme un site ou une campagne en ligne, en veillant au budget et aux délais.",
+      "competences": [
+        "gestion de projet",
+        "marketing digital",
+        "communication"
+      ],
+      "source_url": "https://www.onisep.fr",
+      "source_type": "catalogue_indicatif",
+      "verification_requise": true
+    },
+    {
+      "id": "charge-ressources-humaines",
+      "nom": "Chargé de ressources humaines",
+      "domaine": "rh",
+      "description": "Participe au recrutement, à la formation et à la gestion administrative des salariés.",
+      "competences": [
+        "écoute",
+        "droit du travail",
+        "organisation"
+      ],
+      "source_url": "https://www.onisep.fr",
+      "source_type": "catalogue_indicatif",
+      "verification_requise": true
+    },
+    {
+      "id": "psychologue",
+      "nom": "Psychologue",
+      "domaine": "psychologie",
+      "description": "Écoute, évalue et accompagne des personnes en difficulté, à l'hôpital, à l'école, en entreprise ou en cabinet.",
+      "competences": [
+        "écoute",
+        "analyse",
+        "déontologie"
+      ],
+      "source_url": "https://www.onisep.fr",
+      "source_type": "catalogue_indicatif",
+      "verification_requise": true
+    },
+    {
+      "id": "juriste",
+      "nom": "Juriste",
+      "domaine": "droit",
+      "description": "Conseille une organisation sur ses droits et obligations, rédige ses contrats et suit ses litiges.",
+      "competences": [
+        "analyse juridique",
+        "rédaction",
+        "rigueur"
+      ],
+      "source_url": "https://www.onisep.fr",
+      "source_type": "catalogue_indicatif",
+      "verification_requise": true
+    }
+  ]
+}

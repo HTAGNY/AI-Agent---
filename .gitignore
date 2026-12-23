@@ -1,1 +1,20 @@
-.venv/\n__pycache__/\n.pytest_cache/\n*.py[cod]\n.env\n*.sqlite3\n*.jsonl\nevaluation/results/*\n!evaluation/results/.gitkeep\n
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets et config locale
+.env
+config.yaml
+
+# Données lourdes ou personnelles
+data/raw/
+*.sqlite3
+traces/
+# Données locales et préférences privées
+data/user_preferences.sqlite3
+sessions/*.json
+sessions/*.jsonl
+traces/*.jsonl
+\ndata/nextstep_memory.sqlite3\n*.sqlite3-wal\n*.sqlite3-shm

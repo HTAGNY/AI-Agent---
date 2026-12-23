@@ -1,0 +1,8 @@
+{
+  "id": "salaires_dataemploi",
+  "title": "Salaires par métier et territoire – Data Emploi",
+  "organisation": "France Travail / Insee / Dares",
+  "url": "https://dataemploi.francetravail.fr/emploi/sources-donnees",
+  "checked_on": "2026-12-23",
+  "content": "Pour répondre à une question de salaire par métier et lieu en France, privilégier Data Emploi. La source distingue le salaire constaté (salaire brut mensuel médian en équivalent temps plein, par famille professionnelle FAP et âge, décliné au national, régional et départemental) du salaire proposé dans les offres (données d’offres France Travail, par code ROME, disponibles au national et régional). Une table de passage FAP–ROME existe mais les deux nomenclatures ne sont pas strictement identiques. Toujours préciser l’année, le territoire, la population et la métrique. Si la donnée exacte n’est pas disponible pour l’intitulé demandé, le signaler plutôt que produire une estimation."
+}

@@ -1,0 +1,309 @@
+{
+  "version": "2026-12-23",
+  "policy": [
+    "Distinguer données observées, salaires proposés, enquêtes cadres et salaire débutant.",
+    "Ne jamais annoncer un droit, un montant ou une admission comme garanti.",
+    "Toute donnée chiffrée doit porter année, territoire, unité, population et source."
+  ],
+  "metiers": [
+    {
+      "nom": "ROME 4.0",
+      "producteur": "France Travail",
+      "url": "https://www.data.gouv.fr/datasets/repertoire-operationnel-des-metiers-et-des-emplois-rome",
+      "usage": "Référentiel pivot : appellations, activités, compétences, contextes et certifications.",
+      "priorite": "P0",
+      "statut": "a_importer"
+    },
+    {
+      "nom": "Data Emploi – salaires constatés et proposés",
+      "producteur": "France Travail / Insee / Dares",
+      "url": "https://dataemploi.francetravail.fr/emploi/sources-donnees",
+      "usage": "Salaires bruts médians observés EQTP par FAP et âge, national/régional/départemental; salaires proposés par ROME au national/régional. Séries distinctes.",
+      "priorite": "P0",
+      "statut": "connecteur_a_developper"
+    },
+    {
+      "nom": "Base Tous salariés",
+      "producteur": "Insee",
+      "url": "https://www.insee.fr/fr/statistiques/2021266",
+      "usage": "Salaires privés par géographie fine, PCS, âge et sexe; utile pour contextualiser, pas toujours au niveau exact d'un intitulé métier.",
+      "priorite": "P0",
+      "statut": "a_importer"
+    },
+    {
+      "nom": "Baromètre rémunération cadres 2026",
+      "producteur": "Apec",
+      "url": "https://corporate.apec.fr/home/nos-etudes/toutes-nos-etudes/barometre-2026-de-la-remuneration-des-cadres.html",
+      "usage": "Rémunérations cadres nationales et régionales, secteurs et fonctions; enquête de juin 2026.",
+      "priorite": "P1",
+      "statut": "source_documentee"
+    },
+    {
+      "nom": "111 familles de métiers cadres 2026",
+      "producteur": "Apec",
+      "url": "https://corporate.apec.fr/home/nos-etudes/toutes-nos-etudes/les-remunerations-des-cadres-dans-111-familles-de-metiers-edition-2026.html",
+      "usage": "Rémunération fixe+variable selon famille, âge, responsabilités, région, taille et secteur.",
+      "priorite": "P1",
+      "statut": "source_documentee"
+    },
+    {
+      "nom": "Grilles salaires 2026",
+      "producteur": "Michael Page",
+      "url": "https://www.michaelpage.fr/grilles-de-salaires",
+      "usage": "Fourchettes par expérience et métier; données de recrutement privées, référence surtout Paris avec écarts régionaux. Respecter droits et conditions d'utilisation.",
+      "priorite": "P1",
+      "statut": "source_documentee"
+    },
+    {
+      "nom": "Fiches métiers",
+      "producteur": "ONISEP",
+      "url": "https://www.onisep.fr/decouvrir-les-metiers",
+      "usage": "Missions, compétences, conditions d'exercice, études, niveau d'accès, salaire débutant et secteurs.",
+      "priorite": "P0",
+      "statut": "a_importer"
+    },
+    {
+      "nom": "Besoins en main-d'œuvre",
+      "producteur": "France Travail",
+      "url": "https://statistiques.francetravail.org/bmo",
+      "usage": "Intentions de recrutement par métier et territoire; indicateur de tension, pas promesse d'embauche.",
+      "priorite": "P1",
+      "statut": "a_importer"
+    }
+  ],
+  "formations": [
+    {
+      "nom": "Idéo – formations initiales",
+      "producteur": "ONISEP",
+      "url": "https://www.data.gouv.fr/datasets/ideo-formations-initiales-en-france",
+      "usage": "Catalogue national des formations, établissements, lieux et liens métiers; formats ouverts, licence à respecter.",
+      "priorite": "P0",
+      "statut": "a_importer"
+    },
+    {
+      "nom": "API données ouvertes ONISEP",
+      "producteur": "ONISEP",
+      "url": "https://www.data.gouv.fr/dataservices/api-donnees-ouvertes-de-lonisep",
+      "usage": "API sur l'offre de formation, certifications, établissements, métiers et handicap.",
+      "priorite": "P0",
+      "statut": "connecteur_a_developper"
+    },
+    {
+      "nom": "Cartographie Parcoursup",
+      "producteur": "MESRE",
+      "url": "https://data.enseignementsup-recherche.gouv.fr/explore/assets/fr-esr-cartographie_formations_parcoursup/",
+      "usage": "Offre de la campagne en cours, établissement et géographie; mise à jour quotidienne, filtrer par session.",
+      "priorite": "P0",
+      "statut": "a_importer"
+    },
+    {
+      "nom": "Mon Master",
+      "producteur": "MESRE",
+      "url": "https://www.monmaster.gouv.fr/formation",
+      "usage": "Offre de masters et candidatures M1; vérifier campagne, capacité et calendrier.",
+      "priorite": "P0",
+      "statut": "a_importer"
+    },
+    {
+      "nom": "SISE – diplômes et formations",
+      "producteur": "MESRE",
+      "url": "https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-principaux-diplomes-et-formations-prepares-etablissements-publics/",
+      "usage": "Diplômes préparés et effectifs observés par établissement/commune/discipline; historique jusqu'à 2024-25.",
+      "priorite": "P1",
+      "statut": "a_importer"
+    },
+    {
+      "nom": "RNCP / Répertoire spécifique",
+      "producteur": "France compétences",
+      "url": "https://www.data.gouv.fr/datasets/repertoire-national-des-certifications-professionnelles-et-repertoire-specifique",
+      "usage": "Niveau, certificateur, blocs de compétences et validité; ne pas confondre certification et offre locale.",
+      "priorite": "P0",
+      "statut": "a_importer"
+    },
+    {
+      "nom": "Accréditations ingénieur",
+      "producteur": "CTI",
+      "url": "https://www.cti-commission.fr/accreditation",
+      "usage": "Vérifier habilitation des écoles/programmes à délivrer le titre d'ingénieur diplômé; arrêté JO faisant foi.",
+      "priorite": "P0",
+      "statut": "source_documentee"
+    },
+    {
+      "nom": "Formations paramédicales",
+      "producteur": "ONISEP",
+      "url": "https://www.onisep.fr/metier/decouvrir-le-monde-professionnel/paramedical/les-formations-pour-exercer-dans-le-paramedical",
+      "usage": "Diplômes d'État, certificats, BTS/BUT, durée, accès et réglementation.",
+      "priorite": "P0",
+      "statut": "source_documentee"
+    }
+  ],
+  "aides_mobilite": [
+    {
+      "nom": "Aides étudiant – Service-Public",
+      "producteur": "DILA",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32456",
+      "usage": "BCS, mérite, mobilité, aides spécifiques et règles de cumul; montants à versionner par année.",
+      "priorite": "P0",
+      "statut": "source_documentee"
+    },
+    {
+      "nom": "Portail aides financières étudiant",
+      "producteur": "MESRE",
+      "url": "https://www.etudiant.gouv.fr/fr/vos-aides-financieres-1896",
+      "usage": "DSE, aides spécifiques, aides régionales, mobilité, international, handicap et Outre-mer.",
+      "priorite": "P0",
+      "statut": "source_documentee"
+    },
+    {
+      "nom": "Dossier social étudiant",
+      "producteur": "Crous / MESRE",
+      "url": "https://www.messervices.etudiant.gouv.fr/",
+      "usage": "Bourse et logement; calendrier annuel et justificatifs de campagne.",
+      "priorite": "P0",
+      "statut": "source_documentee"
+    },
+    {
+      "nom": "Réseau des Crous",
+      "producteur": "Cnous/Crous",
+      "url": "https://www.lescrous.fr/",
+      "usage": "Aides ponctuelles/annuelles, accompagnement social, restauration, logement et international.",
+      "priorite": "P0",
+      "statut": "source_documentee"
+    },
+    {
+      "nom": "Aides logement APL/ALS/ALF",
+      "producteur": "Cnaf/Caf",
+      "url": "https://www.caf.fr/allocataires/aides-et-demarches/ma-situation/logement",
+      "usage": "Simulateur et demande selon situation, logement et ressources.",
+      "priorite": "P0",
+      "statut": "source_documentee"
+    },
+    {
+      "nom": "Garantie Visale",
+      "producteur": "Action Logement",
+      "url": "https://www.visale.fr/",
+      "usage": "Caution locative selon âge, statut et conditions en vigueur.",
+      "priorite": "P1",
+      "statut": "source_documentee"
+    },
+    {
+      "nom": "Mobili-Jeune",
+      "producteur": "Action Logement",
+      "url": "https://www.actionlogement.fr/l-aide-mobili-jeune",
+      "usage": "Aide loyer alternants selon contrat, âge, employeur et plafonds; vérifier la règle actuelle.",
+      "priorite": "P1",
+      "statut": "source_documentee"
+    },
+    {
+      "nom": "Aide mobilité internationale",
+      "producteur": "MESRE / établissements",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F380",
+      "usage": "Séjour d'études ou stage intégré au cursus; critères, contingent et sélection établissement.",
+      "priorite": "P0",
+      "statut": "source_documentee"
+    },
+    {
+      "nom": "Erasmus+ étudiants",
+      "producteur": "Commission européenne",
+      "url": "https://erasmus-plus.ec.europa.eu/fr/opportunities/individuals/students",
+      "usage": "Mobilité d'études, stages et masters conjoints; montants selon appel, pays et établissement.",
+      "priorite": "P0",
+      "statut": "source_documentee"
+    },
+    {
+      "nom": "Campus Bourses",
+      "producteur": "Campus France",
+      "url": "https://www.campusfrance.org/fr/bourses-etudiants-etrangers",
+      "usage": "Bourses par nationalité, domaine et niveau; France Excellence, programmes bilatéraux et établissements.",
+      "priorite": "P0",
+      "statut": "source_documentee"
+    },
+    {
+      "nom": "Études en France",
+      "producteur": "Campus France / MEAE",
+      "url": "https://www.campusfrance.org/fr/candidature-procedure-etudes-en-france",
+      "usage": "Procédure pour résidents de pays concernés; calendrier par pays et niveau.",
+      "priorite": "P0",
+      "statut": "source_documentee"
+    },
+    {
+      "nom": "Passeport mobilité études",
+      "producteur": "LADOM / État",
+      "url": "https://www.etudiant.gouv.fr/fr/les-aides-financieres-pour-les-etudiants-ultramarins-3288",
+      "usage": "Mobilité Outre-mer vers Hexagone selon résidence, cursus et critères.",
+      "priorite": "P1",
+      "statut": "source_documentee"
+    },
+    {
+      "nom": "Handicap étudiant",
+      "producteur": "MESRE / Mon Parcours Handicap",
+      "url": "https://www.etudiant.gouv.fr/fr/etudiants-en-situation-de-handicap-votre-vie-de-campus-1321",
+      "usage": "Aménagements, référent handicap et accompagnement.",
+      "priorite": "P1",
+      "statut": "source_documentee"
+    },
+    {
+      "nom": "Aides régionales et Outre-mer",
+      "producteur": "Régions / MESRE",
+      "url": "https://www.etudiant.gouv.fr/fr/aides-des-regions-et-des-outre-mer-2006",
+      "usage": "Bourses sanitaires/sociales et aides locales, variables selon région et diplôme.",
+      "priorite": "P1",
+      "statut": "source_documentee"
+    },
+    {
+      "nom": "Santé et CSS",
+      "producteur": "Assurance Maladie",
+      "url": "https://www.ameli.fr/assure/droits-demarches/difficultes-acces-droits-soins/complementaire-sante-solidaire",
+      "usage": "Complémentaire santé solidaire et droits santé selon situation.",
+      "priorite": "P1",
+      "statut": "source_documentee"
+    }
+  ],
+  "import_automatique": {
+    "script": "scripts/import_national_referentials.py",
+    "datasets_data_gouv": [
+      {
+        "nom": "Idéo – formations initiales",
+        "slug": "ideo-formations-initiales-en-france",
+        "url": "https://www.data.gouv.fr/datasets/ideo-formations-initiales-en-france",
+        "licence": "ODbL",
+        "mise_a_jour": "environ dix fois/an"
+      },
+      {
+        "nom": "Cartographie Parcoursup",
+        "slug": "cartographie-des-formations-parcoursup",
+        "url": "https://www.data.gouv.fr/datasets/cartographie-des-formations-parcoursup",
+        "licence": "Licence Ouverte 2.0",
+        "mise_a_jour": "quotidienne"
+      },
+      {
+        "nom": "ROME 4.0",
+        "slug": "repertoire-operationnel-des-metiers-et-des-emplois-rome",
+        "url": "https://www.data.gouv.fr/datasets/repertoire-operationnel-des-metiers-et-des-emplois-rome",
+        "licence": "Licence Ouverte",
+        "mise_a_jour": "au moins deux fois/an"
+      },
+      {
+        "nom": "RNCP et Répertoire spécifique",
+        "slug": "repertoire-national-des-certifications-professionnelles-et-repertoire-specifique",
+        "url": "https://www.data.gouv.fr/datasets/repertoire-national-des-certifications-professionnelles-et-repertoire-specifique",
+        "licence": "Licence Ouverte 2.0",
+        "mise_a_jour": "selon mises à jour France compétences"
+      }
+    ],
+    "non_scraping": [
+      {
+        "nom": "Apec",
+        "raison": "rapports statistiques téléchargeables selon conditions de réutilisation; extraction structurée à faire à partir des rapports autorisés."
+      },
+      {
+        "nom": "Michael Page",
+        "raison": "grilles propriétaires; pas de scraping massif ni de redistribution du contenu. Référencer les pages publiques autorisées."
+      }
+    ],
+    "salaries": {
+      "data_emploi": "API France Travail à intégrer séparément; vérifier les champs géographiques et distinguer salaire médian observé EQTP et salaire proposé dans les offres.",
+      "insee": "Base Tous salariés : fichiers statistiques annuels, accès et granularité à vérifier selon millésime et produit de diffusion."
+    }
+  }
+}

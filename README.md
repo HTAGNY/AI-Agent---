@@ -1,109 +1,59 @@
-# AI Agent — Building an Intelligent Assistant - Project 1
+# NEXT STEP 🧭 — Domain Specific Agent Harness
 
-## Project Overview
+Assistant conversationnel d'orientation scolaire et professionnelle pour lycéens et étudiants (Terminale à Bac+5). Le projet correspond au **Project 1 — Domain Specific Agent Harness**, avec l'academic advising comme domaine.
 
-The goal of this project is to design and develop an intelligent assistant capable of handling tasks within a specific domain, such as technical support, insurance, legal documentation or academic advising.
+## Périmètre MVP
+- Recherche et comparaison indicative de formations.
+- Exploration des métiers, compétences et débouchés.
+- Recherche d'aides financières étudiantes et explication des démarches directement liées.
+- Clarification du besoin, orientation/réorientation dans le parcours scolaire et conversation contextuelle.
+- Profil, préférences et favoris; l'enregistrement de favoris nécessite un accord explicite.
 
-Rather than relying on a simple prompt to guide an LLM, the idea is to build a reusable **agent harness** that controls how the model works, makes decisions and interacts with external tools.
+Hors MVP : recherche d'offres de stage/emploi en direct, accompagnement autonome à l'alternance, CV/candidatures/entretiens, suivi avancé, démarches administratives générales, formation continue et reconversion professionnelle. Pour ces demandes, NEXT STEP indique sa limite et oriente vers un service pertinent. Les débouchés métiers restent couverts comme information d'orientation.
 
-The assistant should be able to understand a user's request, identify the task, select the appropriate skills, retrieve relevant information and use available tools to provide a reliable response.
+## Harness et architecture
+Workflow LangGraph conservé, sans changement d'ordonnancement :
+`garde_fous → approbation → analyser → verifier → executer → repondre`.
+Le code contrôle les transitions, le registre d'outils, le registre de Skills, les schémas Pydantic, les budgets d'appels, les erreurs, les demandes de clarification et les traces. Skills MVP : `formations`, `metiers`, `aides`, `parcours`, `discussion`, `suivi` (6 Skills réutilisables, dont les 3 fonctions centrales exigées).
 
-An important part of the project is not just making the agent work, but also understanding and controlling what happens behind the scenes: which tools are called, why a particular skill is selected, how errors are handled and whether the final result can be trusted.
+## Mémoire et confidentialité
+- Profil et préférences conservés localement pour la session.
+- Transcript local conservé pour les questions de suivi; une fenêtre récente est transmise au modèle.
+- Les messages ne sont plus dupliqués automatiquement dans une mémoire de faits durable.
+- Les favoris ne sont enregistrés qu'après accord explicite.
+- Bouton d'effacement disponible dans l'interface.
+- Ne pas saisir de données sensibles (identifiants, coordonnées bancaires, numéro de sécurité sociale, etc.).
 
-## Project Objectives
+## Données et recherche
+- Formations : filtrage déterministe d'un catalogue JSON local par domaine, niveau, région et préférences.
+- Métiers : classement lexical déterministe du catalogue JSON local.
+- Aides : recherche lexicale pondérée dans les fiches documentaires locales, génération contrainte par les extraits et abstention si la preuve est insuffisante.
+- Les catalogues livrés sont des échantillons, pas des référentiels nationaux exhaustifs. Une source référencée n'est pas nécessairement téléchargée ni interrogée en direct.
+- Pas d'embeddings, de base vectorielle, ni d'offres temps réel dans cette version.
 
-The assistant should be designed to:
+## Installation (PowerShell)
+```powershell
+py -3.12 -m venv .venv
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+ollama pull qwen2.5:3b
+python -m streamlit run app/streamlit_app.py
+```
 
-- **Understand user requests:** identify the user's needs and determine which task needs to be performed.
-- **Select the right skills:** choose from at least three reusable domain-specific skills depending on the request.
-- **Retrieve information:** search relevant resources and use external tools when necessary.
-- **Interact with tools:** communicate with tools through clearly defined and validated input/output schemas.
-- **Manage task execution:** maintain the current state of a task and keep track of its progress.
-- **Validate results:** check the outputs produced by the model and the tools before returning a final answer.
-- **Handle uncertainty:** ask for clarification when information is missing or request human approval before performing sensitive actions.
-- **Manage errors:** handle tool failures and missing information, with a limited number of retries.
-- **Keep execution transparent:** record the agent's decisions and actions through trace logs.
+## Tests
+```powershell
+python -m pytest -q
+python scripts/validate_project.py
+```
 
-## System Requirements
+## Documentation
+- `docs/01_besoin.md` : besoin, MVP et limites.
+- `docs/02_architecture.md` : choix d'architecture et ordonnancement.
+- `docs/sources_donnees_et_recette.md` : sources, statut réel d'intégration et protocole de recette.
 
-The project will be developed around several independent components to make the architecture easier to maintain, test and extend.
 
-| Component | Description |
-|---|---|
-| Tool Registry | Centralizes the available tools and their input/output schemas. |
-| Skill Registry | Stores and manages the different skills available to the agent. |
-| Context Builder | Collects and organizes the information needed by the LLM. |
-| Persistent State | Maintains task information and execution progress. |
-| Guardrails | Defines execution rules, permissions and validation checks. |
-| Trace Logs | Records the agent's decisions, tool calls, errors and results. |
+## Données documentaires v0.14.0
 
-## Reusable Skills
-
-The assistant must include at least three reusable skills. Their exact implementation will depend on the domain selected for the project.
-
-Potential examples include:
-
-1. **Document Search:** retrieves relevant information from a collection of documents or knowledge sources.
-2. **Diagnosis:** analyzes a problem using the available information and suggests possible solutions.
-3. **Ticket Preparation:** prepares a structured report or support ticket based on the user's request and the results of previous steps.
-
-Each skill should be modular and reusable, with clearly defined inputs, outputs and execution rules.
-
-## Agent Workflow
-
-The agent will follow an explicit workflow to ensure that each request is handled in a structured way.
-
-1. **User Request:** the assistant receives a request.
-2. **Task Identification:** the LLM analyzes the request and identifies the task.
-3. **Skill Selection:** the appropriate skill is selected from the Skill Registry.
-4. **Context Building:** relevant information and the current task state are collected.
-5. **Tool Execution:** the selected skill uses the required tools.
-6. **Validation:** tool outputs and intermediate results are checked.
-7. **Error Handling:** missing information, invalid outputs or tool failures are handled within predefined execution limits.
-8. **Human Approval:** the workflow pauses when an action requires human validation.
-9. **Final Response:** the assistant provides its answer and keeps an execution trace.
-
-## Evaluation
-
-An important objective is to evaluate whether this architecture actually improves the way an AI assistant performs tasks.
-
-To do so, the developed harness will be compared with two simpler approaches:
-
-- A **prompt-based assistant**, relying mainly on a predefined prompt.
-- A **fixed-pipeline assistant**, following a predefined sequence of operations.
-
-The comparison will be based on annotated scenarios representing different situations within the selected domain.
-
-The main evaluation criteria will include:
-
-- **Task Success:** whether the assistant successfully completes the requested task.
-- **Tool Errors:** the number of failed or invalid tool calls.
-- **Unnecessary Actions:** whether the assistant performs operations that are not needed to complete the task.
-
-This comparison should help determine whether using a structured harness makes the assistant more reliable, controllable and efficient.
-
-## Technical Approach
-
-The implementation will focus on modularity, reusability and transparency.
-
-The main technical principles are:
-
-- Separation of skills, tools and orchestration logic.
-- Explicit schemas for tool communication.
-- Persistent task state.
-- Configurable execution limits and retry policies.
-- Input and output validation.
-- Human-in-the-loop mechanisms.
-- Detailed execution traces.
-
-## Expected Outcome
-
-The final objective is to deliver a functional and reusable AI-agent architecture that goes beyond a basic chatbot.
-
-The project should demonstrate how an LLM can be integrated into a controlled execution environment, where its decisions, interactions and outputs can be monitored and evaluated.
-
-The emphasis will be on building an assistant that is not only capable of performing tasks, but also transparent, reliable and adaptable to different use cases.
-
----
-
-*This project is developed as part of the LLM & Generative AI coursework.*
+Les fiches des dossiers `data/processed/aides`, `formations` et `metiers` sont toutes indexées par le moteur de recherche documentaire. Le registre `data/sources/sources_officielles.json` documente les référentiels à importer et leur statut. Voir `docs/enrichissement_donnees_v0.14.0.md` pour les limites, la politique de salaire et le protocole de recette. Les catalogues complets ONISEP/ROME/Parcoursup/RNCP et les séries salariales géographiques restent à importer : les URLs seules ne signifient pas que ces données sont présentes localement.
