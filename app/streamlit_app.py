@@ -32,7 +32,7 @@ st.markdown("""<style>
 </style>""", unsafe_allow_html=True)
 st.write("Un assistant d'orientation qui t'aide à comparer des formations, découvrir des métiers et comprendre "
          "les aides étudiantes. Les offres d'emploi/stage et les démarches administratives générales ne font "
-         "pas partie de ce MVP. Les réponses s'appuient sur les données locales et signalent leurs limites.")
+         "pas partie de cet agent. Les réponses s'appuient sur les données locales et signalent leurs limites.")
 
 # --- Mémoire de l'interface (survit aux ré-exécutions du script) ---
 if "session_id" not in st.session_state:
