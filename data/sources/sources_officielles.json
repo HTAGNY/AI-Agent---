@@ -69,6 +69,126 @@
       "usage": "Intentions de recrutement par métier et territoire; indicateur de tension, pas promesse d'embauche.",
       "priorite": "P1",
       "statut": "a_importer"
+    },
+    {
+      "nom": "Choisir le service public",
+      "producteur": "DGAFP",
+      "url": "https://choisirleservicepublic.gouv.fr/",
+      "usage": "Métiers et concours de la fonction publique.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "Accès à la fonction publique",
+      "producteur": "Service-Public",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F13272",
+      "usage": "Conditions d’accès aux emplois publics.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "InserJeunes",
+      "producteur": "DEPP",
+      "url": "https://www.education.gouv.fr/depp/inserjeunes-l-insertion-des-jeunes-apres-une-formation-en-voie-professionnelle-307956",
+      "usage": "Insertion après formations professionnelles.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "InserSup",
+      "producteur": "MESRE",
+      "url": "https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-insersup/information/?flg=fr-",
+      "usage": "Insertion des diplômés de l’enseignement supérieur.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "Céreq – Enquête Génération",
+      "producteur": "Céreq",
+      "url": "https://www.cereq.fr/diplomes-master-universitaire-insertion",
+      "usage": "Trajectoires d’insertion des diplômés.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "Métiers en 2030",
+      "producteur": "Dares",
+      "url": "https://dares.travail-emploi.gouv.fr/donnees/les-metiers-en-2030-choisissez-un-metier-consultez-les-perspectives-demploi",
+      "usage": "Prospective métiers et besoins de recrutement.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "PCS 2020",
+      "producteur": "Insee",
+      "url": "https://www.insee.fr/fr/information/6205305",
+      "usage": "Nomenclature des professions et catégories socioprofessionnelles.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "Apec – Quel job avec mon diplôme",
+      "producteur": "Apec",
+      "url": "https://www.apec.fr/tous-nos-outils/fiche-outils/quel-job-avec-mon-diplome.html",
+      "usage": "Liens entre diplômes et métiers cadres.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "CIDJ / IJ Box",
+      "producteur": "CIDJ",
+      "url": "https://www.ijbox.fr/decouvrir-les-contenus-d-ij-box",
+      "usage": "Fiches métiers et informations jeunesse.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "OPCO Santé",
+      "producteur": "OPCO Santé",
+      "url": "https://prendresoin.francetravail.fr/je-decouvre/opco-sante",
+      "usage": "Métiers et passerelles sanitaire et social.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "OPCO Atlas",
+      "producteur": "OPCO Atlas",
+      "url": "https://www.opco-atlas.fr/actualites/observatoires-des-metiers-des-outils-precieux-pour-anticiper-vos-besoins-en-competences.html",
+      "usage": "Observatoires métiers numérique, conseil et ingénierie.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "ESCO",
+      "producteur": "Commission européenne",
+      "url": "https://esco.ec.europa.eu/en/use-esco/other-crosswalks",
+      "usage": "Classification européenne des métiers et compétences.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "RegProf",
+      "producteur": "Commission européenne",
+      "url": "https://ec.europa.eu/growth/tools-databases/regprof/regprof/29918",
+      "usage": "Professions réglementées en Europe.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "EURES",
+      "producteur": "Commission européenne",
+      "url": "https://eures.europa.eu/living-and-working_fr",
+      "usage": "Informations sur les marchés du travail européens.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "O*NET OnLine",
+      "producteur": "U.S. Department of Labor",
+      "url": "https://www.onetonline.org/",
+      "usage": "Référentiel américain des métiers et compétences.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
     }
   ],
   "formations": [
@@ -135,6 +255,126 @@
       "usage": "Diplômes d'État, certificats, BTS/BUT, durée, accès et réglementation.",
       "priorite": "P0",
       "statut": "source_documentee"
+    },
+    {
+      "nom": "Carif-Oref – Recherche formations",
+      "producteur": "Réseau Carif-Oref",
+      "url": "https://www.intercariforef.org/outils/recherche-offreinfo/formations/",
+      "usage": "Offre de formation professionnelle continue.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "Catalogue apprentissage",
+      "producteur": "Réseau Carif-Oref",
+      "url": "https://catalogue-apprentissage.intercariforef.org/",
+      "usage": "Catalogue de formations en apprentissage.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "La bonne alternance",
+      "producteur": "France Travail",
+      "url": "https://labonnealternance.apprentissage.beta.gouv.fr/",
+      "usage": "Formations en alternance et entreprises à contacter.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "Compte personnel de formation",
+      "producteur": "Caisse des Dépôts",
+      "url": "https://of.moncompteformation.gouv.fr/espace-public/aide/quelles-sont-les-formations-eligibles-au-compte-personnel-de-formation",
+      "usage": "Règles d’éligibilité CPF.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "France VAE",
+      "producteur": "État",
+      "url": "https://vae.gouv.fr/",
+      "usage": "Validation des acquis de l’expérience.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "Doctorat.gouv",
+      "producteur": "MESRE",
+      "url": "https://app.doctorat.gouv.fr/",
+      "usage": "Sujets et projets doctoraux.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "Hcéres – Évaluation formations privées",
+      "producteur": "Hcéres",
+      "url": "https://www.hceres.fr/fr/evaluation-des-etablissements-de-lenseignement-superieur-prive-et-de-leurs-formations",
+      "usage": "Évaluation des établissements et formations.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "Cned",
+      "producteur": "Cned",
+      "url": "https://www.cned.fr/",
+      "usage": "Formations à distance.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "Cnam",
+      "producteur": "Cnam",
+      "url": "https://www.cnam.fr/formation",
+      "usage": "Diplômes et formations continues.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "FUN-MOOC",
+      "producteur": "France Université Numérique",
+      "url": "https://www.fun-mooc.fr/fr/",
+      "usage": "Cours en ligne universitaires.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "Université Numérique",
+      "producteur": "Université Numérique",
+      "url": "https://luniversitenumerique.fr/",
+      "usage": "Ressources pédagogiques numériques.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "OpenClassrooms",
+      "producteur": "OpenClassrooms",
+      "url": "https://openclassrooms.edu/fr/paths",
+      "usage": "Parcours de formation en ligne ; vérifier la reconnaissance de chaque certification.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "Europass – Find courses",
+      "producteur": "Commission européenne",
+      "url": "https://europass.europa.eu/en/find-courses",
+      "usage": "Catalogue européen de formations.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "Study in Europe",
+      "producteur": "Commission européenne",
+      "url": "https://education.ec.europa.eu/study-in-europe",
+      "usage": "Informations sur les études en Europe.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "DAAD My GUIDE",
+      "producteur": "DAAD",
+      "url": "https://www.daad.de/en/studying-in-germany/advisory-service/international-programmes/",
+      "usage": "Programmes internationaux en Allemagne.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
     }
   ],
   "aides_mobilite": [
@@ -257,6 +497,110 @@
       "usage": "Complémentaire santé solidaire et droits santé selon situation.",
       "priorite": "P1",
       "statut": "source_documentee"
+    },
+    {
+      "nom": "CNOUS",
+      "producteur": "CNOUS",
+      "url": "https://www.cnous.fr/",
+      "usage": "Portail national du réseau des Crous.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "CVEC",
+      "producteur": "MESRE",
+      "url": "https://cvec.etudiant.gouv.fr/",
+      "usage": "Paiement, exonération et remboursement CVEC.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "Visale étudiant",
+      "producteur": "Action Logement",
+      "url": "https://www.visale.fr/tutoriels/visale-etudiant-alternant/",
+      "usage": "Garantie locative pour étudiants et alternants.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "Lokaviz",
+      "producteur": "Crous",
+      "url": "https://www.lokaviz.fr/",
+      "usage": "Recherche de logements étudiants.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "DossierFacile étudiant",
+      "producteur": "Ministère du Logement",
+      "url": "https://aide.dossierfacile.logement.gouv.fr/fr/article/etudiant-9md8zy/",
+      "usage": "Dossier locatif et justificatifs.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "Assurance maladie étudiant",
+      "producteur": "Assurance Maladie",
+      "url": "https://www.ameli.fr/assure/droits-demarches/etudes-stages/etudiant/etudiant",
+      "usage": "Droits santé des étudiants.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "Étudiants internationaux – Assurance maladie",
+      "producteur": "Assurance Maladie",
+      "url": "https://etudiant-etranger.ameli.fr/",
+      "usage": "Inscription à l’assurance maladie des étudiants étrangers.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "Santé Psy Étudiant",
+      "producteur": "MESRE",
+      "url": "https://santepsy.etudiant.gouv.fr/",
+      "usage": "Dispositif d’accompagnement psychologique étudiant.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "Mon Parcours Handicap – Études",
+      "producteur": "CNSA",
+      "url": "https://www.monparcourshandicap.gouv.fr/etudes-superieures",
+      "usage": "Aménagements, aides et poursuite d’études.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "Mes aides – 1jeune1solution",
+      "producteur": "État",
+      "url": "https://www.1jeune1solution.gouv.fr/mes-aides",
+      "usage": "Simulateur et orientation vers les aides jeunes.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "Mes droits sociaux",
+      "producteur": "État",
+      "url": "https://www.mesdroitssociaux.gouv.fr/simulateurs",
+      "usage": "Simulateurs multi-prestations.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "Prêt étudiant garanti par l’État",
+      "producteur": "Bpifrance",
+      "url": "https://garantie-etudiant.bpifrance.fr/",
+      "usage": "Informations sur le prêt étudiant garanti.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
+    },
+    {
+      "nom": "Aides mobilité régionales",
+      "producteur": "Euroguidance",
+      "url": "https://www.euroguidance-france.org/financer-sa-mobilite/bourses-regionales/",
+      "usage": "Repérage des aides régionales à la mobilité.",
+      "priorite": "P1",
+      "statut": "reference_a_importer"
     }
   ],
   "import_automatique": {

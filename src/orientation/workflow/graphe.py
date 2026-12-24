@@ -14,14 +14,13 @@ import time
 from pathlib import Path
 from typing import Optional, TypedDict, get_args
 
-from langgraph.graph import END, StateGraph
 
 from orientation.guardrails.regles import verifier_entree, verifier_sortie
 from orientation.knowledge.catalogue import normaliser
 from orientation.llm.client import analyser
 from orientation.schemas import Analyse, Domaine, ProfilEtudiant, ResultatSkill
 from orientation.services import profil as service_profil
-from orientation.services.conversation import completer_reponse_courte
+from orientation.services.conversation import (completer_reponse_courte, extraire_contexte_etudiant, intention_evidente)
 from orientation.services import memoire as service_memoire
 from orientation.services import preferences as service_preferences
 from orientation.skills.base import Contexte
@@ -151,16 +150,74 @@ def noeud_analyser(etat: Etat) -> dict:
                         memoire_durable=etat["memoire"].get("faits_durables", {}),
                         preferences=service_preferences.charger(etat["session"]))
     if analyse is None and attente:
-        # Même si Ollama renvoie un JSON invalide, une réponse courte à une question
-        # connue est traitée par le parseur déterministe ci-dessous.
+        # Une réponse courte à une clarification est interprétée sans dépendre du LLM.
         analyse = Analyse(skill=attente["skill"], profil=ProfilEtudiant())
         etat["trace"].append({"type": "decision", "nom": "fallback_clarification", "skill": attente["skill"]})
     if analyse is None:
-        return {"resultat": ResultatSkill(statut="clarification", texte=(
-            "Je n'ai pas bien compris. Tu cherches des formations, des infos sur un métier, ou des aides financières ?"
-        )).model_dump(), "suite": "repondre"}
+        skill_secours = intention_evidente(etat["message"])
+        if skill_secours:
+            analyse = Analyse(skill=skill_secours, profil=ProfilEtudiant())
+            etat["trace"].append({"type": "decision", "nom": "routage_deterministe_secours", "skill": skill_secours})
+        else:
+            return {"resultat": ResultatSkill(statut="clarification", texte=(
+                "Je peux t'aider sur les formations, les métiers, les aides étudiantes et ton parcours. "
+                "Dis-moi simplement ce que tu souhaites explorer en premier."
+            )).model_dump(), "suite": "repondre"}
     profil = ProfilEtudiant(**etat["profil"]).fusionner(analyse.profil)
+    profil_extrait = extraire_contexte_etudiant(etat["message"])
+    profil = profil.fusionner(profil_extrait)
+    # Les informations explicites du message courant sont prioritaires sur une
+    # interprétation approximative du petit modèle (sans effacer les autres intérêts).
+    if profil_extrait.centres_interet:
+        profil = profil.model_copy(update={"centres_interet": list(dict.fromkeys(
+            profil_extrait.centres_interet + profil.centres_interet
+        ))})
+    if profil_extrait.model_dump(exclude_none=True, exclude_defaults=True):
+        etat["trace"].append({"type": "decision", "nom": "contexte_extrait_du_message",
+                              "champs": list(profil_extrait.model_dump(exclude_none=True, exclude_defaults=True))})
+    # Une intention explicite dans le message prime sur une classification hésitante du modèle.
+    intention = intention_evidente(etat["message"])
+    if intention and analyse.skill != intention:
+        etat["trace"].append({"type": "decision", "nom": "intention explicite prioritaire",
+                              "skill_llm": analyse.skill, "skill_texte": intention})
+        analyse.skill = intention
     profil = completer_reponse_courte(etat["message"], attente, profil)
+
+    # Préférences négatives explicites : elles priment sur les anciennes suggestions.
+    m_norm = normaliser(etat["message"])
+    if re.search(r"\b(ne veux pas|je ne souhaite pas|pas de|eviter|sans)\b", m_norm):
+        pref = service_preferences.charger(etat["session"])
+        exclus = list(pref.get("mots_exclus", []))
+        for terme in ("cybersecurite", "cyber", "paramedical", "sante"):
+            if terme in m_norm and terme not in exclus:
+                exclus.append(terme)
+        if exclus != pref.get("mots_exclus", []):
+            pref["mots_exclus"] = exclus
+            service_preferences.sauvegarder(etat["session"], pref)
+            etat["trace"].append({"type": "decision", "nom": "preference_negative_enregistree", "termes": exclus})
+
+    # Localisation exprimée en langage naturel : « en Île-de-France », « à Paris ».
+    # Préférence géographique explicite : une ville citée comme contrainte
+    # devient la région de recherche correspondante.
+    if re.search(r"\b(paris|ile de france|ile-de-france)\b", m_norm):
+        profil = profil.model_copy(update={"region": "Île-de-France", "mobilite": False})
+        pref = service_preferences.charger(etat["session"])
+        pref["regions"] = ["Île-de-France"]
+        pref["mobilite"] = False
+        service_preferences.sauvegarder(etat["session"], pref)
+        etat["trace"].append({"type": "decision", "nom": "preference_region_enregistree", "region": "Île-de-France"})
+    elif re.search(r"\b(ne veux pas demenager|ne souhaite pas demenager|sans demenager|rester dans ma region)\b", m_norm):
+        profil = profil.model_copy(update={"mobilite": False})
+        pref = service_preferences.charger(etat["session"])
+        pref["mobilite"] = False
+        service_preferences.sauvegarder(etat["session"], pref)
+
+    # Une contrainte de mobilité exprimée pendant une recherche de formation
+    # doit relancer le skill formations plutôt que produire un conseil générique.
+    historique_recent = " ".join(str(x.get("content", "")) for x in etat["memoire"].get("historique", [])[-8:])
+    contrainte_geo = bool(re.search(r"\b(paris|ile de france|ne veux pas demenager|rester a paris|rester sur paris)\b", m_norm))
+    if contrainte_geo and re.search(r"\b(formation|formations|etudes|etudier|ecole|universite|but|bts|master)\b", normaliser(historique_recent)):
+        analyse.skill = "formations"
 
     # Filet 1 : un domaine écrit en toutes lettres est ajouté au profil
     if cites := domaines_cites(etat["message"]):
@@ -234,16 +291,33 @@ def noeud_repondre(etat: Etat) -> dict:
     return {}
 
 
+class WorkflowLocal:
+    """Exécuteur déterministe du petit graphe NEXT STEP (aucune dépendance externe)."""
+    def invoke(self, etat: Etat, config: dict | None = None) -> Etat:
+        noeuds = {
+            "garde_fous": noeud_garde_fous,
+            "approbation": noeud_approbation,
+            "analyser": noeud_analyser,
+            "verifier": noeud_verifier,
+            "executer": noeud_executer,
+            "repondre": noeud_repondre,
+        }
+        courant = "garde_fous"
+        limite = (config or {}).get("recursion_limit", 10)
+        for _ in range(limite):
+            resultat = noeuds[courant](etat) or {}
+            etat.update(resultat)
+            suivant = etat.pop("suite", None)
+            if suivant is None:
+                return etat
+            if suivant not in noeuds:
+                raise RuntimeError(f"Nœud de workflow inconnu : {suivant}")
+            courant = suivant
+        raise RuntimeError("Limite d'étapes du workflow atteinte")
+
+
 def construire_graphe():
-    g = StateGraph(Etat)
-    for nom, fn in [("garde_fous", noeud_garde_fous), ("approbation", noeud_approbation), ("analyser", noeud_analyser),
-                    ("verifier", noeud_verifier), ("executer", noeud_executer), ("repondre", noeud_repondre)]:
-        g.add_node(nom, fn)
-    g.set_entry_point("garde_fous")
-    for nom in ["garde_fous", "approbation", "analyser", "verifier", "executer"]:
-        g.add_conditional_edges(nom, lambda e: e["suite"])
-    g.add_edge("repondre", END)
-    return g.compile()
+    return WorkflowLocal()
 
 
 GRAPHE = construire_graphe()

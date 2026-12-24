@@ -20,8 +20,7 @@ class PromptSeul:
         h = self.historiques.setdefault(session, [])
         h.append({"role": "user", "content": message})
         try:
-            rep = client.chat(model=client.MODELE, options={"temperature": 0},
-                              messages=[{"role": "system", "content": self.SYSTEME}] + h[-8:])
+            rep = client.appeler_llm( model=client.MODELE, options={ "temperature": 0, "num_ctx": client.NUM_CTX, "num_predict": client.NUM_PREDICT_DISCUSSION,}, messages=[{"role": "system", "content": self.SYSTEME} ] + h[-8:],)
             texte = rep.message.content
         except Exception as e:  # noqa: BLE001
             texte = f"[erreur LLM : {e}]"

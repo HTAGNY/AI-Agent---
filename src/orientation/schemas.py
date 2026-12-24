@@ -9,7 +9,8 @@ NiveauEtudes = Literal[
 ]
 Domaine = Literal[
     "informatique", "ingenierie", "droit", "commerce", "gestion", "rh",
-    "finance", "sante", "psychologie", "communication", "sciences", "sport"
+    "finance", "sante", "psychologie", "communication", "sciences", "sport",
+    "agriculture", "environnement", "education", "arts", "langues", "tourisme", "social", "architecture"
 ]
 
 

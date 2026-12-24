@@ -7,6 +7,7 @@ vérifié ; plutôt que d'en inventer un, le skill le dit et renvoie vers les so
 import re
 
 from orientation.knowledge.catalogue import normaliser
+from orientation.llm.client import rediger_depuis_sources
 from orientation.schemas import ResultatSkill
 from orientation.skills.base import Contexte, Skill
 
@@ -33,13 +34,36 @@ class SkillMetiers(Skill):
                 "Je n'ai pas de fiche métier correspondante dans mes données. "
                 "Tu peux explorer les fiches métiers sur onisep.fr."))
 
-        lignes = [f"- **{m.nom}** : {m.description}\n  Compétences : {', '.join(m.competences)}" for m in metiers]
-        preuves = "\n\n".join(p.texte for p in passages)
-        if preuves:
-            lignes.append("\nRepères sur les missions et les parcours :\n" + preuves)
+        elements = [
+            f"MÉTIER : {m.nom}\nDomaine : {m.domaine}\nDescription : {m.description}\n"
+            f"Compétences : {', '.join(m.competences)}\nSource : {m.source_url}\n"
+            f"Type de source : {m.source_type or 'non précisé'}"
+            for m in metiers
+        ]
+        elements.extend(
+            f"FICHE DOCUMENTAIRE : {p.titre}\nOrganisme : {p.organisme}\n"
+            f"Vérifié le : {p.verifie_le}\nContenu : {p.texte}"
+            for p in passages
+        )
+        consignes = (
+            "Réponds précisément à la question sur le métier. Explique les missions, compétences, "
+            "environnements de travail et liens possibles avec les études uniquement si les données "
+            "les documentent. Distingue clairement stage, projet étudiant et emploi salarié si le sujet "
+            "est abordé. Ne donne aucun salaire chiffré sans donnée salariale explicite. Signale les limites "
+            "du corpus et termine par une question de suivi pertinente. N'affiche ni URL ni bibliographie."
+        )
+        texte = rediger_depuis_sources(
+            f"{ctx.message}\nProfil connu : {ctx.profil.model_dump_json()}",
+            consignes + "\n\nDONNÉES RETROUVÉES :\n" + "\n\n".join(elements),
+            ctx.trace
+        )
+        if not texte:
+            lignes = [f"- **{m.nom}** : {m.description}\n  Compétences : {', '.join(m.competences)}" for m in metiers]
+            lignes.extend(p.texte for p in passages)
+            texte = "Voici les pistes métiers présentes dans mes données :\n" + "\n".join(lignes)
         sources = {m.source_url for m in metiers}
         sources.update(p.url for p in passages if p.url)
-        return ResultatSkill(statut="reponse", texte="Voici des pistes métiers :\n" + "\n".join(lignes), sources=sorted(sources))
+        return ResultatSkill(statut="reponse", texte=texte, sources=sorted(sources))
 
     def _repondre_salaire(self, ctx: Contexte, metiers: list) -> ResultatSkill:
         """Répond à une question de salaire SANS inventer de chiffre : on oriente vers les sources fiables."""

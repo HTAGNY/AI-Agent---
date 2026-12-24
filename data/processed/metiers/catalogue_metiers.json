@@ -34,34 +34,6 @@
       "verification_requise": true
     },
     {
-      "id": "product-manager",
-      "nom": "Product manager",
-      "domaine": "informatique",
-      "description": "Définit les fonctionnalités d'un produit numérique et coordonne les équipes techniques et métier.",
-      "competences": [
-        "gestion de projet",
-        "analyse des besoins",
-        "communication"
-      ],
-      "source_url": "https://www.onisep.fr",
-      "source_type": "catalogue_indicatif",
-      "verification_requise": true
-    },
-    {
-      "id": "auditeur-financier",
-      "nom": "Auditeur financier",
-      "domaine": "finance",
-      "description": "Vérifie la fiabilité des comptes d'une entreprise et conseille sur les risques financiers.",
-      "competences": [
-        "comptabilité",
-        "rigueur",
-        "analyse"
-      ],
-      "source_url": "https://www.onisep.fr",
-      "source_type": "catalogue_indicatif",
-      "verification_requise": true
-    },
-    {
       "id": "ingenieur-robotique",
       "nom": "Ingénieur en robotique",
       "domaine": "ingenierie",
@@ -185,6 +157,96 @@
       ],
       "source_url": "https://www.onisep.fr",
       "source_type": "catalogue_indicatif",
+      "verification_requise": true
+    },
+    {
+      "id": "infirmier",
+      "nom": "Infirmier / infirmière",
+      "domaine": "sante",
+      "description": "Réalise des soins préventifs, curatifs et palliatifs, surveille l’état des patients et coordonne les soins. L’exercice nécessite le diplôme d’État et le respect du cadre réglementaire.",
+      "competences": [
+        "soins",
+        "surveillance clinique",
+        "coordination",
+        "écoute"
+      ],
+      "source_url": "https://www.onisep.fr/ressources/univers-metier/metiers/infirmier-infirmiere",
+      "source_type": "fiche_documentaire_onisep",
+      "verification_requise": true
+    },
+    {
+      "id": "aide-soignant",
+      "nom": "Aide-soignant",
+      "domaine": "sante",
+      "description": "Accompagne les personnes dans les activités de la vie quotidienne et contribue aux soins d’hygiène et de confort en collaboration avec l’infirmier. Le métier nécessite le diplôme d’État d’aide-soignant.",
+      "competences": [
+        "accompagnement",
+        "soins de confort",
+        "écoute",
+        "travail en équipe"
+      ],
+      "source_url": "https://www.onisep.fr/",
+      "source_type": "fiche_documentaire_onisep",
+      "verification_requise": true
+    },
+    {
+      "id": "kinesitherapeute",
+      "nom": "Masseur-kinésithérapeute",
+      "domaine": "sante",
+      "description": "Évalue les capacités fonctionnelles et met en œuvre des soins de rééducation dans le cadre réglementaire. L’exercice nécessite le diplôme d’État.",
+      "competences": [
+        "rééducation",
+        "anatomie",
+        "écoute",
+        "observation"
+      ],
+      "source_url": "https://www.onisep.fr/",
+      "source_type": "fiche_documentaire_onisep",
+      "verification_requise": true
+    },
+    {
+      "id": "opticien",
+      "nom": "Opticien-lunetier",
+      "domaine": "sante",
+      "description": "Conseille sur les équipements optiques et réalise les actes liés à la délivrance d’équipements selon la réglementation.",
+      "competences": [
+        "optique",
+        "conseil",
+        "précision",
+        "relation client"
+      ],
+      "source_url": "https://www.onisep.fr/",
+      "source_type": "fiche_documentaire_onisep",
+      "verification_requise": true
+    },
+    {
+      "id": "manip-radio",
+      "nom": "Manipulateur en électroradiologie médicale",
+      "domaine": "sante",
+      "description": "Prépare et réalise des examens d’imagerie et participe à la prise en charge des patients dans le cadre réglementaire.",
+      "competences": [
+        "imagerie médicale",
+        "technologie",
+        "soins",
+        "rigueur"
+      ],
+      "source_url": "https://www.onisep.fr/",
+      "source_type": "fiche_documentaire_onisep",
+      "verification_requise": true
+    },
+    {
+      "id": "technicien-laboratoire-medical",
+      "nom": "Technicien de laboratoire médical",
+      "domaine": "sante",
+      "description": "Réalise des analyses et contrôles dans un laboratoire selon des procédures de qualité et de sécurité.",
+      "competences": [
+        "analyses",
+        "biologie",
+        "qualité",
+        "sécurité"
+      ],
+      "source_url": "https://www.onisep.fr/",
+      "source_type": "fiche_documentaire_onisep",
       "verification_requise": true
     }
   ]

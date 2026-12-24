@@ -10,7 +10,7 @@ from datetime import date
 from urllib.parse import urlparse
 import requests
 
-ROOT=Path(__file__).resolve().parents[2]
+ROOT=Path(__file__).resolve().parents[1]
 RAW=ROOT/"data"/"raw"
 PROCESSED=ROOT/"data"/"processed"
 TODAY=date.today().isoformat()

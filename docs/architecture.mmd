@@ -1,18 +1,21 @@
 flowchart TD
- U[Jeune 18-25] --> UI[Streamlit]
- UI --> V[Validation UserRequest]
- V --> R[Intent Router]
- R --> REG[Skill Registry]
- REG --> A[Administrative]
- REG --> E[Employment]
- REG --> S[Social Support]
- REG --> P[Action Planner]
- A --> K[Recherche sources]
- E --> K
- S --> K
- P --> DB[(SQLite)]
- K --> G[Guardrails]
- G --> OUT[Réponse sourcée + étapes + réserves]
- OUT --> UI
- R --> T[(Trace JSONL)]
- REG --> T
+    U[Étudiant] --> UI[Interface Streamlit]
+    UI --> GF[Garde-fous d'entrée]
+    GF --> AP[Contrôle d'approbation]
+    AP --> AN[Analyse de la demande et du profil]
+    AN --> SB[Skill Registry]
+    SB --> VF[Vérification des préconditions]
+    VF --> EX[Exécution du Skill]
+    EX --> TR[Tool Registry]
+    TR --> CT[Catalogues structurés et recherche documentaire]
+    CT --> VS[Validation de la réponse et des sources]
+    VS --> OUT[Réponse, clarification ou abstention]
+    OUT --> UI
+    AN -.-> ST[(État et mémoire SQLite)]
+    AP -.-> ST
+    EX -.-> ST
+    GF -.-> TL[(Traces JSONL)]
+    AN -.-> TL
+    SB -.-> TL
+    TR -.-> TL
+    VS -.-> TL

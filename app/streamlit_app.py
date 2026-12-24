@@ -140,7 +140,7 @@ with st.sidebar:
         st.session_state.history = []
         st.success("Mémoire locale et préférences effacées pour cette session.")
         st.rerun()
-    st.caption(f"Référence de session : {session}")
+    st.caption("Les traces techniques sont conservées localement pour le diagnostic, sans encombrer la conversation.")
 
 # --- Conversation ---
 for item in st.session_state.history:
@@ -154,9 +154,6 @@ for item in st.session_state.history:
                 st.markdown("**Sources consultées :**")
                 for s in item["sources"]:
                     afficher_source(s)
-            with st.expander("Trace d'exécution"):
-                st.code(item["chemin"], language=None)
-                st.json(item["trace"], expanded=False)
 
 # Approbation humaine : l'agent attend un « oui » avant d'enregistrer
 if service_profil.charger_memoire(session).get("action_en_attente"):

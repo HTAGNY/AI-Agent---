@@ -1,3 +1,13 @@
+# Changelog
+
+## 0.14.1 — Compréhension des demandes naturelles
+- Ajout d'une extraction déterministe des informations explicitement communiquées : diplôme actuel, niveau et spécialité.
+- Ajout d'un routage de secours lorsque Qwen ne renvoie pas une analyse JSON exploitable.
+- Une intention clairement formulée dans le message prime sur une classification hésitante du modèle.
+- Le prompt d'analyse précise qu'une demande de formation après un BUT est une intention de poursuite d'études, et interdit les clarifications redondantes.
+- Ajout de tests de régression sur les formulations naturelles, notamment « après un BUT en sciences des données ».
+- Architecture et ordre des nœuds LangGraph inchangés.
+
 ## 0.10.2 — Cohérence des consignes de réponse
 - Correction d'une contradiction entre le prompt système (qui demandait de citer les sources dans le texte) et le prompt RAG (qui demandait de ne pas les citer).
 - Renforcement du nettoyage des introductions attribuant la réponse aux documents et des recommandations génériques de consultation de sources.
@@ -92,3 +102,26 @@
 - Les tests vérifient le prompt, le retrait des citations en ligne et la suppression des bibliographies générées.
 - La génération réelle avec Qwen doit être vérifiée sur l'environnement local.
 - Décision : conditionnelle, en attente de vérification CLI/Streamlit avec Ollama.
+
+## v0.15.0 — harmonisation des réponses et fiabilisation des catalogues
+
+- Les Skills Formations et Métiers utilisent désormais le même service de rédaction Qwen fondé sur les données effectivement retrouvées, comme le Skill Aides.
+- Le prompt de synthèse demande de répondre à la question, de comparer les pistes disponibles et de signaler explicitement les informations absentes plutôt que de les inventer.
+- Un repli déterministe conserve les résultats documentés si Ollama est indisponible.
+- Le contexte Ollama est fixé à 8 192 tokens et la génération dispose d'une limite explicite pour éviter les réponses tronquées.
+- Correction du filtre `alternance=False` dans la recherche de formations.
+- Déduplication des identifiants dans les catalogues et suppression des doublons présents dans les fichiers livrés.
+- Correction du répertoire racine de `scripts/import_national_referentials.py` : les imports sont maintenant écrits dans le dossier `data/` du projet, et non dans son dossier parent.
+- Ajout de tests de non-régression pour les doublons et le filtre d'alternance.
+
+Limite : les imports nationaux restent des documents RAG génériques. Ils ne constituent pas encore des catalogues structurés et filtrables de bout en bout. L'évaluation enregistrée dans `evaluation/results/` a été réalisée avec `gemma3:4b` ; elle ne valide donc pas les performances de cette version avec `qwen2.5:3b`.
+
+## v0.16.0 — compréhension, contraintes strictes et traçabilité discrète
+- Les contraintes de région et de niveau sont désormais des filtres stricts pour les formations : une formation hors région ne peut plus être classée comme recommandation.
+- Ajout de la persistance des préférences négatives explicites (ex. refus de la cybersécurité) et exclusion des intitulés correspondants.
+- Renforcement du traitement des demandes orientées données : elles ne sont plus assimilées automatiquement à toute formation informatique ; en l'absence de formation Data suffisamment documentée, l'agent s'abstient plutôt que de proposer une piste hors sujet.
+- Le registre documentaire est enrichi avec des références complémentaires sur les aides étudiantes, les catalogues de formation et les métiers. Les nouvelles entrées sont marquées `reference_a_importer` : elles ne sont pas présentées comme des données déjà ingérées.
+- Les traces détaillées restent écrites dans `traces/<session>.jsonl`, mais ne sont plus affichées sous chaque réponse dans Streamlit.
+- Remplacement du workflow LangGraph linéaire par un exécuteur local déterministe ; suppression de la dépendance LangGraph.
+- Chargement paresseux du client Ollama pour permettre les tests unitaires sans serveur Ollama installé ou démarré.
+- Ajout d'un audit reproductible `python scripts/validate_project.py`.

@@ -1,6 +1,5 @@
 ollama
 pydantic
 pytest
-langgraph
 streamlit
 requests>=2.31

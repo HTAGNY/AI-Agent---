@@ -34,7 +34,16 @@ def _charger_catalogue(dossier: str, fichier: str, modele):
     chemin = DATA / dossier / fichier
     contenu = json.loads(chemin.read_text(encoding="utf-8"))
     elements = contenu.get("items", contenu) if isinstance(contenu, dict) else contenu
-    return [modele(**{k:v for k,v in item.items() if k in modele.model_fields}) for item in elements]
+    # Certains imports répètent un même identifiant (variantes ou doublons de fichiers).
+    # On conserve l'enregistrement le plus informatif pour éviter les propositions répétées.
+    uniques = {}
+    for item in elements:
+        ident = item.get("id")
+        richesse = sum(bool(v) for v in item.values()) + len(str(item.get("nom", ""))) + len(str(item.get("description", "")))
+        if ident not in uniques or richesse > uniques[ident][0]:
+            uniques[ident] = (richesse, item)
+    return [modele(**{k:v for k,v in item.items() if k in modele.model_fields})
+            for _, item in uniques.values()]
 
 def charger_formations():
     return _charger_catalogue("formations","catalogue_formations.json",Formation)
