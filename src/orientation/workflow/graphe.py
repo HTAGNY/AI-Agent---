@@ -141,8 +141,33 @@ def demandes_secondaires(message: str, skill: str | None) -> list[str]:
     return [nom for cle, (nom, motif) in THEMES.items() if cle != skill and re.search(motif, m)]
 
 
+HORS_PERIMETRE = (
+    "Cette demande sort de mon périmètre : je ne gère pas les stages, les offres d'emploi, les CV, "
+    "les entretiens, la formation continue ni le CPF. Pour la formation continue ou une reconversion, "
+    "adresse-toi à France Travail ou à moncompteformation.gouv.fr ; pour un stage ou un premier emploi, "
+    "à 1jeune1solution.gouv.fr ou au service carrières de ton établissement. "
+    "Je peux t'aider sur les formations, les métiers et les aides étudiantes."
+)
+# « une bourse pour un stage Erasmus » reste une question d'aide, même si elle contient « stage ».
+# (« aide-moi à refaire mon CV » n'en est pas une.)
+AIDE_ETUDIANTE = r"\b(bourses?|erasmus|crous|apl|(une|des|les|quelles?|d) ?aides?)\b"
+
+
+def intention_du_message(message: str) -> str | None:
+    """Intention explicite, en gardant dans le périmètre les aides liées à un stage."""
+    intention = intention_evidente(message)
+    if intention == "hors_perimetre" and re.search(AIDE_ETUDIANTE, normaliser(message)):
+        return "aides"
+    return intention
+
+
 def noeud_analyser(etat: Etat) -> dict:
     etat["trace"].append({"type": "noeud", "nom": "analyser"})
+    # « hors_perimetre » n'est pas un skill du registre : on répond ici, sans appeler le LLM.
+    if intention_du_message(etat["message"]) == "hors_perimetre":
+        etat["trace"].append({"type": "decision", "nom": "hors_perimetre"})
+        return {"skill": None, "suite": "repondre",
+                "resultat": ResultatSkill(statut="abstention", texte=HORS_PERIMETRE).model_dump()}
     attente = etat.get("attente")
     analyse = analyser(etat["message"], etat["trace"], attente["question"] if attente else None,
                         profil=ProfilEtudiant(**etat["profil"]),
@@ -154,7 +179,7 @@ def noeud_analyser(etat: Etat) -> dict:
         analyse = Analyse(skill=attente["skill"], profil=ProfilEtudiant())
         etat["trace"].append({"type": "decision", "nom": "fallback_clarification", "skill": attente["skill"]})
     if analyse is None:
-        skill_secours = intention_evidente(etat["message"])
+        skill_secours = intention_du_message(etat["message"])
         if skill_secours:
             analyse = Analyse(skill=skill_secours, profil=ProfilEtudiant())
             etat["trace"].append({"type": "decision", "nom": "routage_deterministe_secours", "skill": skill_secours})
@@ -176,7 +201,7 @@ def noeud_analyser(etat: Etat) -> dict:
         etat["trace"].append({"type": "decision", "nom": "contexte_extrait_du_message",
                               "champs": list(profil_extrait.model_dump(exclude_none=True, exclude_defaults=True))})
     # Une intention explicite dans le message prime sur une classification hésitante du modèle.
-    intention = intention_evidente(etat["message"])
+    intention = intention_du_message(etat["message"])
     if intention and analyse.skill != intention:
         etat["trace"].append({"type": "decision", "nom": "intention explicite prioritaire",
                               "skill_llm": analyse.skill, "skill_texte": intention})
