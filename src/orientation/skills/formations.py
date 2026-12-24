@@ -151,6 +151,24 @@ class SkillFormations(Skill):
             },
         )
 
+        # Le filtre de région reste strict, mais un diplôme national (licence,
+        # DE infirmier...) existe aussi hors des villes du catalogue : on complète
+        # les résultats locaux au lieu de répondre « rien trouvé ».
+        if p.region and len(formations) < 3:
+            nationales = ctx.appeler_outil(
+                "rechercher_formations",
+                {
+                    "domaine": domaine,
+                    "region": "National",
+                    "niveau_entree": entree,
+                    "session": ctx.session,
+                },
+            )
+            deja = {f.id for f in formations}
+            formations = (
+                formations + [f for f in nationales if f.id not in deja]
+            )[:3]
+
         if axe_donnees:
             mots_data = (
                 "data",
@@ -214,7 +232,12 @@ class SkillFormations(Skill):
                 f"Domaine : {f.domaine}\n"
                 f"Ville : {f.ville}\n"
                 f"Région : {f.region}\n"
-                f"Niveau d'entrée catalogue : {f.niveau_entree}\n"
+                + (
+                    "Portée : diplôme national, aucun établissement précis "
+                    "vérifié dans la région de l'étudiant\n"
+                    if f.region == "National" else ""
+                )
+                + f"Niveau d'entrée catalogue : {f.niveau_entree}\n"
                 f"Alternance indiquée : "
                 f"{'oui' if f.alternance else 'non'}\n"
                 f"Source : {f.source_url}\n"
