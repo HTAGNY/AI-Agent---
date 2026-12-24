@@ -131,7 +131,7 @@ def intention_evidente(message: str) -> str | None:
         "aides": r"\b(bourses?|crous|aide financiere|aides financieres|apl|mobili jeune|logement etudiant|aide au logement)\b",
         "metiers": r"\b(metier|metiers|salaire|salaires|debouches|missions professionnelles|que fait un)\b",
         "formations": (
-            r"\b(formation|formations|master|licence|bts|but|infirmier|infirmiere|ifsi|kinesitherapie|kinesitherapeute|"
+            r"\b(formation|formations|masters?|licences?|bts|but|infirmier|infirmiere|ifsi|kinesitherapie|kinesitherapeute|"
             r"ecole d ingenieur|parcoursup|mon master|cursus|"
             r"kinesitherapie|kinesitherapeute|medecine|infirmier|"
             r"orthophoniste|ergotherapeute|etudes de sante)\b"
