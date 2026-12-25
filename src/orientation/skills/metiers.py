@@ -7,9 +7,8 @@ vérifié ; plutôt que d'en inventer un, le skill le dit et renvoie vers les so
 import re
 
 from orientation.knowledge.catalogue import normaliser
-from orientation.llm.client import rediger_depuis_sources
 from orientation.schemas import ResultatSkill
-from orientation.skills.base import Contexte, Skill
+from orientation.skills.base import Contexte, Skill, rediger_et_controler
 
 QUESTION_SALAIRE = r"\b(salaire|salaires|gagne|gagner|remunere|remuneration|paye|payee|touche|brut|net par mois)\b"
 
@@ -52,7 +51,7 @@ class SkillMetiers(Skill):
             "est abordé. Ne donne aucun salaire chiffré sans donnée salariale explicite. Signale les limites "
             "du corpus et termine par une question de suivi pertinente. N'affiche ni URL ni bibliographie."
         )
-        texte = rediger_depuis_sources(
+        texte = rediger_et_controler(
             f"{ctx.message}\nProfil connu : {ctx.profil.model_dump_json()}",
             consignes + "\n\nDONNÉES RETROUVÉES :\n" + "\n\n".join(elements),
             ctx.trace

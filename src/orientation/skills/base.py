@@ -18,6 +18,23 @@ class Contexte:
     preferences: dict = field(default_factory=dict)
 
 
+def rediger_et_controler(question: str, extraits: str, trace: list) -> str | None:
+    """Rédaction RAG suivie d'un contrôle d'ancrage : toute phrase contenant un nombre absent
+    de la question et des extraits est retirée. Renvoie None si le LLM est indisponible
+    ou si plus rien de vérifiable ne reste (le skill applique alors son repli)."""
+    from orientation.guardrails.regles import filtrer_phrases_non_ancrees
+    from orientation.llm.client import rediger_depuis_sources
+
+    texte = rediger_depuis_sources(question, extraits, trace)
+    if not texte:
+        return None
+    filtre, retirees = filtrer_phrases_non_ancrees(texte, question + "\n" + extraits)
+    if retirees:
+        trace.append({"type": "garde_fou_sortie", "probleme": "chiffre_non_source",
+                      "phrases_retirees": len(retirees)})
+    return filtre or None
+
+
 class Skill:
     nom: str = ""
     outils_autorises: list[str] = []
