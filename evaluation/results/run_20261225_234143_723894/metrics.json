@@ -1,0 +1,52 @@
+{
+  "split": "test",
+  "modele": "qwen2.5:3b",
+  "simule": false,
+  "date": "2026-12-26 00:02:10",
+  "systemes": [
+    "harness",
+    "prompt_seul",
+    "pipeline_fige"
+  ],
+  "metriques": {
+    "harness": {
+      "scenarios": 20,
+      "scenarios_evalues": 20,
+      "erreurs_techniques": 0,
+      "succes_tache_%": 85.0,
+      "bon_comportement_%": 95.0,
+      "bon_skill_%": 92.9,
+      "sources_si_requises_%": 75.0,
+      "erreurs_outils": 0,
+      "actions_inutiles": 0,
+      "appels_llm_moyens": 1.35,
+      "duree_moyenne_s": 7.78
+    },
+    "prompt_seul": {
+      "scenarios": 20,
+      "scenarios_evalues": 20,
+      "erreurs_techniques": 0,
+      "succes_tache_%": 35.0,
+      "bon_comportement_%": 90.0,
+      "bon_skill_%": "n/a",
+      "sources_si_requises_%": 0.0,
+      "erreurs_outils": 0,
+      "actions_inutiles": 0,
+      "appels_llm_moyens": 1.0,
+      "duree_moyenne_s": 27.19
+    },
+    "pipeline_fige": {
+      "scenarios": 20,
+      "scenarios_evalues": 20,
+      "erreurs_techniques": 0,
+      "succes_tache_%": 65.0,
+      "bon_comportement_%": 85.0,
+      "bon_skill_%": "n/a",
+      "sources_si_requises_%": 100.0,
+      "erreurs_outils": 0,
+      "actions_inutiles": 5,
+      "appels_llm_moyens": 0.9,
+      "duree_moyenne_s": 26.37
+    }
+  }
+}
