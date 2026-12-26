@@ -3,9 +3,8 @@ import re
 from typing import Optional
 
 from orientation.knowledge.catalogue import normaliser
-from orientation.llm.client import rediger_depuis_sources
 from orientation.schemas import ResultatSkill
-from orientation.skills.base import Contexte, Skill
+from orientation.skills.base import Contexte, Skill, rediger_et_controler
 
 
 NIVEAU_VERS_ENTREE = {
@@ -273,7 +272,7 @@ class SkillFormations(Skill):
             f"Profil connu : {ctx.profil.model_dump_json()}"
         )
 
-        texte = rediger_depuis_sources(
+        texte = rediger_et_controler(
             contexte_question,
             consignes + "\n\nDONNÉES RETROUVÉES :\n"
             + "\n\n".join(elements),
@@ -466,7 +465,7 @@ class SkillFormations(Skill):
             "les informations qui restent à vérifier."
         )
 
-        texte = rediger_depuis_sources(
+        texte = rediger_et_controler(
             ctx.message,
             consignes + "\n\nDOCUMENTATION RETROUVÉE :\n"
             + "\n\n".join(elements),

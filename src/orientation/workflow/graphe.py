@@ -1,4 +1,4 @@
-"""Le harness : workflow explicite LangGraph.
+"""Le harness : workflow explicite, exécuté par une boucle locale bornée (WorkflowLocal).
 
 garde_fous -> approbation -> analyser -> verifier -> executer -> repondre
      |              |            |           |
@@ -122,6 +122,10 @@ def niveau_cite(message: str) -> str | None:
     return None
 
 
+# « quitter Paris », « loin de Paris », « pas à Paris » : Paris n'est alors PAS une préférence géographique.
+PARIS_REJETE = (r"\b(quitter|quitte|partir de|loin de|hors de|ailleurs qu|sortir de)\b.{0,20}\b(paris|ile de france)\b"
+                r"|\bpas (a|en|sur|dans) (paris|ile de france)\b")
+
 DEMANDE_ENREGISTREMENT = r"\b(enregistre|sauvegarde|garde|ajoute)\w*\b.*\b(formation|suivi|favori)"
 
 # IA08 : une question peut contenir plusieurs demandes (« je veux faire du droit ET savoir quelles aides
@@ -224,7 +228,11 @@ def noeud_analyser(etat: Etat) -> dict:
     # Localisation exprimée en langage naturel : « en Île-de-France », « à Paris ».
     # Préférence géographique explicite : une ville citée comme contrainte
     # devient la région de recherche correspondante.
-    if re.search(r"\b(paris|ile de france|ile-de-france)\b", m_norm):
+    paris_cite = bool(re.search(r"\b(paris|ile de france|ile-de-france)\b", m_norm))
+    if paris_cite and re.search(PARIS_REJETE, m_norm):
+        paris_cite = False
+        etat["trace"].append({"type": "decision", "nom": "region_rejetee_ignoree", "region": "Île-de-France"})
+    if paris_cite:
         profil = profil.model_copy(update={"region": "Île-de-France", "mobilite": False})
         pref = service_preferences.charger(etat["session"])
         pref["regions"] = ["Île-de-France"]
@@ -240,7 +248,7 @@ def noeud_analyser(etat: Etat) -> dict:
     # Une contrainte de mobilité exprimée pendant une recherche de formation
     # doit relancer le skill formations plutôt que produire un conseil générique.
     historique_recent = " ".join(str(x.get("content", "")) for x in etat["memoire"].get("historique", [])[-8:])
-    contrainte_geo = bool(re.search(r"\b(paris|ile de france|ne veux pas demenager|rester a paris|rester sur paris)\b", m_norm))
+    contrainte_geo = paris_cite or bool(re.search(r"\b(ne veux pas demenager|rester a paris|rester sur paris)\b", m_norm))
     if contrainte_geo and re.search(r"\b(formation|formations|etudes|etudier|ecole|universite|but|bts|master)\b", normaliser(historique_recent)):
         analyse.skill = "formations"
 
@@ -258,7 +266,12 @@ def noeud_analyser(etat: Etat) -> dict:
     # Filet 3 : après une question, une réponse COURTE (« terminale », « le sport ») lui appartient.
     # Une vraie nouvelle demande garde le skill choisi par le LLM.
     reponse_courte = len(etat["message"].split()) <= 6
-    if attente and (reponse_courte or analyse.skill in ("hors_sujet", "discussion")):
+    # « et pour les bourses ? » est court, mais c'est une nouvelle demande explicite : on ne la confisque pas.
+    nouvelle_demande = bool(intention and intention != attente.get("skill")) if attente else False
+    if nouvelle_demande:
+        etat["trace"].append({"type": "decision", "nom": "changement_de_sujet", "skill": intention,
+                              "question_abandonnee": attente["skill"]})
+    if attente and not nouvelle_demande and (reponse_courte or analyse.skill in ("hors_sujet", "discussion")):
         etat["trace"].append({"type": "decision", "nom": "reponse_a_la_question",
                               "skill": attente["skill"], "skill_llm": analyse.skill})
         analyse.skill = attente["skill"]
@@ -393,5 +406,7 @@ def traiter(session: str, message: str) -> dict:
     final["trace"].append({"type": "fin", "duree_s": round(time.time() - t0, 2)})
     TRACES.mkdir(exist_ok=True)
     with (TRACES / f"{session}.jsonl").open("a", encoding="utf-8") as f:
-        f.write(json.dumps({"message": message, "trace": final["trace"]}, ensure_ascii=False, default=str) + "\n")
+        # Un message refusé par les garde-fous peut contenir une donnée sensible : il n'est pas enregistré.
+        message_trace = "[message refusé : donnée sensible non enregistrée]" if verifier_entree(message) else message
+        f.write(json.dumps({"message": message_trace, "trace": final["trace"]}, ensure_ascii=False, default=str) + "\n")
     return final

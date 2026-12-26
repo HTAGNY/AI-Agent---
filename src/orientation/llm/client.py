@@ -19,6 +19,9 @@ NUM_CTX = int(os.getenv("OLLAMA_NUM_CTX", "8192"))
 NUM_PREDICT_ANALYSE = int(os.getenv("OLLAMA_NUM_PREDICT_ANALYSE", "500"))
 NUM_PREDICT_REDACTION = int(os.getenv("OLLAMA_NUM_PREDICT_REDACTION", "750"))
 NUM_PREDICT_DISCUSSION = int(os.getenv("OLLAMA_NUM_PREDICT_DISCUSSION", "750"))
+# Échanges récents transmis à l'analyse : assez pour une question de suivi, pas assez pour
+# noyer un petit modèle sous d'anciens sujets (valeur documentée depuis la v0.11.2).
+TOURS_ANALYSE = int(os.getenv("NEXTSTEP_TOURS_ANALYSE", "6"))
 
 # Client injectable pour les tests et les simulations.
 # Si chat est défini, il est prioritaire sur le client Ollama.
@@ -79,14 +82,13 @@ Comprends les formulations naturelles et implicites :
 
 Ne demande jamais si l'utilisateur cherche une formation lorsque son message le dit déjà explicitement.
 
-Réponds d'abord à l'intention actuelle sans imposer un questionnaire.
-Si quelques informations manquent, propose une première réponse utile puis pose UNE question ciblée.
-Une question connexe peut changer de skill sans réinitialiser la conversation.
+Ton rôle se limite à CLASSER la demande et à EXTRAIRE le profil : tu ne rédiges aucune réponse
+(le code s'en charge). Le skill correspond à l'intention du MESSAGE ACTUEL ; une question connexe
+peut changer de skill sans réinitialiser la conversation.
 
 Les stages, offres d'emploi, candidatures, CV, entretiens, accompagnement général à l'emploi,
 alternance comme service autonome, démarches administratives générales, formation continue
-et reconversion professionnelle sont hors périmètre du MVP : explique la limite et oriente vers
-une ressource adaptée.
+et reconversion professionnelle sont hors périmètre : classe-les en hors_sujet.
 
 Tu peux néanmoins présenter les débouchés des métiers et les aides à l'alternance
 lorsqu'elles sont directement liées à une formation.
@@ -113,11 +115,11 @@ def analyser(
 ) -> Analyse | None:
     """Classe la demande avec le profil connu et les derniers échanges en contexte."""
 
+    # memoire_durable n'est plus transmise : elle répète le profil et les préférences déjà envoyés.
     contexte = {
         "profil_connu": (profil or ProfilEtudiant()).model_dump(),
         "preferences": preferences or {},
-        "memoire_durable": memoire_durable or {},
-        "historique_recent": (historique or [])[-24:],
+        "historique_recent": (historique or [])[-TOURS_ANALYSE:],
     }
 
     message_complet = (
@@ -169,6 +171,11 @@ def analyser(
                 "ok": False,
                 "erreur": str(e)[:200],
             })
+            # Un délai dépassé ou un serveur injoignable ne se règle pas en renvoyant la même
+            # requête : on passe tout de suite au routage de secours (attente maximale : 1 délai).
+            if not isinstance(e, ValidationError) and re.search(
+                    r"timed? ?out|timeout|connect|refused|unreachable", str(e), re.IGNORECASE):
+                break
 
     return None
 

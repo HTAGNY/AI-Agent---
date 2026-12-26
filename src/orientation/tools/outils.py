@@ -2,7 +2,7 @@
 from orientation.knowledge.catalogue import charger_formations, charger_metiers, mots, normaliser, rechercher_passages
 from orientation.schemas import RechercheFormations, RechercheTexte
 from orientation.tools.registre import RegistreOutils, Tool
-from orientation.schemas import EnregistrerFavoris, RechercheFormations, RechercheTexte
+from orientation.schemas import EnregistrerFavoris, Formation, Metier, Passage, RechercheFormations, RechercheTexte
 from orientation.services.profil import ajouter_favoris
 from orientation.services import preferences as service_preferences
 
@@ -91,8 +91,8 @@ def enregistrer_favoris(e: EnregistrerFavoris):
 
 def creer_registre() -> RegistreOutils:
     reg = RegistreOutils()
-    reg.enregistrer(Tool("rechercher_formations", RechercheFormations, rechercher_formations))
-    reg.enregistrer(Tool("rechercher_metiers", RechercheTexte, rechercher_metiers))
-    reg.enregistrer(Tool("rechercher_aides", RechercheTexte, rechercher_aides))
-    reg.enregistrer(Tool("enregistrer_favoris", EnregistrerFavoris, enregistrer_favoris, approbation=True))
+    reg.enregistrer(Tool("rechercher_formations", RechercheFormations, rechercher_formations, sortie=list[Formation]))
+    reg.enregistrer(Tool("rechercher_metiers", RechercheTexte, rechercher_metiers, sortie=list[Metier]))
+    reg.enregistrer(Tool("rechercher_aides", RechercheTexte, rechercher_aides, sortie=list[Passage]))
+    reg.enregistrer(Tool("enregistrer_favoris", EnregistrerFavoris, enregistrer_favoris, approbation=True, sortie=int))
     return reg

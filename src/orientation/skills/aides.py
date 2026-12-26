@@ -9,11 +9,14 @@ import re
 from datetime import date
 
 from orientation.knowledge.catalogue import mots, mots_inconnus, normaliser
+from orientation.guardrails.regles import filtrer_phrases_non_ancrees
 from orientation.llm.client import rediger_depuis_sources
 from orientation.schemas import ResultatSkill
 from orientation.skills.base import Contexte, Skill
 
 FRAICHEUR_MAX_JOURS = 365   # au-delà, une fiche est considérée comme potentiellement obsolète
+SCORE_MIN = 0.3             # même seuil que les repères du skill formations
+PART_DU_MEILLEUR = 0.8      # un extrait nettement moins pertinent que le meilleur n'est pas transmis au LLM
 ABSTENTION = ("Je n'ai pas trouvé d'information fiable sur ce point dans mes fiches officielles. "
               "Je préfère ne pas inventer : consulte service-public.fr ou le Crous de ton académie.")
 
@@ -63,6 +66,12 @@ class SkillAides(Skill):
 
         # Protection 2 : aucune fiche pertinente
         passages = ctx.appeler_outil("rechercher_aides", {"question": ctx.message, "domaine": "aides"})
+        if passages:
+            seuil = max(SCORE_MIN, PART_DU_MEILLEUR * passages[0].score)
+            ecartes = [p.titre for p in passages if p.score < seuil]
+            passages = [p for p in passages if p.score >= seuil]
+            if ecartes:
+                ctx.trace.append({"type": "decision", "nom": "extraits_faibles_ecartes", "fiches": ecartes})
         if not passages:
             return ResultatSkill(statut="abstention", texte=ABSTENTION)
 
@@ -75,6 +84,14 @@ class SkillAides(Skill):
             return ResultatSkill(statut="erreur", texte=(
                 "J'ai retrouvé des documents pertinents, mais le service de rédaction est indisponible. "
                 "Je préfère ne pas reformuler ces informations sans contrôle. Réessaie dans un instant."))
+
+        # Contrôle d'ancrage : un montant, un délai ou une date doit venir des fiches (ou de la question)
+        texte, retirees = filtrer_phrases_non_ancrees(texte, ctx.message + "\n" + extraits)
+        if retirees:
+            ctx.trace.append({"type": "garde_fou_sortie", "probleme": "chiffre_non_source",
+                              "phrases_retirees": len(retirees)})
+        if not texte:
+            return ResultatSkill(statut="abstention", texte=ABSTENTION)
 
         # Protection 3 : avertir si une fiche utilisée est ancienne
         if anciennes := fiches_anciennes(passages):

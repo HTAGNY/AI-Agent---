@@ -49,6 +49,18 @@ python -m pytest -q
 python scripts/validate_project.py
 ```
 
+## Évaluation comparée (Ollama requis)
+```powershell
+ollama pull qwen2.5:3b
+python evaluation/run_evaluation.py --split test      # harness vs prompt seul vs pipeline figé
+python evaluation/run_evaluation.py --split dev
+```
+Les résultats sont écrits dans `evaluation/results/` (`metrics.json`, `report.md`, sorties brutes).
+L'option `--simule` sert uniquement à vérifier le script : ses chiffres n'ont aucune valeur expérimentale.
+
+## Configuration
+Les paramètres du modèle se règlent par variables d'environnement, décrites dans `.env.example`.
+
 ## Documentation
 - `docs/01_besoin.md` : besoin, MVP et limites.
 - `docs/02_architecture.md` : choix d'architecture et ordonnancement.

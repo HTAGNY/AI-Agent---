@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.18.0 — Fiabilité des réponses, vie privée et reproductibilité
+- Contrôle d'ancrage des réponses RAG (`filtrer_phrases_non_ancrees`) : toute phrase contenant un nombre
+  (montant, délai, date, pourcentage) absent des extraits et de la question est retirée ; aides, formations
+  et métiers l'appliquent. Si rien de vérifiable ne reste, le skill s'abstient ou utilise son repli.
+- Skill aides : les extraits faibles (score < 0,3 ou < 80 % du meilleur) ne sont plus transmis au LLM.
+- Garde-fous d'entrée élargis : n° de sécurité sociale écrit avec espaces, carte bancaire en 4 groupes, IBAN.
+- Traces : un message refusé par les garde-fous n'est plus écrit dans `traces/*.jsonl`.
+- Registre d'outils : validation des sorties (`Tool.sortie`), nouvelle tentative réservée aux pannes
+  passagères, appels refusés comptés dans le budget.
+- Analyse : consigne recentrée sur la classification, 6 derniers échanges au lieu de 24, profil non dupliqué,
+  pas de nouvel essai après un délai dépassé.
+- Conversation : une nouvelle demande explicite après une question (« et pour les bourses ? ») n'est plus
+  renvoyée vers le skill en attente ; « quitter Paris » n'enregistre plus l'Île-de-France comme préférence.
+- Reproductibilité : versions des dépendances, `.env.example` restauré, commandes d'évaluation dans le README.
+- Tests : `tests/test_corrections_v018.py`.
+
 ## 0.14.1 — Compréhension des demandes naturelles
 - Ajout d'une extraction déterministe des informations explicitement communiquées : diplôme actuel, niveau et spécialité.
 - Ajout d'un routage de secours lorsque Qwen ne renvoie pas une analyse JSON exploitable.

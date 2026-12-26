@@ -1,5 +1,6 @@
-ollama
-pydantic
-pytest
-streamlit
-requests>=2.31
+# Versions testées le 25/12/2026 (pytest : tous les tests réussis). Python 3.12 recommandé.
+ollama>=0.6.5,<0.7
+pydantic>=2.14,<3
+pytest>=9.2,<10
+streamlit>=1.65,<2
+requests>=2.31,<3
