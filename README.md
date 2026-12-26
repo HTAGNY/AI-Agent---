@@ -1,4 +1,4 @@
-# NEXT STEP 🧭 — Domain Specific Agent Harness
+# NEXT STEP — Domain Specific Agent Harness
 
 Assistant conversationnel d'orientation scolaire et professionnelle pour lycéens et étudiants (Terminale à Bac+5). Le projet correspond au **Project 1 — Domain Specific Agent Harness**, avec l'academic advising comme domaine.
 
