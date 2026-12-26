@@ -67,5 +67,3 @@ Les paramètres du modèle se règlent par variables d'environnement, décrites 
 - `docs/sources_donnees_et_recette.md` : sources, statut réel d'intégration et protocole de recette.
 
 - Voir `docs/validation_v0.17.1.md` pour les contrôles et les commandes d'évaluation avec Qwen 2.5:3b.
-
-**Important :** les résultats présents dans `evaluation/results/` sont historiques (Gemma 3:4b, 17 cas test). Ils ne doivent pas être présentés comme les résultats de Qwen 2.5:3b. Relancer `python evaluation/run_evaluation.py --split test` avec Ollama et le modèle cible avant de finaliser le rapport.
